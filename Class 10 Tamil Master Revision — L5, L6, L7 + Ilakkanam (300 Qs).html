@@ -1,0 +1,1196 @@
+<!DOCTYPE html>
+<html lang="ta">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+  <title>Class 10 Tamil Master Revision — L5, L6, L7 + Ilakkanam (300 Qs)</title>
+  <script src="https://cdn.tailwindcss.com/3.4.17"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Noto+Sans+Tamil:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      color-scheme: light;
+    }
+    * {
+      box-sizing: border-box;
+    }
+    body {
+      font-family: 'Inter', 'Noto Sans Tamil', system-ui, -apple-system, sans-serif;
+      background-color: #f8fafc;
+      color: #0f172a;
+      margin: 0;
+      padding: 0;
+      overflow-x: hidden;
+    }
+    .tamil-text {
+      font-family: 'Noto Sans Tamil', 'Inter', sans-serif;
+      line-height: 1.9;
+    }
+    .exam-protected,
+    .exam-protected * {
+      -webkit-user-select: none !important;
+      -moz-user-select: none !important;
+      -ms-user-select: none !important;
+      user-select: none !important;
+      -webkit-touch-callout: none !important;
+      -webkit-user-drag: none !important;
+    }
+    .poem-shield {
+      position: relative;
+      background: linear-gradient(135deg, #fffbeb 0%, #fef3c7 100%);
+      border: 1px solid #fcd34d;
+    }
+    #blackout-overlay {
+      position: fixed;
+      inset: 0;
+      z-index: 99999;
+      background-color: #000000 !important;
+      color: #ffffff;
+      display: none;
+      align-items: center;
+      justify-content: center;
+      padding: 24px;
+    }
+    #blackout-overlay.active {
+      display: flex;
+    }
+    @media print {
+      body * {
+        display: none !important;
+      }
+      body::before {
+        content: "Printing is disabled for this secured exam.";
+        display: block;
+        font-size: 20px;
+        padding: 40px;
+      }
+    }
+  </style>
+</head>
+<body class="min-h-screen flex flex-col">
+
+  <!-- INSTANT BLACKOUT OVERLAY -->
+  <div id="blackout-overlay" role="alertdialog" aria-modal="true">
+    <div class="max-w-md w-full text-center space-y-5">
+      <div class="w-16 h-16 mx-auto rounded-full bg-red-600/20 border border-red-500 flex items-center justify-center">
+        <svg class="w-8 h-8 text-red-500" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+          <path stroke-linecap="round" stroke-linejoin="round" d="M12 9v3.75m-9.303 3.376c-.866 1.5.217 3.374 1.948 3.374h14.71c1.73 0 2.813-1.874 1.948-3.374L13.949 3.378c-.866-1.5-3.032-1.5-3.898 0L2.697 16.126zM12 15.75h.007v.008H12v-.008z"/>
+        </svg>
+      </div>
+      <h2 class="text-2xl font-bold tracking-tight text-white">Exam Terminated &amp; Locked</h2>
+      <p id="blackout-reason" class="text-sm text-gray-300 leading-relaxed">
+        Focus loss or a restricted action (tab switch / overlay / Google Lens / Circle to Search / long-press) was detected. Your attempt is permanently locked.
+      </p>
+      <div id="blackout-score-box" class="bg-zinc-900 border border-zinc-800 rounded-xl p-4 text-sm text-zinc-200"></div>
+      <button id="blackout-exit-btn" type="button" class="w-full py-3 px-4 rounded-xl bg-zinc-800 hover:bg-zinc-700 text-white font-semibold text-sm transition cursor-pointer">
+        View Locked Status
+      </button>
+    </div>
+  </div>
+
+  <!-- HEADER -->
+  <header class="bg-white border-b border-slate-200 sticky top-0 z-30">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 h-14 flex items-center justify-between gap-3">
+      <div class="flex items-center gap-2.5 min-w-0">
+        <div class="w-8 h-8 rounded-lg bg-indigo-600 text-white font-bold text-sm flex items-center justify-center shrink-0">
+          த
+        </div>
+        <div class="min-w-0">
+          <h1 class="text-sm sm:text-base font-bold text-slate-900 truncate">CBSE Class 10 Tamil — L5, L6, L7 + இலக்கணம் Master Revision</h1>
+          <p class="text-[11px] text-slate-500 truncate hidden sm:block">பாடலைப் படித்துப் பொருள் உணர்ந்த வினாக்கள் &amp; இலக்கணம் • 300 Randomized Qs • 20s Each</p>
+        </div>
+      </div>
+      <div class="flex items-center gap-2 shrink-0">
+        <button id="open-teacher-btn" type="button" class="text-xs font-semibold px-3.5 py-1.5 rounded-lg bg-slate-900 text-white hover:bg-slate-800 transition cursor-pointer">
+          Teacher Portal
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- MAIN -->
+  <main class="flex-1 max-w-6xl w-full mx-auto px-4 sm:px-6 py-6">
+
+    <!-- VIEW 1: ENTRY -->
+    <section id="view-entry" class="max-w-2xl mx-auto space-y-6">
+      <div class="bg-white rounded-2xl border border-slate-200 shadow-sm p-6 sm:p-8 space-y-6">
+        <div class="space-y-2">
+          <span class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full text-xs font-semibold bg-indigo-50 text-indigo-700">
+            Strict Total Master Quiz • 300 Randomized Questions • 20s Per Question
+          </span>
+          <h2 class="text-xl sm:text-2xl font-bold text-slate-900 tamil-text">
+            இயல் 5, 6, 7 — அனைத்துப் பாடல்கள், திருக்குறள் &amp; இலக்கணம் முழுத் தேர்வு
+          </h2>
+          <p class="text-sm text-slate-600">
+            Covers every line of all poems in <strong>L5</strong> (கம்பராமாயணம், திருக்குறள், அகப்பொருள் இலக்கணம்), <strong>L6</strong> (சிலப்பதிகாரம், முத்தொள்ளாயிரம், புறப்பொருள் இலக்கணம்), and <strong>L7</strong> (தேம்பாவணி, அக்கறை, பா வகை &amp; அலகிடுதல்), including நுழையும்முன், நூல் வெளி, சொல்லும் பொருளும், இலக்கணக் குறிப்பு, பகுபதம், and CBSE PYQs.
+          </p>
+        </div>
+
+        <div class="bg-red-50 border border-red-200 rounded-xl p-4 space-y-2">
+          <p class="text-xs font-bold uppercase tracking-wider text-red-900">Ultra-Strict Exam Security Rules</p>
+          <ul class="text-xs sm:text-sm text-red-900 space-y-1.5 list-disc pl-4">
+            <li><strong>20-Second Strict Timer:</strong> Every question has 20 seconds and auto-advances at 0s. No Back button.</li>
+            <li><strong>Single Attempt Only:</strong> Once started, re-entry is permanently locked for your Roll No &amp; device.</li>
+            <li><strong>Instant Blackout on First Violation:</strong> Any tab switch, app switch, split-screen, screenshot key, copy/select, or long-press (Google Lens / Circle to Search) immediately blacks out the screen and locks your exam.</li>
+          </ul>
+        </div>
+
+        <form id="start-form" class="space-y-4">
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+            <div>
+              <label for="student-name" class="block text-xs font-semibold text-slate-700 mb-1.5">Student Name</label>
+              <input id="student-name" type="text" required placeholder="e.g. Kavin Kumar" class="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 text-sm focus:outline-none focus:ring-2 focus:ring-indigo-500" />
+            </div>
+            <div>
+              <label for="student-roll" class="block text-xs font-semibold text-slate-700 mb-1.5">Roll Number / ID</label>
+              <input id="student-roll" type="text" required placeholder="e.g. 10A-14" class="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 text-sm focus:outline-none focus:ring-2 focus:ring-indigo-500" />
+            </div>
+          </div>
+
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+            <div>
+              <label class="block text-xs font-semibold text-slate-700 mb-1.5">Exam Mode</label>
+              <div class="w-full px-3.5 py-2.5 rounded-xl border border-slate-200 bg-slate-50 text-sm font-semibold text-slate-700">
+                Total Master Quiz (300 Qs • Random)
+              </div>
+            </div>
+            <div>
+              <label for="timer-select" class="block text-xs font-semibold text-slate-700 mb-1.5">Time Per Question</label>
+              <select id="timer-select" class="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 text-sm bg-white focus:outline-none focus:ring-2 focus:ring-indigo-500">
+                <option value="20" selected>20 Seconds (Standard)</option>
+                <option value="15">15 Seconds (Strict)</option>
+              </select>
+            </div>
+          </div>
+
+          <div id="entry-error" class="hidden text-xs font-medium text-red-700 bg-red-50 border border-red-200 rounded-xl p-3"></div>
+
+          <button type="submit" class="w-full py-3 px-5 rounded-xl bg-indigo-600 hover:bg-indigo-700 text-white font-semibold text-sm shadow-sm transition cursor-pointer">
+            Start Secured Master Exam (300 Qs)
+          </button>
+        </form>
+      </div>
+    </section>
+
+    <!-- VIEW 2: ACTIVE QUIZ (PROTECTED) -->
+    <section id="view-quiz" class="hidden exam-protected space-y-4">
+      <div class="bg-white rounded-2xl border border-slate-200 px-4 py-3 flex flex-wrap items-center justify-between gap-3 shadow-sm">
+        <div class="flex items-center gap-3">
+          <span id="quiz-badge" class="px-2.5 py-1 rounded-lg bg-indigo-50 text-indigo-700 text-xs font-bold">இயல் 5</span>
+          <span id="quiz-progress-text" class="text-xs sm:text-sm font-semibold text-slate-700">Question 1 / 300</span>
+        </div>
+        <div class="flex items-center gap-3">
+          <span id="quiz-student-tag" class="text-xs text-slate-500 hidden sm:inline"></span>
+          <div id="timer-pill" class="flex items-center gap-1.5 px-3 py-1 rounded-full bg-slate-900 text-white text-sm font-bold tabular-nums">
+            <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M12 6v6h4.5m4.5 0a9 9 0 11-18 0 9 9 0 0118 0z"/>
+            </svg>
+            <span id="timer-seconds">20s</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="w-full h-1.5 bg-slate-200 rounded-full overflow-hidden">
+        <div id="quiz-progress-bar" class="h-full bg-indigo-600 transition-all duration-300" style="width: 0%"></div>
+      </div>
+
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-5 items-start">
+        <!-- Left: Canvas-Rendered Reference Card (Anti-Select / Anti-OCR) -->
+        <div class="lg:col-span-5 poem-shield rounded-2xl p-4 sm:p-5 shadow-sm space-y-2.5">
+          <div class="flex items-center justify-between gap-2">
+            <span id="poem-title" class="text-xs font-bold uppercase tracking-wide text-amber-900 tamil-text"></span>
+            <span class="text-[10px] font-semibold px-2 py-0.5 rounded bg-amber-200/70 text-amber-900">பாடல் / குறிப்பு</span>
+          </div>
+          <canvas id="poem-canvas" class="w-full block rounded-lg"></canvas>
+        </div>
+
+        <!-- Right: Question & Options -->
+        <div class="lg:col-span-7 bg-white rounded-2xl border border-slate-200 p-5 sm:p-6 shadow-sm space-y-5">
+          <div class="space-y-2">
+            <span id="q-type-tag" class="inline-block text-[11px] font-semibold px-2.5 py-0.5 rounded-md bg-slate-100 text-slate-700 tamil-text"></span>
+            <h3 id="q-text" class="tamil-text text-base sm:text-lg font-bold text-slate-900 leading-relaxed"></h3>
+          </div>
+
+          <div id="options-container" class="space-y-2.5"></div>
+
+          <div class="pt-2 flex items-center justify-between gap-3 border-t border-slate-100">
+            <span class="text-[11px] text-slate-400">No back button • Auto-submits on 0s</span>
+            <button id="next-btn" type="button" disabled class="px-5 py-2.5 rounded-xl bg-indigo-600 disabled:bg-slate-200 disabled:text-slate-400 hover:bg-indigo-700 text-white text-sm font-semibold transition cursor-pointer">
+              Next Question →
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- VIEW 3: RESULT / LOCKED -->
+    <section id="view-result" class="hidden max-w-2xl mx-auto">
+      <div class="bg-white rounded-2xl border border-slate-200 shadow-sm p-6 sm:p-8 text-center space-y-5">
+        <div id="result-icon" class="w-14 h-14 mx-auto rounded-full flex items-center justify-center"></div>
+        <div class="space-y-1">
+          <h2 id="result-title" class="text-2xl font-bold text-slate-900"></h2>
+          <p id="result-subtitle" class="text-sm text-slate-600"></p>
+        </div>
+
+        <div class="grid grid-cols-3 gap-3 bg-slate-50 border border-slate-200 rounded-xl p-4">
+          <div>
+            <p class="text-[11px] font-semibold text-slate-500 uppercase">Score</p>
+            <p id="res-score" class="text-xl font-bold text-slate-900 mt-0.5"></p>
+          </div>
+          <div>
+            <p class="text-[11px] font-semibold text-slate-500 uppercase">Percentage</p>
+            <p id="res-pct" class="text-xl font-bold text-indigo-600 mt-0.5"></p>
+          </div>
+          <div>
+            <p class="text-[11px] font-semibold text-slate-500 uppercase">Status</p>
+            <p id="res-status" class="text-sm font-bold mt-1.5"></p>
+          </div>
+        </div>
+
+        <p class="text-xs text-slate-500">
+          Your score has been saved to the exam spreadsheet ledger. Re-entry is locked for this Roll Number and device.
+        </p>
+
+        <div class="flex flex-wrap items-center justify-center gap-3 pt-2">
+          <button id="res-download-csv" type="button" class="px-4 py-2.5 rounded-xl border border-slate-300 text-slate-700 hover:bg-slate-50 text-xs font-semibold transition cursor-pointer">
+            Download My Score (.csv)
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- VIEW 4: TEACHER PORTAL (ANALYTICS + SPREADSHEET LEDGER) -->
+    <section id="view-teacher" class="hidden space-y-5">
+      <!-- Top Portal Banner -->
+      <div class="bg-gradient-to-r from-slate-900 via-indigo-950 to-slate-900 rounded-2xl p-5 sm:p-6 text-white shadow-sm flex flex-wrap items-center justify-between gap-4">
+        <div class="space-y-1">
+          <div class="flex items-center gap-2">
+            <span class="px-2 py-0.5 rounded-md bg-indigo-500/20 border border-indigo-400/30 text-indigo-200 text-[10px] font-bold uppercase tracking-wider">Teacher Portal</span>
+            <span class="text-xs text-slate-400">PIN Protected • 300 Q Bank</span>
+          </div>
+          <h2 class="text-xl font-bold tracking-tight">Exam Analytics &amp; Spreadsheet Ledger</h2>
+          <p class="text-xs text-slate-300">Monitor student scores, security violations, roll-number locks, and export directly to Excel or Google Sheets.</p>
+        </div>
+        <div class="flex flex-wrap items-center gap-2">
+          <button id="export-csv-btn" type="button" class="px-3.5 py-2 rounded-xl bg-emerald-500 hover:bg-emerald-600 text-white text-xs font-semibold transition cursor-pointer shadow-sm">
+            Download Excel / Sheets (.csv)
+          </button>
+          <button id="copy-tsv-btn" type="button" class="px-3.5 py-2 rounded-xl bg-indigo-500 hover:bg-indigo-600 text-white text-xs font-semibold transition cursor-pointer shadow-sm">
+            Copy for Google Sheets
+          </button>
+          <button id="back-to-entry-btn" type="button" class="px-3.5 py-2 rounded-xl bg-white/10 hover:bg-white/20 text-white border border-white/20 text-xs font-semibold transition cursor-pointer">
+            Back to Exam
+          </button>
+        </div>
+      </div>
+
+      <div id="teacher-toast" class="hidden text-xs font-semibold text-emerald-900 bg-emerald-50 border border-emerald-200 rounded-xl px-4 py-2.5 shadow-xs"></div>
+
+      <!-- KPI Summary Cards -->
+      <div class="grid grid-cols-2 lg:grid-cols-4 gap-4">
+        <div class="bg-white rounded-2xl border border-slate-200 p-4 shadow-xs space-y-1">
+          <p class="text-[11px] font-semibold uppercase tracking-wider text-slate-500">Total Attempts</p>
+          <p id="kpi-total" class="text-2xl font-extrabold text-slate-900 tabular-nums">0</p>
+          <p class="text-[11px] text-slate-500">Recorded on this device</p>
+        </div>
+        <div class="bg-white rounded-2xl border border-slate-200 p-4 shadow-xs space-y-1">
+          <p class="text-[11px] font-semibold uppercase tracking-wider text-slate-500">Average Score</p>
+          <p id="kpi-avg" class="text-2xl font-extrabold text-indigo-600 tabular-nums">0%</p>
+          <p id="kpi-avg-raw" class="text-[11px] text-slate-500">0 / 300 avg marks</p>
+        </div>
+        <div class="bg-white rounded-2xl border border-slate-200 p-4 shadow-xs space-y-1">
+          <p class="text-[11px] font-semibold uppercase tracking-wider text-slate-500">Highest Score</p>
+          <p id="kpi-high" class="text-2xl font-extrabold text-emerald-600 tabular-nums">0%</p>
+          <p id="kpi-high-student" class="text-[11px] text-slate-500 truncate">No attempts yet</p>
+        </div>
+        <div class="bg-white rounded-2xl border border-slate-200 p-4 shadow-xs space-y-1">
+          <p class="text-[11px] font-semibold uppercase tracking-wider text-slate-500">Security Status</p>
+          <p id="kpi-status-mix" class="text-2xl font-extrabold text-slate-900 tabular-nums">0 / 0</p>
+          <p class="text-[11px] text-slate-500"><span class="text-emerald-600 font-semibold">Completed</span> vs <span class="text-red-600 font-semibold">Locked Out</span></p>
+        </div>
+      </div>
+
+      <!-- Visual Completion vs Violation Bar + Filters -->
+      <div class="bg-white rounded-2xl border border-slate-200 p-4 sm:p-5 shadow-xs space-y-4">
+        <div class="space-y-1.5">
+          <div class="flex items-center justify-between text-xs font-semibold text-slate-600">
+            <span>Attempt Integrity Breakdown</span>
+            <span id="integrity-label" class="tabular-nums">0% Clean • 0% Violation</span>
+          </div>
+          <div class="w-full h-2.5 bg-slate-100 rounded-full overflow-hidden flex">
+            <div id="bar-clean" class="h-full bg-emerald-500 transition-all duration-300" style="width: 0%"></div>
+            <div id="bar-locked" class="h-full bg-red-500 transition-all duration-300" style="width: 0%"></div>
+          </div>
+        </div>
+
+        <div class="grid grid-cols-1 sm:grid-cols-12 gap-3 pt-2 border-t border-slate-100">
+          <div class="sm:col-span-5">
+            <input id="teacher-search" type="text" placeholder="Search by Student Name or Roll No..." class="w-full px-3.5 py-2 rounded-xl border border-slate-300 text-xs focus:outline-none focus:ring-2 focus:ring-indigo-500" />
+          </div>
+          <div class="sm:col-span-3">
+            <select id="teacher-filter-status" class="w-full px-3 py-2 rounded-xl border border-slate-300 text-xs bg-white focus:outline-none focus:ring-2 focus:ring-indigo-500">
+              <option value="ALL">All Statuses</option>
+              <option value="COMPLETED">Completed Only</option>
+              <option value="LOCKED OUT">Locked Out (Violations)</option>
+            </select>
+          </div>
+          <div class="sm:col-span-4">
+            <select id="teacher-sort" class="w-full px-3 py-2 rounded-xl border border-slate-300 text-xs bg-white focus:outline-none focus:ring-2 focus:ring-indigo-500">
+              <option value="NEWEST">Sort: Newest First</option>
+              <option value="HIGHEST">Sort: Highest Score</option>
+              <option value="LOWEST">Sort: Lowest Score</option>
+              <option value="ROLL">Sort: Roll Number (A–Z)</option>
+            </select>
+          </div>
+        </div>
+
+        <!-- Student Ledger Table -->
+        <div class="overflow-x-auto border border-slate-200 rounded-xl">
+          <table class="w-full text-left border-collapse text-xs">
+            <thead>
+              <tr class="bg-slate-50 text-slate-600 border-b border-slate-200 uppercase text-[10px] tracking-wider">
+                <th class="py-3 px-3 font-bold">#</th>
+                <th class="py-3 px-3 font-bold">Student Name</th>
+                <th class="py-3 px-3 font-bold">Roll No</th>
+                <th class="py-3 px-3 font-bold">Score</th>
+                <th class="py-3 px-3 font-bold">%</th>
+                <th class="py-3 px-3 font-bold">Status</th>
+                <th class="py-3 px-3 font-bold">Violation / Notes</th>
+                <th class="py-3 px-3 font-bold">Timestamp</th>
+                <th class="py-3 px-3 font-bold text-right">Actions</th>
+              </tr>
+            </thead>
+            <tbody id="scoreboard-tbody" class="divide-y divide-slate-200 bg-white"></tbody>
+          </table>
+        </div>
+      </div>
+
+      <!-- Google Sheets Live Sync + Device Controls -->
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-4">
+        <div class="lg:col-span-7 bg-white rounded-2xl border border-slate-200 p-4 sm:p-5 shadow-xs space-y-3">
+          <div class="flex flex-wrap items-center justify-between gap-2">
+            <div>
+              <h3 class="text-xs font-bold uppercase tracking-wider text-slate-700">Google Sheets Live Auto-Sync (Optional)</h3>
+              <p class="text-[11px] text-slate-500">Paste your deployed Google Apps Script Web App URL to append every student attempt live.</p>
+            </div>
+            <button id="toggle-script-btn" type="button" class="text-[11px] font-semibold text-indigo-600 hover:text-indigo-800 cursor-pointer">
+              Show Setup Code
+            </button>
+          </div>
+          <div class="flex gap-2">
+            <input id="sheet-webhook-input" type="url" placeholder="https://script.google.com/macros/s/.../exec" class="flex-1 px-3 py-2 rounded-xl border border-slate-300 text-xs bg-slate-50 focus:bg-white focus:outline-none focus:ring-2 focus:ring-indigo-500" />
+            <button id="save-webhook-btn" type="button" class="px-4 py-2 rounded-xl bg-indigo-600 hover:bg-indigo-700 text-white text-xs font-semibold transition cursor-pointer shrink-0">
+              Save URL
+            </button>
+          </div>
+          <div id="apps-script-box" class="hidden bg-slate-900 text-slate-100 rounded-xl p-3 space-y-2">
+            <div class="flex items-center justify-between">
+              <span class="text-[10px] font-semibold uppercase tracking-wider text-slate-400">Apps Script Code (Extensions → Apps Script → Deploy Web App)</span>
+              <button id="copy-script-btn" type="button" class="text-[11px] font-semibold text-indigo-300 hover:text-white cursor-pointer">Copy Code</button>
+            </div>
+            <pre id="apps-script-pre" class="text-[11px] overflow-x-auto font-mono text-emerald-300 leading-relaxed"></pre>
+          </div>
+        </div>
+
+        <div class="lg:col-span-5 bg-white rounded-2xl border border-slate-200 p-4 sm:p-5 shadow-xs flex flex-col justify-between gap-3">
+          <div class="space-y-1">
+            <h3 class="text-xs font-bold uppercase tracking-wider text-slate-700">Device &amp; Lock Controls</h3>
+            <p class="text-[11px] text-slate-500">Default Teacher PIN: <strong>1010</strong>. Resetting device lock allows a new student to test on this shared device.</p>
+          </div>
+          <div class="flex flex-wrap gap-2">
+            <button id="reset-locks-btn" type="button" class="flex-1 px-3 py-2 rounded-xl bg-amber-50 hover:bg-amber-100 text-amber-800 border border-amber-200 text-xs font-semibold transition cursor-pointer">
+              Reset Device Lock
+            </button>
+            <button id="clear-all-scores-btn" type="button" class="px-3 py-2 rounded-xl bg-red-50 hover:bg-red-100 text-red-700 border border-red-200 text-xs font-semibold transition cursor-pointer">
+              Clear All Scores
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- TEACHER PIN MODAL -->
+  <div id="pin-modal" class="fixed inset-0 z-50 bg-slate-900/50 backdrop-blur-xs hidden items-center justify-center p-4">
+    <div class="bg-white rounded-2xl border border-slate-200 max-w-sm w-full p-6 space-y-4 shadow-xl">
+      <div class="space-y-1">
+        <h3 class="text-base font-bold text-slate-900">Teacher Portal Access</h3>
+        <p class="text-xs text-slate-500">Enter Teacher PIN (default: 1010) to view analytics, manage locks, and export spreadsheets.</p>
+      </div>
+      <input id="pin-input" type="password" inputmode="numeric" placeholder="Enter PIN" class="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 text-sm focus:outline-none focus:ring-2 focus:ring-indigo-500" />
+      <p id="pin-error" class="hidden text-xs text-red-600 font-medium">Incorrect PIN.</p>
+      <div class="flex items-center justify-end gap-2">
+        <button id="pin-cancel-btn" type="button" class="px-4 py-2 rounded-xl border border-slate-300 text-xs font-semibold text-slate-700 hover:bg-slate-50 cursor-pointer">Cancel</button>
+        <button id="pin-submit-btn" type="button" class="px-4 py-2 rounded-xl bg-indigo-600 hover:bg-indigo-700 text-xs font-semibold text-white cursor-pointer">Unlock Portal</button>
+      </div>
+    </div>
+  </div>
+
+<script>
+(() => {
+  "use strict";
+
+  const POEMS = {"L5_P1": {"title": "இயல் 5 • கம்பராமாயணம் — பாலகாண்டம் (ஆற்றுப்படலம்)", "text": "தாதுகு சோலை தோறும் சண்பகக் காடு தோறும்\nபோதவிழ் பொய்கை தோறும் புதுமணல் தடங்கள் தோறும்\nமாதவி வேலிப் பூக வனம்தொறும் வயல்கள் தோறும்\nஓதிய உடம்பு தோறும் உயிரென உலாயது அன்றே."}, "L5_P2": {"title": "இயல் 5 • கம்பராமாயணம் — பாலகாண்டம் (நாட்டுப்படலம்)", "text": "தண்டலை மயில்கள் ஆடத் தாமரை விளக்கம் தாங்கக்\nகொண்டல்கள் முழவின் ஏங்கக் குவளைகண் விழித்து நோக்கத்\nதெண்டிரை எழினி காட்டத் தேம்பிழி மகர யாழின்\nவண்டுகள் இனிது பாட மருதம்வீற் றிருக்கும் மாதோ."}, "L5_P3": {"title": "இயல் 5 • கம்பராமாயணம் — அயோத்தியா காண்டம் (கங்கைப்படலம்)", "text": "வெய்யோன்ஒளி தன்மேனியின் விரிசோதியின் மறையப்\nபொய்யோஎனும் இடையாளொடும் இளையானொடும் போனான்\nமையோமர கதமோமறி கடலோமழை முகிலோ\nஐயோஇவன் வடிவென்பதோர் அழியாஅழ குடையான்."}, "L5_P4": {"title": "இயல் 5 • கம்பராமாயணம் — அயோத்தியா காண்டம் (கங்கை காண் படலம்)", "text": "ஆழ நெடுந்திரை ஆறு கடந்திவர் போவாரோ\nவேழ நெடும்படை கண்டு விலங்கிடும் வில்லாளோ\nதோழமை என்றவர் சொல்லிய சொல்லொரு சொல்அன்றோ\nஏழமை வேடன் இறந்திலன் என்றெனை ஏசாரோ."}, "L5_P5": {"title": "இயல் 5 • கம்பராமாயணம் — யுத்த காண்டம் (கும்பகருணன் வதைப் படலம்)", "text": "உறங்கு கின்ற கும்ப கன்ன உங்கள் மாய வாழ்வெலாம்\nஇறங்கு கின்றது இன்று காணெ ழுந்தி ராய் எழுந்திராய்\nகறங்கு போல விற்பி டித்த கால தூதர் கையிலே\nஉறங்கு வாய் உறங்கு வாய் இனிக் கிடந்து உறங்குவாய்."}, "L5_NOOL": {"title": "இயல் 5 • கம்பராமாயணம் (நுழையும்முன் & நூல் வெளி)", "text": "நுழையும்முன்: 'கம்பன் இசைத்த கவியெல்லாம் நான்' என்று பாரதி பெருமைப்படுகிறார்.\nநூல் வெளி: கம்பர் தம் நூலுக்கு 'இராமாவதாரம்' எனப் பெயரிட்டார் (6 காண்டங்கள்).\nசோழநாட்டுத் திருவழுந்தூர்; சடையப்ப வள்ளலால் ஆதரிக்கப் பெற்றவர்."}, "L5_KURAL_1": {"title": "இயல் 5 • திருக்குறள் (அமைச்சு & பொருள்செயல் வகை)", "text": "1. கருவியும் காலமும் செய்கையும் செய்யும் அருவினையும் மாண்ட தமைச்சு.\n2. வன்கண் குடிகாத்தல் கற்றறிதல் ஆள்வினையோ டைந்துடன் மாண்ட தமைச்சு.\n3. மதிநுட்பம் நூலோ டுடையார்க் கதிநுட்பம் யாவுள முன்நிற் பவை.\n4. செயற்கை அறிந்தக் கடைத்தும் உலகத் தியற்கை அறிந்து செயல்.\n5. பொருளல் லவரைப் பொருளாகச் செய்யும் பொருளல்ல தில்லை பொருள்."}, "L5_KURAL_2": {"title": "இயல் 5 • திருக்குறள் (பொருள், கூடாநட்பு, பகைமாட்சி)", "text": "6. அறனீனும் இன்பமும் ஈனும் திறனறிந்து தீதின்றி வந்த பொருள்.\n8. குன்றேறி யானைப்போர் கண்டற்றால் தன்கைத்தொன் றுண்டாகச் செய்வான் வினை.\n9. செய்க பொருளைச் செறுநர் செருக்கறுக்கும் எஃகதனிற் கூரிய தில்.\n10. தொழுதகை யுள்ளும் படையொடுங்கும் ஒன்னார் அழுதகண் ணீரும் அனைத்து.\n12. அஞ்சும் அறியான் அமைவிலன் ஈகலான் தஞ்சம் எளியன் பகைக்கு."}, "L5_KURAL_3": {"title": "இயல் 5 • திருக்குறள் (குடிசெயல்வகை, நல்குரவு, கயமை)", "text": "13. ஆள்வினையும் ஆன்ற அறிவு மெனவிரண்டின் நீள்வினையால் நீளும் குடி.\n14. குற்றம் இலனாய்க் குடிசெய்து வாழ்வானைச் சுற்றமாச் சுற்றும் உலகு.\n15. இன்மையின் இன்னாத தியாதெனின் இன்மையின் இன்மையே இன்னா தது.\n19. தேவர் அனையர் கயவர் அவரும்தாம் மேவன செய்தொழுக லான்.\n20. சொல்லப் பயன்படுவர் சான்றோர்; கரும்புபோல் கொல்லப் பயன்படும் கீழ்."}, "L6_P1A": {"title": "இயல் 6 • சிலப்பதிகாரம் — மருவூர்ப்பாக்கம் (முற்பகுதி)", "text": "வண்ணமும் சுண்ணமும் தண்நறுஞ் சாந்தமும்\nபூவும் புகையும் மேவிய விரையும் பகர்வனர் திரிதரு நகர வீதியும்;\nபட்டினும் மயிரினும் பருத்தி நூலினும் கட்டு நுண்வினைக் காருகர் இருக்கையும்;\nதூசும் துகிரும் ஆரமும் அகிலும் மாசுஅறு முத்தும் மணியும் பொன்னும்\nஅருங்கல வெறுக்கையோடு அளந்துகடை அறியா வளம்தலை மயங்கிய நனந்தலை மறுகும்;\nபால்வகை தெரிந்த பகுதிப் பண்டமொடு கூலம் குவித்த கூல வீதியும்;"}, "L6_P1B": {"title": "இயல் 6 • சிலப்பதிகாரம் — மருவூர்ப்பாக்கம் (பிற்பகுதி)", "text": "காழியர், கூவியர், கள்நொடை ஆட்டியர், மீன்விலைப் பரதவர், வெள்உப்புப் பகருநர்,\nபாசவர், வாசவர், பல்நிண விலைஞரோடு ஓசுநர் செறிந்த ஊன்மலி இருக்கையும்;\nகஞ்ச காரரும் செம்புசெய் குநரும் மரம்கொல் தச்சரும் கருங்கைக் கொல்லரும்\nகண்ணுள் வினைஞரும் மண்ணீட்டு ஆளரும் பொன்செய் கொல்லரும் நன்கலம் தருநரும்\nதுன்ன காரரும் தோலின் துன்னரும் கிழியினும் கிடையினும் தொழில்பல பெருக்கிப்\nகுழலினும் யாழினும் குரல்முதல் ஏழும் வழுவின்றி இசைத்து வழித்திறம் காட்டும்\nஅரும்பெறல் மரபின் பெரும்பாண் இருக்கையும்; மறுஇன்றி விளங்கும் மருவூர்ப் பாக்கமும்."}, "L6_NOOL": {"title": "இயல் 6 • சிலப்பதிகாரம் (நூல் வெளி & தெரிந்து தெளிவோம்)", "text": "உரைப்பாட்டு மடை (உரையிடையிட்ட பாட்டுடைச் செய்யுள்).\nமூன்று காண்டம் (புகார், மதுரை, வஞ்சி), 30 காதைகள்.\nசீத்தலைச்சாத்தனார் 'அடிகள் நீரே அருளுக' என்றதால் இளங்கோவடிகள்\n'நாட்டுதும் யாம் ஓர் பாட்டுடைச்செய்யுள்' எனப் படைத்தார்."}, "L6_M1": {"title": "இயல் 6 • முத்தொள்ளாயிரம் — சேரநாடு", "text": "அள்ளல் பழனத்(து) அரக்காம்பல் வாயவிழ\nவெள்ளம்தீப் பட்ட(து) எனவெரீஇப் - புள்ளினம்தம்\nகைச்சிறகால் பார்ப்பொடுக்கும் கவ்வை உடைத்தரோ\nநச்சிலைவேல் கோக்கோதை நாடு."}, "L6_M2": {"title": "இயல் 6 • முத்தொள்ளாயிரம் — சோழநாடு", "text": "காவல் உழவர் களத்துஅகத்துப் போர்ஏறி\nநாவலோஓ என்றிசைக்கும் நாளோதை - காவலன்தன்\nகொல்யானை மேலிருந்து கூற்றிசைத்தால் போலுமே\nநல்யானைக் கோக்கிள்ளி நாடு."}, "L6_M3": {"title": "இயல் 6 • முத்தொள்ளாயிரம் — பாண்டியநாடு & நூல் வெளி", "text": "நந்தின் இளஞ்சினையும் புன்னைக் குவிமொட்டும்\nபந்தர் இளங்கமுகின் பாளையும் - சிந்தித்\nதிகழ்முத்தம் போல்தோன்றும் செம்மற்றே தென்னன்\nநகைமுத்த வெண்குடையான் நாடு."}, "L7_T1": {"title": "இயல் 7 • தேம்பாவணி — பாடல் 1 (2388) & முன்நிகழ்வு", "text": "பூக்கையைக் குவித்துப் பூவே புரிவொடு காக்கென்று அம்பூஞ்\nசேக்கையைப் பரப்பி இங்கண் திருந்திய அறத்தை யாவும்\nயாக்கையைப் பிணித்தென்று ஆக இனிதிலுள் அடக்கி வாய்ந்த\nஆக்கையை அடக்கிப் பூவோடு அழுங்கணீர் பொழிந்தான் மீதே."}, "L7_T2": {"title": "இயல் 7 • தேம்பாவணி — பாடல் 2 (2400)", "text": "வாய்மணி யாகக் கூறும் வாய்மையே மழைநீ ராகித்\nதாய்மணி யாக மார்பில் தயங்கியுள் குளிர வாழ்ந்தேன்\nதூய்மணி யாகத் தூவும் துளியிலது இளங்கூழ் வாடிக்\nகாய்மணி யாகு முன்னர்க் காய்ந்தெனக் காய்ந்தேன் அந்தோ."}, "L7_T3": {"title": "இயல் 7 • தேம்பாவணி — பாடல் 3 (2401)", "text": "விரிந்தன கொம்பில் கொய்த வீயென உள்ளம் வாட\nஎரிந்தன நுதிநச்சு அம்புண்டு இரும்புழைப் புண்போல் நோகப்\nபிரிந்தன புள்ளின் கானில் பெரிதழுது இரங்கித் தேம்பச்\nசரிந்தன அசும்பில் செல்லும் தடவிலா தனித்தேன் அந்தோ!"}, "L7_T4": {"title": "இயல் 7 • தேம்பாவணி — பாடல் 4 (2403)", "text": "உய்முறை அறியேன்; ஓர்ந்த உணர்வினொத்து உறுப்பும் இல்லா\nமெய்முறை அறியேன்; மெய்தான் விரும்பிய உணவு தேடச்\nசெய்முறை அறியேன்; கானில் செல்வழி அறியேன்; தாய்தன்\nகைமுறை அறிந்தேன் தாயும் கடிந்தெனைத் தனித்துப் போனாள்."}, "L7_T5": {"title": "இயல் 7 • தேம்பாவணி — பாடல் 5 (2410) & நூல் வெளி", "text": "நவமணி வடக்க யில்போல் நல்லறப் படலைப் பூட்டும்\nதவமணி மார்பன் சொன்ன தன்னிசைக்கு இசைகள் பாடத்\nதுவமணி மரங்கள் தோறும் துணர்அணிச் சுனைகள் தோறும்\nஉவமணி கானம்கொல் என்று ஒலித்து அழுவ போன்றே."}, "L7_AK": {"title": "இயல் 7 • அக்கறை — கல்யாண்ஜி (முழுப் பாடல் & நூல் வெளி)", "text": "சைக்கிளில் வந்த தக்காளிக் கூடை சரிந்து\nமுக்கால் சிவப்பில் உருண்டது அனைத்துத் திசைகளிலும் பழங்கள்\nதலைக்கு மேலே வேலை இருப்பதாய்க் கடந்தும் நடந்தும் அனைவரும் போயினர்\nபழங்களை விடவும் நசுங்கிப் போனது அடுத்த மனிதர்கள் மீதான அக்கறை."}, "L5_ILK": {"title": "இயல் 5 • இலக்கணம் — அகப்பொருள் இலக்கணம்", "text": "அகத்திணை: குறிஞ்சி, முல்லை, மருதம், நெய்தல், பாலை, கைக்கிளை, பெருந்திணை.\nஅகப்பாடலுக்குரிய கூறுகள்: முதற்பொருள் (நிலம், பொழுது),\nகருப்பொருள் (13 வகை), உரிப்பொருள்.\nபொழுது: பெரும்பொழுது (ஓர் ஆண்டின் 6 கூறுகள்), சிறுபொழுது (ஒரு நாளின் 6 கூறுகள்)."}, "L6_ILK": {"title": "இயல் 6 • இலக்கணம் — புறப்பொருள் இலக்கணம்", "text": "புறத்திணைகள் (12): வெட்சி, கரந்தை, வஞ்சி, காஞ்சி, நொச்சி, உழிஞை,\nதும்பை, வாகை, பாடாண், பொதுவியல், கைக்கிளை, பெருந்திணை.\nஅறம், பொருள், வீடு, கல்வி, வீரம், கொடை, புகழ் முதலிய\nபுறவொழுக்கங்கள் பற்றிக் கூறுவது புறப்பொருள் இலக்கணம்."}, "L7_ILK": {"title": "இயல் 7 • இலக்கணம் — பா வகை, அலகிடுதல்", "text": "யாப்பின் 6 உறுப்புகள்: எழுத்து, அசை, சீர், தளை, அடி, தொடை.\nநால்வகைப் பாக்கள்: வெண்பா (செப்பல்), ஆசிரியப்பா (அகவல்),\nகலிப்பா (துள்ளல்), வஞ்சிப்பா (தூங்கல்).\nஅலகிடுதல்: சீரைப் பிரித்து அசை பார்த்து வாய்பாடு காணுதல்."}};
+  const QUESTIONS = [{"lesson": "L5", "poemId": "L5_P1", "type": "சொல்லும் பொருளும்", "q": "'தாதுகு சோலை தோறும்' — இதில் 'தாது' என்பதன் பொருள் யாது?", "opts": ["மகரந்தத் தூள்", "தேன் துளி", "மரக்கிளை", "மணல் மேடு"], "ans": 0}, {"lesson": "L5", "poemId": "L5_P1", "type": "சொல்லும் பொருளும்", "q": "'போதவிழ் பொய்கை தோறும்' — இதில் 'போது' என்பதன் பொருள் என்ன?", "opts": ["அரும்பு (மலர்)", "வண்டு", "நீர்", "சோலை"], "ans": 0}, {"lesson": "L5", "poemId": "L5_P1", "type": "சொல்லும் பொருளும்", "q": "'மாதவி வேலிப் பூக வனம்தொறும்' — இதில் 'மாதவி வேலி' என்பது எதைக் குறிக்கிறது?", "opts": ["குருக்கத்திக் கொடி வேலி", "முல்லைக் கொடி வேலி", "மருத மர வேலி", "பவளமல்லி வேலி"], "ans": 0}, {"lesson": "L5", "poemId": "L5_P1", "type": "சொல்லும் பொருளும்", "q": "'பூக வனம்' என்ற தொடரில் 'பூகம்' என்பதன் பொருள் யாது?", "opts": ["கமுகு (பாக்கு மரம்)", "தென்னை மரம்", "சண்பக மரம்", "வாழை மரம்"], "ans": 0}, {"lesson": "L5", "poemId": "L5_P1", "type": "பாடல் பொருள்", "q": "'ஓதிய உடம்பு தோறும் உயிரென உலாயது அன்றே' — இவ்வடியில் பல உடல்களில் உயிரென உலவும் ஆறு எது?", "opts": ["சரயு ஆறு", "கங்கை ஆறு", "காவிரி ஆறு", "வையை ஆறு"], "ans": 0}, {"lesson": "L5", "poemId": "L5_P1", "type": "பாடல் வரி", "q": "கம்பராமாயண ஆற்றுப்படலத்தில் சரயு ஆறு பாயும் இடங்களில் இடம்பெறாதது எது?", "opts": ["மருத மலை", "சண்பகக் காடு", "புதுமணல் தடங்கள்", "நெல் வயல்கள்"], "ans": 0}, {"lesson": "L5", "poemId": "L5_P1", "type": "படலம்", "q": "'தாதுகு சோலை தோறும்' எனத் தொடங்கும் பாடல் இடம்பெற்ற காண்டம் மற்றும் படலம் எது?", "opts": ["பாலகாண்டம் - ஆற்றுப்படலம்", "பாலகாண்டம் - நாட்டுப்படலம்", "அயோத்தியா காண்டம் - கங்கைப்படலம்", "யுத்த காண்டம் - கும்பகருணன் வதைப் படலம்"], "ans": 0}, {"lesson": "L5", "poemId": "L5_P2", "type": "சொல்லும் பொருளும்", "q": "'தண்டலை மயில்கள் ஆட' — இதில் 'தண்டலை' என்பதன் பொருள் யாது?", "opts": ["குளிர்ந்த சோலை", "உயர்ந்த மலை", "வயல்வெளி", "ஆற்றங்கரை"], "ans": 0}, {"lesson": "L5", "poemId": "L5_P2", "type": "பாடல் பொருள்", "q": "மருத நிலக் காட்சியில் 'விளக்கம் தாங்கக்' (விளக்கு ஏந்துவதாக) கம்பர் குறிப்பிடும் மலர் எது?", "opts": ["தாமரை மலர்", "குவளை மலர்", "சண்பக மலர்", "செவ்வாம்பல் மலர்"], "ans": 0}, {"lesson": "L5", "poemId": "L5_P2", "type": "சொல்லும் பொருளும்", "q": "'கொண்டல்கள் முழவின் ஏங்க' — இதில் 'கொண்டல்' என்பதன் பொருள் யாது?", "opts": ["மேகம்", "காற்று", "மழை", "இடி"], "ans": 0}, {"lesson": "L5", "poemId": "L5_P2", "type": "பாடல் பொருள்", "q": "மருத நில நாடக அரங்கில் 'கண் விழித்து நோக்குவதாக' கூறப்படுவது எது?", "opts": ["குவளை மலர்", "தாமரை மலர்", "மயில்", "வண்டு"], "ans": 0}, {"lesson": "L5", "poemId": "L5_P2", "type": "சொல்லும் பொருளும்", "q": "'தெண்டிரை எழினி காட்ட' — இதில் 'எழினி' என்பதன் பொருள் யாது?", "opts": ["திரைச்சீலை", "மத்தளம்", "விளக்கு", "யாழ்"], "ans": 0}, {"lesson": "L5", "poemId": "L5_P2", "type": "பாடல் பொருள்", "q": "'தேம்பிழி மகர யாழின் வண்டுகள் இனிது பாட' — இங்கு வண்டுகளின் ரீங்காரம் எதனோடு ஒப்பிடப்படுகிறது?", "opts": ["மகர யாழின் தேனிசை", "முழவின் ஓசை", "அலைகளின் ஓசை", "குயிலின் கூவல்"], "ans": 0}, {"lesson": "L5", "poemId": "L5_P2", "type": "இலக்கிய நயம்", "q": "பாலகாண்டம் நாட்டுப்படலத்தில் இயற்கை கொலு வீற்றிருக்கும் காட்சி எவ்வாறு உருவகப்படுத்தப்பட்டுள்ளது?", "opts": ["மருத நிலத்தில் நடைபெறும் கலைநிகழ்வு (நாடக அரங்கம்)", "போர்க்களப் பாசறை", "கடல் வணிக நகரம்", "வேடர்களின் காட்டு வாழ்க்கை"], "ans": 0}, {"lesson": "L5", "poemId": "L5_P3", "type": "சொல்லும் பொருளும்", "q": "'வெய்யோன் ஒளி தன்மேனியின் விரிசோதியின் மறைய' — இதில் 'வெய்யோன்' யார்?", "opts": ["சூரியன்", "சந்திரன்", "இராமன்", "இலக்குவன்"], "ans": 0}, {"lesson": "L5", "poemId": "L5_P3", "type": "பாடல் பொருள்", "q": "'பொய்யோ எனும் இடையாளொடும் இளையானொடும் போனான்' — இதில் 'பொய்யோ எனும் இடையாள்' யார்?", "opts": ["சீதை", "கௌசலை", "கூனி", "கைகேயி"], "ans": 0}, {"lesson": "L5", "poemId": "L5_P3", "type": "பாடல் பொருள்", "q": "'இளையானொடும் போனான்' — இவ்வடியில் 'இளையான்' எனக் குறிப்பிடப்படுபவர் யார்?", "opts": ["இலக்குவன்", "பரதன்", "சத்துருக்கன்", "குகன்"], "ans": 0}, {"lesson": "L5", "poemId": "L5_P3", "type": "பாடல் பொருள்", "q": "'மையோ மரகதமோ மறிகடலோ மழை முகிலோ' — இப்பாடல் அடியில் இடம்பெறாத நிறம் எது? (CBSE PYQ)", "opts": ["பழுப்பு", "கருமை", "பச்சை", "நீலம்"], "ans": 0}, {"lesson": "L5", "poemId": "L5_P3", "type": "சொல்லும் பொருளும்", "q": "'மறி கடல்' என்பதன் பொருள் யாது?", "opts": ["அலைகள் மோதும் கடல்", "வற்றிய கடல்", "ஆழமற்ற கடல்", "பவளக் கடல்"], "ans": 0}, {"lesson": "L5", "poemId": "L5_P3", "type": "பாடல் பொருள்", "q": "'ஐயோ இவன் வடிவென்பதோர் அழியா அழகுடையான்' — இங்குக் கம்பர் 'ஐயோ' என்ற சொல்லைப் பயன்படுத்தியதன் நோக்கம் என்ன?", "opts": ["இராமனின் ஒப்பற்ற அழகைச் சொல்லி முடிக்க இயலாத வியப்பு", "துன்பத்தை வெளிப்படுத்தல்", "சினத்தை வெளிப்படுத்தல்", "அச்சத்தைக் காட்டுதல்"], "ans": 0}, {"lesson": "L5", "poemId": "L5_P4", "type": "சொல்லும் பொருளும்", "q": "'ஆழ நெடுந்திரை ஆறு கடந்திவர் போவாரோ' — இதில் 'நெடுந்திரை' என்பது எதைக் குறிக்கிறது?", "opts": ["பெரிய அலைகள்", "பெரிய படகு", "நீண்ட கரை", "ஆழமான சுழி"], "ans": 0}, {"lesson": "L5", "poemId": "L5_P4", "type": "சொல்லும் பொருளும்", "q": "'வேழ நெடும்படை கண்டு விலங்கிடும் வில்லாளோ' — இதில் 'வேழம்' என்பதன் பொருள் யாது?", "opts": ["யானை", "குதிரை", "தேர்", "வில்"], "ans": 0}, {"lesson": "L5", "poemId": "L5_P4", "type": "கூற்று", "q": "'தோழமை என்றவர் சொல்லிய சொல்லொரு சொல்அன்றோ' — இது யாருடைய கூற்று?", "opts": ["குகன்", "இராமன்", "பரதன்", "லட்சுமணன்"], "ans": 0}, {"lesson": "L5", "poemId": "L5_P4", "type": "பாடல் பொருள்", "q": "குகன் யாரது படையைக் கண்டு அஞ்சாமல் கங்கையைக் கடக்க விடமாட்டேன் என்கிறான்?", "opts": ["பரதன்", "இராவணன்", "சனகன்", "சுக்ரீவன்"], "ans": 0}, {"lesson": "L5", "poemId": "L5_P4", "type": "பாடல் பொருள்", "q": "'ஏழமை வேடன் இறந்திலன் என்றெனை ஏசாரோ' — இதில் 'ஏழமை வேடன்' என்பதன் பொருள் என்ன?", "opts": ["அற்பனாகிய வேடன் (தன்னடக்கம்)", "பலம் மிக்க வேடன்", "செல்வந்த வேடன்", "அறிவற்ற வேடன்"], "ans": 0}, {"lesson": "L5", "poemId": "L5_P5", "type": "சொல்லும் பொருளும்", "q": "'உறங்கு கின்ற கும்ப கன்ன உங்கள் மாய வாழ்வெலாம்' — இதில் 'மாய வாழ்வு' என்பது எதைக் குறிக்கிறது?", "opts": ["பொய்யான வாழ்வு", "மகிழ்ச்சியான வாழ்வு", "நீண்ட வாழ்வு", "அற வாழ்வு"], "ans": 0}, {"lesson": "L5", "poemId": "L5_P5", "type": "சந்த நயம்", "q": "'உறங்கு கின்ற கும்ப கன்ன...' பாடலில் அமைந்துள்ள சந்தம் எதைப் போன்றது?", "opts": ["உலக்கையால் மாறி மாறி இடிக்கும் ஓசை", "யாழ் இசையின் ஓசை", "அலைகளின் ஓசை", "பறை முழங்கும் ஓசை"], "ans": 0}, {"lesson": "L5", "poemId": "L5_P5", "type": "சொல்லும் பொருளும்", "q": "'கறங்கு போல விற்பிடித்த கால தூதர் கையிலே' — இதில் 'கறங்கு' என்பதன் பொருள் யாது?", "opts": ["காற்றாடி", "வில்", "மின்னல்", "அம்பு"], "ans": 0}, {"lesson": "L5", "poemId": "L5_P5", "type": "பாடல் பொருள்", "q": "'கால தூதர் கையிலே இனிக் கிடந்து உறங்குவாய்' என்பதன் உட்பொருள் யாது?", "opts": ["போர்க்களத்தில் மரணம் நிச்சயம்", "அரண்மனையில் ஓய்வெடுப்பாய்", "நட்புடன் வாழ்வாய்", "காட்டிற்குச் செல்வாய்"], "ans": 0}, {"lesson": "L5", "poemId": "L5_NOOL", "type": "நுழையும்முன்", "q": "'கம்பன் இசைத்த கவியெல்லாம் நான்' என்று பெருமைப்பட்ட கவிஞர் யார்?", "opts": ["பாரதியார்", "பாரதிதாசன்", "கண்ணதாசன்", "நாமக்கல் கவிஞர்"], "ans": 0}, {"lesson": "L5", "poemId": "L5_NOOL", "type": "நூல் வெளி", "q": "கம்பர் தாம் இயற்றிய இராமாயணத்திற்கு இட்ட பெயர் யாது? அதில் எத்தனை காண்டங்கள் உள்ளன?", "opts": ["இராமாவதாரம், 6 காண்டங்கள்", "இராமகாதை, 5 காண்டங்கள்", "கம்பராமாயணம், 3 காண்டங்கள்", "இராமசரிதம், 7 காண்டங்கள்"], "ans": 0}, {"lesson": "L5", "poemId": "L5_NOOL", "type": "நூல் வெளி", "q": "'விருத்தம் என்னும் ஒண்பாவிற்கு உயர் கம்பன்' — இதில் கம்பரின் ஊர் மற்றும் ஆதரித்த வள்ளல் யார்?", "opts": ["திருவழுந்தூர், சடையப்ப வள்ளல்", "உறையூர், பாரி வள்ளல்", "திருவாரூர், சந்தாசாகிப்", "மயிலாடுதுறை, சீதக்காதி"], "ans": 0}, {"lesson": "L5", "poemId": "L5_NOOL", "type": "நூல் வெளி", "q": "கம்பர் இயற்றிய நூல்களில் தவறானது எது?", "opts": ["நறுந்தொகை", "சடகோபர் அந்தாதி", "திருக்கை வழக்கம்", "சிலைஎழுபது"], "ans": 0}, {"lesson": "L5", "poemId": "L5_NOOL", "type": "நூல் வெளி", "q": "கம்பரைப் பற்றிய முதுமொழிகளில் சரியானது எது?", "opts": ["கம்பன் வீட்டுக் கட்டுத்தறியும் கவிபாடும்", "கல்வியில் சிறந்தவர் இளங்கோ", "உரைநடையின் தந்தை கம்பர்", "பாவேந்தர் கம்பர்"], "ans": 0}, {"lesson": "L5", "poemId": "L5_KURAL_1", "type": "திருக்குறள்", "q": "அமைச்சருக்குரிய ஐந்து பண்புகளாக வள்ளுவர் 'வன்கண் குடிகாத்தல்...' குறளில் எதைக் கூறவில்லை?", "opts": ["செல்வம் சேர்த்தல்", "மனவலிமை (வன்கண்)", "குடிகளைக் காத்தல்", "விடாமுயற்சி (ஆள்வினை)"], "ans": 0}, {"lesson": "L5", "poemId": "L5_KURAL_1", "type": "திருக்குறள்", "q": "'செயற்கை அறிந்தக் கடைத்தும் உலகத் தியற்கை அறிந்து செயல்' — இதில் 'செயற்கை' என்பது எதைக் குறிக்கிறது?", "opts": ["நூல்வழியாக அறிந்த முறைகள்", "தொழில்நுட்பம்", "இயற்கை வளம்", "போர் முறை"], "ans": 0}, {"lesson": "L5", "poemId": "L5_KURAL_1", "type": "திருக்குறள் அணி", "q": "'பொருளல் லவரைப் பொருளாகச் செய்யும் பொருளல்ல தில்லை பொருள்' — இக்குறளில் பயின்று வரும் அணி எது?", "opts": ["சொல் பின்வருநிலை அணி", "சொற்பொருள் பின்வருநிலை அணி", "உவமை அணி", "வஞ்சப்புகழ்ச்சி அணி"], "ans": 0}, {"lesson": "L5", "poemId": "L5_KURAL_2", "type": "திருக்குறள் அணி", "q": "'குன்றேறி யானைப்போர் கண்டற்றால் தன்கைத்தொன் றுண்டாகச் செய்வான் வினை' — இதில் 'அற்றால்' என்பது எவ்வகை அணிக்கு உரியது?", "opts": ["உவமை அணி", "எடுத்துக்காட்டு உவமையணி", "உருவக அணி", "தற்குறிப்பேற்ற அணி"], "ans": 0}, {"lesson": "L5", "poemId": "L5_KURAL_2", "type": "திருக்குறள்", "q": "'செய்க பொருளைச் செறுநர் செருக்கறுக்கும் எஃகதனிற் கூரிய தில்' — இதில் 'எஃகு' என்பதன் பொருள் யாது?", "opts": ["கூர்மையான ஆயுதம் (வேல்/வாள்)", "செல்வம்", "பகைவர்", "அறிவு"], "ans": 0}, {"lesson": "L5", "poemId": "L5_KURAL_2", "type": "திருக்குறள்", "q": "'தொழுதகை யுள்ளும் படையொடுங்கும் ஒன்னார் அழுதகண் ணீரும் அனைத்து' — இதில் 'ஒன்னார்' என்பதன் பொருள் யாது?", "opts": ["பகைவர்", "நண்பர்", "அமைச்சர்", "அரசர்"], "ans": 0}, {"lesson": "L5", "poemId": "L5_KURAL_2", "type": "திருக்குறள்", "q": "'அஞ்சும் அறியான் அமைவிலன் ஈகலான் தஞ்சம் எளியன் பகைக்கு' — இக்குறளில் 'ஈகலான்' என்பது யாரைக் குறிக்கிறது?", "opts": ["பிறர்க்குக் கொடுத்து உதவாதவர்", "பயப்படுபவர்", "அறியாதவர்", "பண்பு இல்லாதவர்"], "ans": 0}, {"lesson": "L5", "poemId": "L5_KURAL_3", "type": "திருக்குறள்", "q": "'ஆள்வினையும் ஆன்ற அறிவு மெனவிரண்டின் நீள்வினையால் நீளும் குடி' — குடி உயரத் தேவையான இரண்டு பண்புகள் யாவை?", "opts": ["விடாமுயற்சி, சிறந்த அறிவாற்றல்", "செல்வம், படைவலிமை", "அதிகாரம், நட்பு", "பிறப்பு, புகழ்"], "ans": 0}, {"lesson": "L5", "poemId": "L5_KURAL_3", "type": "திருக்குறள் அணி", "q": "'இன்மையின் இன்னாத தியாதெனின் இன்மையின் இன்மையே இன்னா தது' — இக்குறளில் பயின்று வரும் அணி எது?", "opts": ["சொற்பொருள் பின்வருநிலை அணி", "சொல் பின்வருநிலை அணி", "வஞ்சப்புகழ்ச்சி அணி", "உவமை அணி"], "ans": 0}, {"lesson": "L5", "poemId": "L5_KURAL_3", "type": "திருக்குறள் அணி", "q": "'தேவர் அனையர் கயவர் அவரும்தாம் மேவன செய்தொழுக லான்' — இக்குறளில் பயின்று வரும் அணி எது? (CBSE PYQ)", "opts": ["வஞ்சப்புகழ்ச்சி அணி", "உவமை அணி", "சொல் பின்வருநிலை அணி", "தற்குறிப்பேற்ற அணி"], "ans": 0}, {"lesson": "L5", "poemId": "L5_KURAL_3", "type": "திருக்குறள்", "q": "'சொல்லப் பயன்படுவர் சான்றோர்; கரும்புபோல் கொல்லப் பயன்படும் கீழ்' — இதில் 'கீழ்' என்பது யாரைக் குறிக்கிறது?", "opts": ["கயவர்", "அமைச்சர்", "பகைவர்", "சான்றோர்"], "ans": 0}, {"lesson": "L6", "poemId": "L6_P1A", "type": "சொல்லும் பொருளும்", "q": "'வண்ணமும் சுண்ணமும் தண்நறுஞ் சாந்தமும்' — இதில் 'சுண்ணம்' என்பதன் பொருள் யாது?", "opts": ["நறுமணப்பொடி", "சுண்ணாம்பு", "வண்ணக்குழம்பு", "சந்தனம்"], "ans": 0}, {"lesson": "L6", "poemId": "L6_P1A", "type": "இலக்கணக் குறிப்பு", "q": "'வண்ணமும் சுண்ணமும்' — இலக்கணக் குறிப்பு தருக. (CBSE PYQ)", "opts": ["எண்ணும்மை", "உம்மைத்தொகை", "முற்றும்மை", "அன்மொழித்தொகை"], "ans": 0}, {"lesson": "L6", "poemId": "L6_P1A", "type": "சொல்லும் பொருளும்", "q": "'பட்டினும் மயிரினும் பருத்தி நூலினும் கட்டு நுண்வினைக் காருகர் இருக்கையும்' — இதில் 'காருகர்' என்பவர் யார்?", "opts": ["நெய்பவர் (சாலியர்)", "ஓவியர்", "சிற்பி", "தச்சர்"], "ans": 0}, {"lesson": "L6", "poemId": "L6_P1A", "type": "சொல்லும் பொருளும்", "q": "'தூசும் துகிரும் ஆரமும் அகிலும்' — இதில் 'தூசு' மற்றும் 'துகிர்' ஆகியவற்றின் பொருள்கள் முறையே யாவை?", "opts": ["பட்டு, பவளம்", "பருத்தி, முத்து", "பொன், மணி", "சந்தனம், அகில்"], "ans": 0}, {"lesson": "L6", "poemId": "L6_P1A", "type": "சொல்லும் பொருளும்", "q": "'அருங்கல வெறுக்கையோடு அளந்துகடை அறியா' — இதில் 'வெறுக்கை' என்பதன் பொருள் யாது?", "opts": ["செல்வம்", "வறுமை", "வணிகம்", "கலம்"], "ans": 0}, {"lesson": "L6", "poemId": "L6_P1A", "type": "பாடல் பொருள்", "q": "'நனந்தலை மறுகும்' என்பதில் 'மறுகு' என்பது எதைக் குறிக்கிறது?", "opts": ["வணிக வீதி (தெரு)", "கடற்கரை", "அரண்மனை", "வயல்"], "ans": 0}, {"lesson": "L6", "poemId": "L6_P1A", "type": "பாடல் பொருள்", "q": "'கூலம் குவித்த கூல வீதியும்' — இங்குக் குறிப்பிடப்படும் எட்டுவகைத் தானியங்களில் (கூலம்) பொருந்தாதது எது?", "opts": ["தென்னை", "வரகு", "இறுங்கு (சோளம்)", "தோரைநெல்"], "ans": 0}, {"lesson": "L6", "poemId": "L6_P1B", "type": "சொல்லும் பொருளும்", "q": "சிலப்பதிகாரத்தில் 'காழியர்' மற்றும் 'கூவியர்' என அழைக்கப்படுவோர் முறையே யார்?", "opts": ["பிட்டு விற்போர், அப்பம் விற்போர்", "வெற்றிலை விற்போர், எண்ணெய் விற்போர்", "மீன் விற்போர், உப்பு விற்போர்", "நறுமணப் பொருள் விற்போர், கள் விற்போர்"], "ans": 0}, {"lesson": "L6", "poemId": "L6_P1B", "type": "சொல்லும் பொருளும்", "q": "'பாசவர், வாசவர், பல்நிண விலைஞரோடு ஓசுநர்' — இதில் 'பாசவர்' மற்றும் 'வாசவர்' என்போர் யார்?", "opts": ["வெற்றிலை விற்போர், நறுமணப் பொருள் விற்போர்", "பூ விற்போர், பட்டு விற்போர்", "எண்ணெய் விற்போர், இறைச்சி விற்போர்", "உப்பு விற்போர், மீன் விற்போர்"], "ans": 0}, {"lesson": "L6", "poemId": "L6_P1B", "type": "சொல்லும் பொருளும்", "q": "'ஓசுநர் செறிந்த ஊன்மலி இருக்கையும்' — இதில் 'ஓசுநர்' மற்றும் 'பல்நிண விலைஞர்' என்போர் முறையே யார்?", "opts": ["எண்ணெய் விற்போர், பலவகையான புலால்/இறைச்சி விற்போர்", "பொன் விற்போர், செம்பு செய்வோர்", "ஓவியர், சிற்பி", "தையற்காரர், தோல் தைப்பவர்"], "ans": 0}, {"lesson": "L6", "poemId": "L6_P1B", "type": "சொல்லும் பொருளும்", "q": "'கண்ணுள் வினைஞரும் மண்ணீட்டு ஆளரும்' — இவர்கள் முறையே எத்தொழில் செய்வோர்?", "opts": ["ஓவியர், சிற்பி", "தச்சர், கொல்லர்", "நெசவாளர், தையற்காரர்", "பொற்கொல்லர், பாணர்"], "ans": 0}, {"lesson": "L6", "poemId": "L6_P1B", "type": "சொல்லும் பொருளும்", "q": "'கிழியினும் கிடையினும் தொழில்பல பெருக்கி' — இதில் 'கிழி' என்பதன் பொருள் யாது?", "opts": ["துணி", "கட்டை", "தோல்", "செம்பு"], "ans": 0}, {"lesson": "L6", "poemId": "L6_P1B", "type": "சொல்லும் பொருளும்", "q": "'கஞ்ச காரரும் செம்புசெய் குநரும்' — இதில் 'கஞ்ச காரர்' என்போர் எதனால் பாத்திரம் செய்வோர்?", "opts": ["வெண்கலம்", "இரும்பு", "பொன்", "மண்"], "ans": 0}, {"lesson": "L6", "poemId": "L6_P1B", "type": "சொல்லும் பொருளும்", "q": "'துன்ன காரரும் தோலின் துன்னரும்' — இதில் 'துன்ன காரர்' என்போர் யார்?", "opts": ["தையற்காரர்", "சிற்பிகள்", "ஓவியர்கள்", "கொல்லர்கள்"], "ans": 0}, {"lesson": "L6", "poemId": "L6_P1B", "type": "பாடல் பொருள்", "q": "'குழலினும் யாழினும் குரல்முதல் ஏழும் வழுவின்றி இசைத்து' — ஏழு இசைகளின் வரிசையில் முதலாவதும் இறுதியும் எவை?", "opts": ["குரல், தாரம்", "துத்தம், விளரி", "கைக்கிளை, உழை", "இளி, குரல்"], "ans": 0}, {"lesson": "L6", "poemId": "L6_P1B", "type": "பாடல் பொருள்", "q": "மருவூர்ப்பாக்கத்தில் இசை வல்லுநர்களான பெரும்பாணர்கள் வாழும் பகுதி எவ்வாறு அழைக்கப்பட்டது?", "opts": ["பெரும்பாண் இருக்கை", "ஊன்மலி இருக்கை", "காருகர் இருக்கை", "கூல வீதி"], "ans": 0}, {"lesson": "L6", "poemId": "L6_P1B", "type": "பகுபத உறுப்பிலக்கணம்", "q": "'மயங்கிய' என்ற சொல்லின் பகுபத உறுப்பிலக்கணத்தில் 'ய்' என்பது என்ன?", "opts": ["உடம்படுமெய்", "இறந்தகால இடைநிலை", "சந்தி", "பெயரெச்ச விகுதி"], "ans": 0}, {"lesson": "L6", "poemId": "L6_NOOL", "type": "தெரிந்து தெளிவோம்", "q": "சிலப்பதிகாரத்தில் 'உரைப்பாட்டு மடை' என்பது எதைக் குறிக்கிறது?", "opts": ["உரைநடைப்பாங்கில் அமைந்திருக்கும் பாட்டு", "வயலுக்கு நீர் பாய்ச்சும் மடை", "வெண்பா யாப்பு", "அந்தாதித் தொடை"], "ans": 0}, {"lesson": "L6", "poemId": "L6_NOOL", "type": "தெரிந்து தெளிவோம்", "q": "காவிரிப்பூம்பட்டினத்திலிருந்து மதுரைக்குக் கோவலனையும் கண்ணகியையும் அழைத்துச் சென்றவர் யார்?", "opts": ["கவுந்தியடிகள்", "மாதவி", "மணிமேகலை", "சீத்தலைச்சாத்தனார்"], "ans": 0}, {"lesson": "L6", "poemId": "L6_NOOL", "type": "தெரிந்து தெளிவோம்", "q": "மதுரையில் கணவனை இழந்த கண்ணகி வைகையின் தென்கரை வழியாக எங்கு சென்று வேங்கைக் கானலை அடைந்தாள்?", "opts": ["நெடுவேள் குன்றம் (சுருளி மலை)", "திருமால்குன்றம் (அழகர் மலை)", "தென்னவன் சிறுமலை", "கொடும்பாளூர்"], "ans": 0}, {"lesson": "L6", "poemId": "L6_NOOL", "type": "நூல் வெளி", "q": "'அடிகள் நீரே அருளுக' என்று இளங்கோவடிகளிடம் கூறியவர் யார்? அதற்கு இளங்கோவடிகள் கூறிய மறுமொழி எது?", "opts": ["சீத்தலைச்சாத்தனார்; 'நாட்டுதும் யாம் ஓர் பாட்டுடைச்செய்யுள்'", "கம்பர்; 'கவிதை பாடுவோம்'", "நக்கீரர்; 'நெற்றிக்கண் திறப்பினும்'", "பூரணர்; 'திருமந்திரம் அருளுக'"], "ans": 0}, {"lesson": "L6", "poemId": "L6_NOOL", "type": "நூல் வெளி", "q": "சிலப்பதிகாரத்தின் மூன்று காண்டங்கள் மற்றும் மொத்தக் காதைகள் எத்தனை?", "opts": ["புகார், மதுரை, வஞ்சி — 30 காதைகள்", "பால, அயோத்தியா, யுத்த — 36 காதைகள்", "மதுரை, கூடல், திருவாலவாய் — 64 காதைகள்", "அறம், பொருள், இன்பம் — 133 காதைகள்"], "ans": 0}, {"lesson": "L6", "poemId": "L6_NOOL", "type": "நூல் வெளி", "q": "சிலப்பதிகாரத்திற்கு வழங்கும் சிறப்புப் பெயர்களில் பொருந்தாதது எது?", "opts": ["வேதக் காப்பியம்", "முத்தமிழ்க்காப்பியம்", "குடிமக்கள் காப்பியம்", "இரட்டைக்காப்பியம் (மணிமேகலையுடன்)"], "ans": 0}, {"lesson": "L6", "poemId": "L6_NOOL", "type": "காதை", "q": "மருவூர்ப்பாக்கம் பாடப்பகுதி சிலப்பதிகாரத்தின் எந்தக் காண்டம் மற்றும் காதையில் இடம்பெற்றுள்ளது?", "opts": ["புகார்க்காண்டம் - இந்திரவிழா ஊரெடுத்த காதை", "மதுரைக்காண்டம் - ஊர்காண்காதை", "புகார்க்காண்டம் - காடுகாண் காதை", "வஞ்சிக்காண்டம் - நடுகற்காதை"], "ans": 0}, {"lesson": "L6", "poemId": "L6_M1", "type": "சொல்லும் பொருளும்", "q": "'அள்ளல் பழனத்(து) அரக்காம்பல் வாயவிழ' — இதில் 'அள்ளல்' மற்றும் 'பழனம்' என்பவற்றின் பொருள்கள் முறையே யாவை? (CBSE PYQ)", "opts": ["சேறு, நீர் மிக்க வயல்", "வயல், சேறு", "குளம், ஆறு", "மணல், கடல்"], "ans": 0}, {"lesson": "L6", "poemId": "L6_M1", "type": "இலக்கணக் குறிப்பு", "q": "'வெள்ளம் தீப் பட்ட(து) என வெரீஇப்' — இதில் 'வெரீஇ' என்பது எவ்வகை அளபெடை?", "opts": ["சொல்லிசையளபெடை", "செய்யுளிசையளபெடை", "இன்னிசையளபெடை", "ஒற்றளபெடை"], "ans": 0}, {"lesson": "L6", "poemId": "L6_M1", "type": "சொல்லும் பொருளும்", "q": "'கைச்சிறகால் பார்ப்பொடுக்கும் கவ்வை உடைத்தரோ' — இதில் 'பார்ப்பு' என்பதன் பொருள் யாது?", "opts": ["குஞ்சு", "கூடு", "சிறகு", "தாய்"], "ans": 0}, {"lesson": "L6", "poemId": "L6_M1", "type": "அணி", "q": "சேரநாட்டுப் பாடலில் 'செவ்வாம்பல் மலர்ந்ததைத் தீப்பற்றியதாகப் பறவைகள் அஞ்சின' எனக் கூறுவதில் அமைந்துள்ள அணி எது?", "opts": ["தற்குறிப்பேற்ற அணி", "உவமை அணி", "வஞ்சப்புகழ்ச்சி அணி", "உருவக அணி"], "ans": 0}, {"lesson": "L6", "poemId": "L6_M1", "type": "பாடல் பொருள்", "q": "'நச்சிலைவேல் கோக்கோதை நாடு' — இதில் 'கோக்கோதை' எந்த நாட்டு மன்னன்?", "opts": ["சேரநாடு", "சோழநாடு", "பாண்டியநாடு", "பல்லவநாடு"], "ans": 0}, {"lesson": "L6", "poemId": "L6_M2", "type": "சொல்லும் பொருளும்", "q": "'நாவலோஓ என்றிசைக்கும் நாளோதை' — இதில் 'நாவலோ' என்பதன் பொருள் யாது?", "opts": ["நாள் வாழ்க என்பது போன்ற வாழ்த்து", "போர் முழக்கம்", "அபாயக் குரல்", "மழைக்கான அழைப்பு"], "ans": 0}, {"lesson": "L6", "poemId": "L6_M2", "type": "பாடல் பொருள்", "q": "சோழநாட்டுப் பாடலில் உழவர்கள் எதன் மீது ஏறி நின்று 'நாவலோ' என அழைக்கின்றனர்?", "opts": ["களத்தில் உள்ள நெற்போர்", "மரத்தின் கிளை", "யானையின் முதுகு", "கோட்டை மதில்"], "ans": 0}, {"lesson": "L6", "poemId": "L6_M2", "type": "இலக்கணக் குறிப்பு", "q": "'கொல்யானை மேலிருந்து கூற்றிசைத்தால் போலுமே' — இதில் 'கொல்யானை' என்பதன் இலக்கணக் குறிப்பு யாது?", "opts": ["வினைத்தொகை", "பண்புத்தொகை", "உவமைத்தொகை", "வேற்றுமைத்தொகை"], "ans": 0}, {"lesson": "L6", "poemId": "L6_M2", "type": "அணி & மன்னன்", "q": "'நல்யானைக் கோக்கிள்ளி நாடு' — இப்பாடலில் பயின்று வரும் அணி மற்றும் நாடு எது?", "opts": ["உவமை அணி, சோழநாடு", "தற்குறிப்பேற்ற அணி, சேரநாடு", "உருவக அணி, பாண்டியநாடு", "எடுத்துக்காட்டு உவமையணி, சோழநாடு"], "ans": 0}, {"lesson": "L6", "poemId": "L6_M3", "type": "சொல்லும் பொருளும்", "q": "'நந்தின் இளஞ்சினையும் புன்னைக் குவிமொட்டும்' — இதில் 'நந்து' என்பதன் பொருள் யாது?", "opts": ["சங்கு", "நண்டு", "ஆமை", "முத்து"], "ans": 0}, {"lesson": "L6", "poemId": "L6_M3", "type": "சொல்லும் பொருளும்", "q": "'பந்தர் இளங்கமுகின் பாளையும்' — இதில் 'கமுகு' என்பது எந்த மரத்தைக் குறிக்கிறது?", "opts": ["பாக்கு மரம்", "தென்னை மரம்", "பனை மரம்", "வாழை மரம்"], "ans": 0}, {"lesson": "L6", "poemId": "L6_M3", "type": "இலக்கணக் குறிப்பு", "q": "'குவிமொட்டு' மற்றும் 'வெண்குடை' ஆகியவற்றின் இலக்கணக் குறிப்புகள் முறையே யாவை?", "opts": ["வினைத்தொகை, பண்புத்தொகை", "பண்புத்தொகை, வினைத்தொகை", "உவமைத்தொகை, உம்மைத்தொகை", "வேற்றுமைத்தொகை, அன்மொழித்தொகை"], "ans": 0}, {"lesson": "L6", "poemId": "L6_M3", "type": "பாடல் பொருள்", "q": "'தென்னன் நகைமுத்த வெண்குடையான் நாடு' — இதில் 'தென்னன்' என்பது யாரைக் குறிக்கிறது?", "opts": ["பாண்டிய மன்னன்", "சேர மன்னன்", "சோழ மன்னன்", "பல்லவ மன்னன்"], "ans": 0}, {"lesson": "L6", "poemId": "L6_M3", "type": "நூல் வெளி", "q": "முத்தொள்ளாயிரம் எந்தப் பாவகையால் ஆனது? 'புறத்திரட்டு' நூலிலிருந்து தற்போது எத்தனை செய்யுள்கள் கிடைத்துள்ளன?", "opts": ["வெண்பா, 108 செய்யுள்கள்", "ஆசிரியப்பா, 900 செய்யுள்கள்", "விருத்தப்பா, 300 செய்யுள்கள்", "கலிப்பா, 180 செய்யுள்கள்"], "ans": 0}, {"lesson": "L6", "poemId": "L6_M3", "type": "நூல் வெளி", "q": "முத்தொள்ளாயிரம் பாடப்பகுதியில் அச்சமில்லாத நாடாகவும், முத்துடை நாடாகவும் காட்டப்படுவன முறையே எவை?", "opts": ["சேரநாடு, பாண்டியநாடு", "சோழநாடு, சேரநாடு", "பாண்டியநாடு, சோழநாடு", "சேரநாடு, சோழநாடு"], "ans": 0}, {"lesson": "L7", "poemId": "L7_T1", "type": "நுழையும்முன்", "q": "தேம்பாவணியில் 'கருணையன்' என்று வீரமாமுனிவர் பெயரிட்டுள்ள திருமுழுக்கு யோவானின் மற்றொரு பெயர் என்ன?", "opts": ["அருளப்பன்", "சூசையப்பர்", "வளன்", "யோசேப்பு"], "ans": 0}, {"lesson": "L7", "poemId": "L7_T1", "type": "முன்நிகழ்வு", "q": "கருணையன் யார் இறந்தபோது கானகத்தில் தனித்து நின்று புலம்பினார்?", "opts": ["தாயார் எலிசபெத் அம்மையார்", "தந்தை சூசையப்பர்", "சகோதரன்", "ஆசிரியர்"], "ans": 0}, {"lesson": "L7", "poemId": "L7_T1", "type": "சொல்லும் பொருளும்", "q": "'சேக்கையைப் பரப்பி' மற்றும் 'யாக்கையைப் பிணித்தென்று' — இதில் 'சேக்கை', 'யாக்கை', 'பிணித்து' ஆகியவற்றின் பொருள்கள் யாவை?", "opts": ["படுக்கை, உடல், கட்டி", "மலர், உயிர், பிரிந்து", "காடு, மனம், அழுது", "குழி, மண், மூடி"], "ans": 0}, {"lesson": "L7", "poemId": "L7_T1", "type": "சொல்லும் பொருளும்", "q": "'வாய்ந்த ஆக்கையை அடக்கி' — இதில் 'வாய்ந்த' என்பதன் பொருள் யாது?", "opts": ["பயனுள்ள", "பெரிய", "வாடிய", "பழமையான"], "ans": 0}, {"lesson": "L7", "poemId": "L7_T1", "type": "இலக்கணக் குறிப்பு", "q": "'காக்கென்று' (காக்க + என்று) மற்றும் 'கணீர்' (கண்ணீர்) ஆகியவை முறையே எவ்வகை இலக்கணக் குறிப்புகள்?", "opts": ["தொகுத்தல் விகாரம், இடைக்குறை", "விரித்தல் விகாரம், கடைக்குறை", "முதற்கண் குறை, தொகுத்தல் விகாரம்", "உம்மைத்தொகை, பண்புத்தொகை"], "ans": 0}, {"lesson": "L7", "poemId": "L7_T1", "type": "பாடல் பொருள்", "q": "கருணையன் பூமித்தாயிடம் மலர்க்கையைக் குவித்து என்ன வேண்டினார்?", "opts": ["தன் அன்னையின் உடலை அன்போடு காக்க வேண்டும்", "மழை பொழிய வேண்டும்", "பறவைகள் பாட வேண்டும்", "காட்டிற்கு வழி காட்ட வேண்டும்"], "ans": 0}, {"lesson": "L7", "poemId": "L7_T2", "type": "சொல்லும் பொருளும்", "q": "'தாய்மணி யாக மார்பில் தயங்கியுள் குளிர வாழ்ந்தேன்' — இதில் 'தயங்கி' என்பதன் பொருள் யாது?", "opts": ["அசைந்து", "தயக்கத்துடன்", "அஞ்சி", "மறைந்து"], "ans": 0}, {"lesson": "L7", "poemId": "L7_T2", "type": "சொல்லும் பொருளும்", "q": "'துளியிலது இளங்கூழ் வாடிக் காய்மணி யாகு முன்னர்க் காய்ந்தேன்' — இதில் 'இளங்கூழ்' மற்றும் 'காய்ந்தேன்' என்பவற்றின் பொருள்கள் யாவை?", "opts": ["இளம்பயிர், வருந்தினேன்", "கூழ் உணவு, சினந்தேன்", "இலை, மகிழ்ந்தேன்", "பூ, அழுதேன்"], "ans": 0}, {"lesson": "L7", "poemId": "L7_T2", "type": "இலக்கணக் குறிப்பு", "q": "'காய்மணி' என்பதன் இலக்கணக் குறிப்பு யாது?", "opts": ["வினைத்தொகை", "பண்புத்தொகை", "உவமைத்தொகை", "வேற்றுமைத்தொகை"], "ans": 0}, {"lesson": "L7", "poemId": "L7_T2", "type": "பாடல் பொருள்", "q": "தாயின் வாய்மையுள்ள சொற்களைக் கருணையன் எதனோடு ஒப்பிடுகிறார்?", "opts": ["இளம்பயிரைக் குளிரச் செய்யும் மழைநீர்", "மலை அருவி", "கடல் அலை", "சூரிய ஒளி"], "ans": 0}, {"lesson": "L7", "poemId": "L7_T3", "type": "சொல்லும் பொருளும்", "q": "'விரிந்தன கொம்பில் கொய்த வீயென உள்ளம் வாட' — இதில் 'கொம்பு' மற்றும் 'வீ' என்பவற்றின் பொருள்கள் முறையே யாவை?", "opts": ["கிளை, மலர்", "மரம், கனி", "வேர், இலை", "காடு, பறவை"], "ans": 0}, {"lesson": "L7", "poemId": "L7_T3", "type": "சொல்லும் பொருளும்", "q": "'இரும்புழைப் புண்போல் நோகப் பிரிந்தன புள்ளின் கானில்' — இதில் 'புழை' மற்றும் 'கான்' என்பவற்றின் பொருள்கள் யாவை?", "opts": ["துளை, காடு", "மலை, ஆறு", "அம்பு, வானம்", "நிலம், மலர்"], "ans": 0}, {"lesson": "L7", "poemId": "L7_T3", "type": "சொல்லும் பொருளும்", "q": "'பெரிதழுது இரங்கித் தேம்பச் சரிந்தன அசும்பில்' — இதில் 'தேம்ப' மற்றும் 'அசும்பு' என்பவற்றின் பொருள்கள் யாவை?", "opts": ["வாட, நிலம்", "மலர, வானம்", "ஓட, மலை", "பாட, குளம்"], "ans": 0}, {"lesson": "L7", "poemId": "L7_T3", "type": "பாடல் பொருள்", "q": "கருணையன் தன் மனத்துயரத்தை எவற்றோடு ஒப்பிட்டுப் புலம்புகிறார்?", "opts": ["கிளையிலிருந்து பறித்த மலர், நஞ்சு அம்பு தைத்த புண், துணை பிரிந்த பறவை", "சூரியன், சந்திரன், விண்மீன்", "மழை, மேகம், மின்னல்", "கடல், அலை, படகு"], "ans": 0}, {"lesson": "L7", "poemId": "L7_T4", "type": "சொல்லும் பொருளும்", "q": "'உய்முறை அறியேன்; ஓர்ந்த உணர்வினொத்து' — இதில் 'உய்முறை' மற்றும் 'ஓர்ந்த' என்பவற்றின் பொருள்கள் யாவை?", "opts": ["வாழும் வழி, நினைத்த", "உணவு முறை, மறந்த", "செல்லும் வழி, கேட்ட", "பேசும் முறை, அழுத"], "ans": 0}, {"lesson": "L7", "poemId": "L7_T4", "type": "சொல்லும் பொருளும்", "q": "'தாயும் கடிந்தெனைத் தனித்துப் போனாள்' — இதில் 'கடிந்து' என்பதன் பொருள் யாது?", "opts": ["விலக்கி (விட்டுப் பிரிந்து)", "அழைத்து", "திட்டி", "மகிழ்ந்து"], "ans": 0}, {"lesson": "L7", "poemId": "L7_T4", "type": "இலக்கணக் குறிப்பு", "q": "'உய்முறை', 'செய்முறை' ஆகிய இரண்டும் எவ்வகை இலக்கணக் குறிப்பு?", "opts": ["வினைத்தொகைகள்", "வேற்றுமைத்தொகைகள்", "பண்புத்தொகைகள்", "உம்மைத்தொகைகள்"], "ans": 0}, {"lesson": "L7", "poemId": "L7_T4", "type": "இலக்கணக் குறிப்பு", "q": "'மெய்முறை' மற்றும் 'கைமுறை' ஆகியவற்றின் இலக்கணக் குறிப்புகள் முறையே யாவை?", "opts": ["வேற்றுமைத்தொகை, மூன்றாம் வேற்றுமை உருபும் பயனும் உடன்தொக்க தொகை", "வினைத்தொகை, பண்புத்தொகை", "உவமைத்தொகை, அன்மொழித்தொகை", "எண்ணும்மை, உம்மைத்தொகை"], "ans": 0}, {"lesson": "L7", "poemId": "L7_T5", "type": "சொல்லும் பொருளும்", "q": "'நல்லறப் படலைப் பூட்டும்' மற்றும் 'துணர்அணிச் சுனைகள்' — இதில் 'படலை', 'துணர்', 'உவமணி' ஆகியவற்றின் பொருள்கள் யாவை?", "opts": ["மாலை, மலர்கள், மணமலர்", "கயிறு, இலைகள், நவமணி", "காடு, நீரூற்று, பறவை", "அறம், தவம், ஓசை"], "ans": 0}, {"lesson": "L7", "poemId": "L7_T5", "type": "பாடல் பொருள்", "q": "கருணையனின் புலம்பலைக் கேட்டுக் காட்டிலுள்ள மரங்கள், சுனைகள், பறவைகள், வண்டுகள் எவ்வாறு நடந்துகொண்டன?", "opts": ["ஒலித்து அழுவன போன்று கூச்சலிட்டு இரங்கின", "மகிழ்ச்சியுடன் ஆடின", "அமைதியாக உறங்கின", "காட்டை விட்டுப் பறந்து சென்றன"], "ans": 0}, {"lesson": "L7", "poemId": "L7_T5", "type": "தெரிந்து தெளிவோம்", "q": "வீரமாமுனிவருக்குத் திருச்சியை ஆண்ட சந்தாசாகிப் அளித்த 'இஸ்மத் சன்னியாசி' என்ற பாரசீகச் சொல்லின் பொருள் யாது?", "opts": ["தூய துறவி", "தமிழ் முனிவர்", "பெரும் புலவர்", "அறத் தலைவர்"], "ans": 0}, {"lesson": "L7", "poemId": "L7_T5", "type": "தெரிந்து தெளிவோம்", "q": "சந்தாசாகிப் மன்னரிடம் உரையாடுவதற்காக வீரமாமுனிவர் இரண்டே மாதங்களில் கற்றுக்கொண்ட மொழி எது?", "opts": ["உருது மொழி", "இலத்தீன் மொழி", "வடமொழி", "கிரேக்க மொழி"], "ans": 0}, {"lesson": "L7", "poemId": "L7_T5", "type": "நூல் வெளி", "q": "தேம்பாவணியின் பாட்டுடைத் தலைவன் யார்? இந்நூல் எத்தனை காண்டம், படலம் மற்றும் பாடல்களைக் கொண்டது?", "opts": ["சூசையப்பர் (வளன்); 3 காண்டம், 36 படலம், 3615 பாடல்கள்", "கருணையன்; 6 காண்டம், 30 படலம், 2410 பாடல்கள்", "இயேசு; 3 காண்டம், 64 படலம், 3000 பாடல்கள்", "அருளப்பன்; 5 காண்டம், 36 படலம், 1330 பாடல்கள்"], "ans": 0}, {"lesson": "L7", "poemId": "L7_T5", "type": "நூல் வெளி", "q": "வீரமாமுனிவரின் இயற்பெயர் என்ன? அவர் இயற்றிய தமிழின் முதல் அகராதியின் பெயர் யாது?", "opts": ["கான்ஸ்டான்டைன் சோசப் பெசுகி, சதுரகராதி", "இராபர்ட் டி நொபிலி, தொன்னூல் விளக்கம்", "சீகன்பால்கு, பரமார்த்தகுரு கதைகள்", "ஜி.யு. போப், திருக்குறள் உரை"], "ans": 0}, {"lesson": "L7", "poemId": "L7_AK", "type": "நுழையும்முன்", "q": "புதுக்கவிஞர் கல்யாண்ஜி அன்றாட நிகழ்வுகளில் விடுபட்டுப் போன, புறக்கணிக்கப்பட்ட எதைக் காண்கிறார்?", "opts": ["மனித நேயம்", "பொருளாதார வளர்ச்சி", "அரசியல் மாற்றம்", "இயற்கை அழகு"], "ans": 0}, {"lesson": "L7", "poemId": "L7_AK", "type": "பாடல் பொருள்", "q": "சைக்கிளில் வந்த தக்காளிக் கூடை சரிந்தபோது பழங்கள் எந்த நிறத்தில் இருந்ததாகக் கவிஞர் குறிப்பிடுகிறார்?", "opts": ["முக்கால் சிவப்பில்", "முழுப் பச்சையில்", "மஞ்சள் நிறத்தில்", "கருஞ்சிவப்பில்"], "ans": 0}, {"lesson": "L7", "poemId": "L7_AK", "type": "பாடல் பொருள்", "q": "தக்காளிப் பழங்கள் அனைத்துத் திசைகளிலும் உருண்டபோது மக்கள் எவ்வாறு நடந்துகொண்டனர்?", "opts": ["தலைக்கு மேலே வேலை இருப்பதாய்க் கடந்தும் நடந்தும் போயினர்", "அனைவரும் நின்று பழங்களை எடுத்துத் தந்தனர்", "காவலரை அழைத்தனர்", "பழங்களை வாங்கிக் கொண்டனர்"], "ans": 0}, {"lesson": "L7", "poemId": "L7_AK", "type": "பாடல் பொருள்", "q": "'பழங்களை விடவும் நசுங்கிப் போனது' எனக் கவிஞர் எதைக் குறிப்பிடுகிறார்? (CBSE PYQ)", "opts": ["அடுத்த மனிதர்கள் மீதான அக்கறை", "தக்காளிக் கூடை", "சைக்கிள் சக்கரம்", "சாலையோரக் கடை"], "ans": 0}, {"lesson": "L7", "poemId": "L7_AK", "type": "நூல் வெளி", "q": "கல்யாண்ஜியின் இயற்பெயர் என்ன? கதை இலக்கியத்தில் அவர் எந்தப் புனைபெயரில் எழுதுகிறார்?", "opts": ["கல்யாணசுந்தரம், வண்ணதாசன்", "வைத்தியலிங்கம், பிரபஞ்சன்", "வே. குணசேகரன், கமலாலயன்", "முகம்மது ரஃபி, நாகூர்ரூமி"], "ans": 0}, {"lesson": "L7", "poemId": "L7_AK", "type": "நூல் வெளி", "q": "2016ஆம் ஆண்டிற்கான சாகித்திய அகாதெமி விருது பெற்ற கல்யாண்ஜியின் சிறுகதைத் தொகுப்பு எது? (CBSE PYQ)", "opts": ["ஒரு சிறு இசை", "புலரி", "அந்நியமற்ற நதி", "சில இறகுகள் சில பறவைகள்"], "ans": 0}, {"lesson": "L7", "poemId": "L7_AK", "type": "நூல் வெளி", "q": "'சில இறகுகள் சில பறவைகள்' என்பது கல்யாண்ஜியின் எவ்வகை நூல்?", "opts": ["கடிதங்களின் தொகுப்பு", "கவிதை நூல்", "கட்டுரைத் தொகுப்பு", "புதினம்"], "ans": 0}, {"lesson": "L5", "poemId": "L5_ILK", "type": "அகப்பொருள் இலக்கணம்", "q": "எந்த மொழிக்கு மட்டுமே பொருள் இலக்கணம் சிறப்பாக அமைந்துள்ளது?", "opts": ["தமிழ் மொழி", "வடமொழி", "கிரேக்க மொழி", "ஆங்கில மொழி"], "ans": 0}, {"lesson": "L5", "poemId": "L5_ILK", "type": "அகப்பொருள் இலக்கணம்", "q": "பொருள் இலக்கணம் எத்தனை வகைப்படும்? அவை யாவை?", "opts": ["இரண்டு வகை — அகப்பொருள், புறப்பொருள்", "மூன்று வகை — முதற்பொருள், கருப்பொருள், உரிப்பொருள்", "ஐந்து வகை — குறிஞ்சி, முல்லை, மருதம், நெய்தல், பாலை", "ஆறு வகை — கார், குளிர், முன்பனி, பின்பனி, இளவேனில், முதுவேனில்"], "ans": 0}, {"lesson": "L5", "poemId": "L5_ILK", "type": "அகப்பொருள் இலக்கணம்", "q": "ஒத்த அன்புடைய தலைவன், தலைவி ஆகிய இருவருக்கும் இடையிலான உறவுநிலைகளைக் கூறுவது எது?", "opts": ["அகத்திணை", "புறத்திணை", "வெட்சித்திணை", "பாடாண் திணை"], "ans": 0}, {"lesson": "L5", "poemId": "L5_ILK", "type": "அகப்பொருள் இலக்கணம்", "q": "அகத்திணைகள் மொத்தம் எத்தனை வகைப்படும்?", "opts": ["ஏழு வகை", "ஐந்து வகை", "பன்னிரண்டு வகை", "ஆறு வகை"], "ans": 0}, {"lesson": "L5", "poemId": "L5_ILK", "type": "அகப்பொருள் இலக்கணம்", "q": "'அன்பின் ஐந்திணை' என அழைக்கப்படுவன எவை?", "opts": ["குறிஞ்சி, முல்லை, மருதம், நெய்தல், பாலை", "வெட்சி, கரந்தை, வஞ்சி, காஞ்சி, நொச்சி", "கைக்கிளை, பெருந்திணை, குறிஞ்சி, முல்லை, மருதம்", "குறிஞ்சி, முல்லை, நெய்தல், கைக்கிளை, பெருந்திணை"], "ans": 0}, {"lesson": "L5", "poemId": "L5_ILK", "type": "அகப்பொருள் இலக்கணம்", "q": "அகப்பாடலுக்குரிய மூன்று கூறுகள் யாவை?", "opts": ["முதற்பொருள், கருப்பொருள், உரிப்பொருள்", "எழுத்து, அசை, சீர்", "நிலம், நீர், காற்று", "தன்மை, முன்னிலை, படர்க்கை"], "ans": 0}, {"lesson": "L5", "poemId": "L5_ILK", "type": "அகப்பொருள் இலக்கணம்", "q": "'முதற்பொருள்' என்பதில் அடங்குபவை எவை?", "opts": ["நிலமும் பொழுதும்", "தெய்வமும் மக்களும்", "பூவும் மரமும்", "உணவும் தொழிலும்"], "ans": 0}, {"lesson": "L5", "poemId": "L5_ILK", "type": "அகப்பொருள் இலக்கணம்", "q": "குறிஞ்சி, முல்லை, மருதம், நெய்தல், பாலை ஆகியவற்றிற்குரிய நிலங்கள் முறையே எவை?", "opts": ["மலை, காடு, வயல், கடல், சுரம்", "காடு, மலை, கடல், வயல், சுரம்", "வயல், கடல், மலை, காடு, சுரம்", "சுரம், மலை, காடு, வயல், கடல்"], "ans": 0}, {"lesson": "L5", "poemId": "L5_ILK", "type": "அகப்பொருள் இலக்கணம்", "q": "மணலும் மணல் சார்ந்த இடமும் (சுரமும் சுரம் சார்ந்த இடமும்) எந்தத் திணைக்குரிய நிலம்?", "opts": ["பாலை", "நெய்தல்", "முல்லை", "மருதம்"], "ans": 0}, {"lesson": "L5", "poemId": "L5_ILK", "type": "அகப்பொருள் இலக்கணம்", "q": "பெரும்பொழுது என்பது ஓர் ஆண்டின் எத்தனை கூறுகளாகும்?", "opts": ["ஆறு கூறுகள்", "ஐந்து கூறுகள்", "நான்கு கூறுகள்", "பன்னிரண்டு கூறுகள்"], "ans": 0}, {"lesson": "L5", "poemId": "L5_ILK", "type": "அகப்பொருள் இலக்கணம்", "q": "ஆவணி, புரட்டாசி மாதங்களுக்குரிய பெரும்பொழுது எது?", "opts": ["கார்காலம்", "குளிர்காலம்", "முன்பனிக் காலம்", "இளவேனிற் காலம்"], "ans": 0}, {"lesson": "L5", "poemId": "L5_ILK", "type": "அகப்பொருள் இலக்கணம்", "q": "ஐப்பசி, கார்த்திகை மாதங்களுக்குரிய பெரும்பொழுது எது?", "opts": ["குளிர்காலம்", "கார்காலம்", "முன்பனிக் காலம்", "பின்பனிக் காலம்"], "ans": 0}, {"lesson": "L5", "poemId": "L5_ILK", "type": "அகப்பொருள் இலக்கணம்", "q": "மார்கழி, தை மாதங்களுக்குரிய பெரும்பொழுது எது?", "opts": ["முன்பனிக் காலம்", "பின்பனிக் காலம்", "குளிர்காலம்", "இளவேனிற் காலம்"], "ans": 0}, {"lesson": "L5", "poemId": "L5_ILK", "type": "அகப்பொருள் இலக்கணம்", "q": "மாசி, பங்குனி மாதங்களுக்குரிய பெரும்பொழுது எது?", "opts": ["பின்பனிக் காலம்", "முன்பனிக் காலம்", "முதுவேனிற் காலம்", "கார்காலம்"], "ans": 0}, {"lesson": "L5", "poemId": "L5_ILK", "type": "அகப்பொருள் இலக்கணம்", "q": "சித்திரை, வைகாசி மாதங்களை எக்காலம் என்பர்? (CBSE PYQ / திறன் அறிவோம்)", "opts": ["இளவேனிற் காலம்", "முதுவேனிற் காலம்", "பின்பனிக் காலம்", "முன்பனிக் காலம்"], "ans": 0}, {"lesson": "L5", "poemId": "L5_ILK", "type": "அகப்பொருள் இலக்கணம்", "q": "ஆனி, ஆடி மாதங்களுக்குரிய பெரும்பொழுது எது?", "opts": ["முதுவேனிற் காலம்", "இளவேனிற் காலம்", "கார்காலம்", "குளிர்காலம்"], "ans": 0}, {"lesson": "L5", "poemId": "L5_ILK", "type": "அகப்பொருள் இலக்கணம்", "q": "சிறுபொழுது என்பது ஒரு நாளின் எத்தனை கூறுகளாகும்?", "opts": ["ஆறு கூறுகள்", "நான்கு கூறுகள்", "ஐந்து கூறுகள்", "எட்டு கூறுகள்"], "ans": 0}, {"lesson": "L5", "poemId": "L5_ILK", "type": "அகப்பொருள் இலக்கணம்", "q": "காலை 6 மணி முதல் காலை 10 மணி வரை உள்ள சிறுபொழுது எது?", "opts": ["காலை", "வைகறை", "நண்பகல்", "எற்பாடு"], "ans": 0}, {"lesson": "L5", "poemId": "L5_ILK", "type": "அகப்பொருள் இலக்கணம்", "q": "காலை 10 மணி முதல் பிற்பகல் 2 மணி வரை உள்ள சிறுபொழுது எது?", "opts": ["நண்பகல்", "காலை", "எற்பாடு", "மாலை"], "ans": 0}, {"lesson": "L5", "poemId": "L5_ILK", "type": "அகப்பொருள் இலக்கணம்", "q": "பிற்பகல் 2 மணி முதல் மாலை 6 மணி வரை உள்ள சிறுபொழுது எது?", "opts": ["எற்பாடு", "மாலை", "நண்பகல்", "யாமம்"], "ans": 0}, {"lesson": "L5", "poemId": "L5_ILK", "type": "அகப்பொருள் இலக்கணம்", "q": "'எற்பாடு' (எல் + பாடு) என்பதன் பொருள் யாது?", "opts": ["ஞாயிறு மறையும் நேரம்", "ஞாயிறு உதிக்கும் நேரம்", "நள்ளிரவு நேரம்", "விடியற்காலை நேரம்"], "ans": 0}, {"lesson": "L5", "poemId": "L5_ILK", "type": "அகப்பொருள் இலக்கணம்", "q": "மாலை 6 மணி முதல் இரவு 10 மணி வரை உள்ள சிறுபொழுது எது?", "opts": ["மாலை", "எற்பாடு", "யாமம்", "வைகறை"], "ans": 0}, {"lesson": "L5", "poemId": "L5_ILK", "type": "அகப்பொருள் இலக்கணம்", "q": "இரவு 10 மணி முதல் இரவு 2 மணி வரை உள்ள சிறுபொழுது எது?", "opts": ["யாமம்", "வைகறை", "மாலை", "எற்பாடு"], "ans": 0}, {"lesson": "L5", "poemId": "L5_ILK", "type": "அகப்பொருள் இலக்கணம்", "q": "இரவு 2 மணி முதல் காலை 6 மணி வரை உள்ள சிறுபொழுது எது?", "opts": ["வைகறை", "யாமம்", "காலை", "மாலை"], "ans": 0}, {"lesson": "L5", "poemId": "L5_ILK", "type": "அகப்பொருள் இலக்கணம்", "q": "குளிர்காலத்தையும் முன்பனிக்காலத்தையும் பெரும்பொழுதாகக் கொண்ட திணை எது?", "opts": ["குறிஞ்சி", "முல்லை", "மருதம்", "பாலை"], "ans": 0}, {"lesson": "L5", "poemId": "L5_ILK", "type": "அகப்பொருள் இலக்கணம்", "q": "குறிஞ்சித் திணைக்குரிய சிறுபொழுது எது?", "opts": ["யாமம்", "மாலை", "வைகறை", "நண்பகல்"], "ans": 0}, {"lesson": "L5", "poemId": "L5_ILK", "type": "அகப்பொருள் இலக்கணம்", "q": "முல்லைத் திணைக்குரிய பெரும்பொழுதும் சிறுபொழுதும் முறையே எவை?", "opts": ["கார்காலம், மாலை", "குளிர்காலம், யாமம்", "ஆறு பெரும்பொழுதுகள், வைகறை", "இளவேனில், நண்பகல்"], "ans": 0}, {"lesson": "L5", "poemId": "L5_ILK", "type": "அகப்பொருள் இலக்கணம்", "q": "ஆறு பெரும்பொழுதுகளையும் உடைய இரு திணைகள் எவை?", "opts": ["மருதம், நெய்தல்", "குறிஞ்சி, முல்லை", "முல்லை, பாலை", "குறிஞ்சி, பாலை"], "ans": 0}, {"lesson": "L5", "poemId": "L5_ILK", "type": "அகப்பொருள் இலக்கணம்", "q": "மருதத் திணைக்கும் நெய்தல் திணைக்கும் உரிய சிறுபொழுதுகள் முறையே எவை?", "opts": ["வைகறை, எற்பாடு", "எற்பாடு, வைகறை", "மாலை, யாமம்", "நண்பகல், காலை"], "ans": 0}, {"lesson": "L5", "poemId": "L5_ILK", "type": "அகப்பொருள் இலக்கணம்", "q": "இளவேனில், முதுவேனில், பின்பனி ஆகியவற்றைப் பெரும்பொழுதாகக் கொண்ட திணை எது?", "opts": ["பாலை", "குறிஞ்சி", "முல்லை", "நெய்தல்"], "ans": 0}, {"lesson": "L5", "poemId": "L5_ILK", "type": "அகப்பொருள் இலக்கணம்", "q": "பாலைத் திணைக்குரிய சிறுபொழுது எது?", "opts": ["நண்பகல்", "எற்பாடு", "யாமம்", "வைகறை"], "ans": 0}, {"lesson": "L5", "poemId": "L5_ILK", "type": "அகப்பொருள் இலக்கணம்", "q": "புணர்தலும் புணர்தல் நிமித்தமும் எந்தத் திணைக்குரிய உரிப்பொருள்?", "opts": ["குறிஞ்சி", "முல்லை", "மருதம்", "நெய்தல்"], "ans": 0}, {"lesson": "L5", "poemId": "L5_ILK", "type": "அகப்பொருள் இலக்கணம்", "q": "'இருத்தலும் இருத்தல் நிமித்தமும்' (தலைவன் வரவிற்காகத் தலைவி காத்திருத்தல்) எந்தத் திணையின் உரிப்பொருள்?", "opts": ["முல்லை", "குறிஞ்சி", "பாலை", "நெய்தல்"], "ans": 0}, {"lesson": "L5", "poemId": "L5_ILK", "type": "அகப்பொருள் இலக்கணம்", "q": "ஊடலும் ஊடல் நிமித்தமும் (தலைவன் தலைவி பிணக்கு) எந்தத் திணைக்குரிய உரிப்பொருள்?", "opts": ["மருதம்", "நெய்தல்", "பாலை", "முல்லை"], "ans": 0}, {"lesson": "L5", "poemId": "L5_ILK", "type": "அகப்பொருள் இலக்கணம்", "q": "இரங்கலும் இரங்கல் நிமித்தமும் எந்தத் திணைக்குரிய உரிப்பொருள்?", "opts": ["நெய்தல்", "பாலை", "மருதம்", "குறிஞ்சி"], "ans": 0}, {"lesson": "L5", "poemId": "L5_ILK", "type": "அகப்பொருள் இலக்கணம்", "q": "பிரிதலும் பிரிதல் நிமித்தமும் எந்தத் திணைக்குரிய உரிப்பொருள்?", "opts": ["பாலை", "நெய்தல்", "முல்லை", "மருதம்"], "ans": 0}, {"lesson": "L5", "poemId": "L5_ILK", "type": "அகப்பொருள் இலக்கணம்", "q": "முருகன், திருமால், இந்திரன், வருணன், கொற்றவை ஆகியோர் முறையே எந்த ஐந்து திணைகளுக்குரிய தெய்வங்கள்?", "opts": ["குறிஞ்சி, முல்லை, மருதம், நெய்தல், பாலை", "முல்லை, குறிஞ்சி, நெய்தல், மருதம், பாலை", "குறிஞ்சி, மருதம், முல்லை, பாலை, நெய்தல்", "பாலை, நெய்தல், மருதம், முல்லை, குறிஞ்சி"], "ans": 0}, {"lesson": "L5", "poemId": "L5_ILK", "type": "அகப்பொருள் இலக்கணம்", "q": "'வெற்பன், குறவர், குறத்தியர்' ஆகியோர் எந்தத் திணைக்குரிய மக்கள்?", "opts": ["குறிஞ்சி", "முல்லை", "மருதம்", "நெய்தல்"], "ans": 0}, {"lesson": "L5", "poemId": "L5_ILK", "type": "அகப்பொருள் இலக்கணம்", "q": "'தோன்றல், ஆயர், ஆய்ச்சியர்' ஆகியோர் எந்தத் திணைக்குரிய மக்கள்?", "opts": ["முல்லை", "குறிஞ்சி", "மருதம்", "பாலை"], "ans": 0}, {"lesson": "L5", "poemId": "L5_ILK", "type": "அகப்பொருள் இலக்கணம்", "q": "'சேர்ப்பன், பரதன், பரத்தியர்' ஆகியோர் எந்தத் திணைக்குரிய மக்கள்?", "opts": ["நெய்தல்", "மருதம்", "பாலை", "குறிஞ்சி"], "ans": 0}, {"lesson": "L5", "poemId": "L5_ILK", "type": "அகப்பொருள் இலக்கணம்", "q": "'எயினர், எயிற்றியர்' ஆகியோர் எந்தத் திணைக்குரிய மக்கள்?", "opts": ["பாலை", "மருதம்", "நெய்தல்", "முல்லை"], "ans": 0}, {"lesson": "L5", "poemId": "L5_ILK", "type": "அகப்பொருள் இலக்கணம்", "q": "மலைநெல், தினை ஆகியவை எந்தத் திணைக்குரிய உணவு?", "opts": ["குறிஞ்சி", "முல்லை", "மருதம்", "பாலை"], "ans": 0}, {"lesson": "L5", "poemId": "L5_ILK", "type": "அகப்பொருள் இலக்கணம்", "q": "வரகு, சாமை ஆகியவை எந்தத் திணைக்குரிய உணவு?", "opts": ["முல்லை", "குறிஞ்சி", "மருதம்", "நெய்தல்"], "ans": 0}, {"lesson": "L5", "poemId": "L5_ILK", "type": "அகப்பொருள் இலக்கணம்", "q": "எருமை, நீர்நாய் ஆகிய விலங்குகள் எந்தத் திணைக்குரிய கருப்பொருள்?", "opts": ["மருதம்", "குறிஞ்சி", "நெய்தல்", "பாலை"], "ans": 0}, {"lesson": "L5", "poemId": "L5_ILK", "type": "அகப்பொருள் இலக்கணம்", "q": "'வலியிழந்த யானை' எந்தத் திணைக்குரிய விலங்கு?", "opts": ["பாலை", "குறிஞ்சி", "முல்லை", "மருதம்"], "ans": 0}, {"lesson": "L5", "poemId": "L5_ILK", "type": "அகப்பொருள் இலக்கணம்", "q": "செங்கழுநீர், தாமரை ஆகிய பூக்கள் எந்தத் திணைக்குரியவை?", "opts": ["மருதம்", "குறிஞ்சி", "நெய்தல்", "முல்லை"], "ans": 0}, {"lesson": "L5", "poemId": "L5_ILK", "type": "அகப்பொருள் இலக்கணம்", "q": "குரவம், பாதிரி ஆகிய பூக்கள் எந்தத் திணைக்குரியவை?", "opts": ["பாலை", "நெய்தல்", "மருதம்", "குறிஞ்சி"], "ans": 0}, {"lesson": "L5", "poemId": "L5_ILK", "type": "அகப்பொருள் இலக்கணம்", "q": "அகில், வேங்கை ஆகிய மரங்கள் எந்தத் திணைக்குரியவை?", "opts": ["குறிஞ்சி", "முல்லை", "மருதம்", "பாலை"], "ans": 0}, {"lesson": "L5", "poemId": "L5_ILK", "type": "அகப்பொருள் இலக்கணம்", "q": "கொன்றை, காயா ஆகிய மரங்கள் எந்தத் திணைக்குரியவை?", "opts": ["முல்லை", "குறிஞ்சி", "நெய்தல்", "மருதம்"], "ans": 0}, {"lesson": "L5", "poemId": "L5_ILK", "type": "அகப்பொருள் இலக்கணம்", "q": "புன்னை, ஞாழல் ஆகிய மரங்கள் எந்தத் திணைக்குரியவை?", "opts": ["நெய்தல்", "மருதம்", "பாலை", "முல்லை"], "ans": 0}, {"lesson": "L5", "poemId": "L5_ILK", "type": "அகப்பொருள் இலக்கணம்", "q": "நாரை, நீர்க்கோழி, அன்னம் ஆகிய பறவைகள் எந்தத் திணைக்குரியவை?", "opts": ["மருதம்", "நெய்தல்", "முல்லை", "குறிஞ்சி"], "ans": 0}, {"lesson": "L5", "poemId": "L5_ILK", "type": "அகப்பொருள் இலக்கணம்", "q": "'சிறுகுடி', 'பாடி/சேரி', 'பேரூர்/மூதூர்', 'பட்டினம்/பாக்கம்', 'குறும்பு' — இவற்றுள் 'குறும்பு' எந்தத் திணைக்குரிய ஊர்?", "opts": ["பாலை", "குறிஞ்சி", "முல்லை", "நெய்தல்"], "ans": 0}, {"lesson": "L5", "poemId": "L5_ILK", "type": "அகப்பொருள் இலக்கணம்", "q": "மணற்கிணறு, உவர்க்கழி ஆகியவை எந்தத் திணைக்குரிய நீர்?", "opts": ["நெய்தல்", "மருதம்", "பாலை", "குறிஞ்சி"], "ans": 0}, {"lesson": "L5", "poemId": "L5_ILK", "type": "அகப்பொருள் இலக்கணம்", "q": "ஐந்து திணைகளுக்குரிய பறைகளைப் பொருத்துக: குறிஞ்சி, முல்லை, மருதம், நெய்தல், பாலை.", "opts": ["தொண்டகம், ஏறுகோட்பறை, மணமுழா, மீன்கோட்பறை, துடி", "துடி, தொண்டகம், மணமுழா, ஏறுகோட்பறை, மீன்கோட்பறை", "மணமுழா, துடி, தொண்டகம், மீன்கோட்பறை, ஏறுகோட்பறை", "ஏறுகோட்பறை, மீன்கோட்பறை, துடி, தொண்டகம், மணமுழா"], "ans": 0}, {"lesson": "L5", "poemId": "L5_ILK", "type": "அகப்பொருள் இலக்கணம்", "q": "நெய்தல் திணைக்குரிய யாழ் எது?", "opts": ["விளரி யாழ்", "குறிஞ்சி யாழ்", "மருத யாழ்", "பாலை யாழ்"], "ans": 0}, {"lesson": "L5", "poemId": "L5_ILK", "type": "அகப்பொருள் இலக்கணம்", "q": "தேனெடுத்தல், கிழங்கு அகழ்தல் ஆகியவை எந்தத் திணைக்குரிய தொழில்?", "opts": ["குறிஞ்சி", "முல்லை", "மருதம்", "பாலை"], "ans": 0}, {"lesson": "L5", "poemId": "L5_ILK", "type": "அகப்பொருள் இலக்கணம்", "q": "ஏறு தழுவுதல், நிரை மேய்த்தல் ஆகியவை எந்தத் திணைக்குரிய தொழில்?", "opts": ["முல்லை", "குறிஞ்சி", "மருதம்", "நெய்தல்"], "ans": 0}, {"lesson": "L5", "poemId": "L5_ILK", "type": "அகப்பொருள் இலக்கணம்", "q": "வழிப்பறி, நிரை கவர்தல் ஆகியவை எந்தத் திணைக்குரிய தொழில்?", "opts": ["பாலை", "மருதம்", "நெய்தல்", "முல்லை"], "ans": 0}, {"lesson": "L5", "poemId": "L5_ILK", "type": "திறன் அறிவோம்", "q": "'முல்லைப் பூச் செடியைப் பார்த்தவாறே பரதவர் கடலுக்குச் சென்றனர்' — இத்தொடரில் பொருந்தாத கருப்பொருள் எது?", "opts": ["முல்லைப் பூ (நெய்தலுக்குத் தாழை/நெய்தல் பூ பொருந்தும்)", "பரதவர்", "கடல்", "சென்றனர்"], "ans": 0}, {"lesson": "L5", "poemId": "L5_ILK", "type": "திறன் அறிவோம்", "q": "குளிர்காலத்தைப் பொழுதாகக் கொண்ட நிலம் எது?", "opts": ["குறிஞ்சி நிலம்", "முல்லை நிலம்", "மருத நிலம்", "பாலை நிலம்"], "ans": 0}, {"lesson": "L6", "poemId": "L6_ILK", "type": "புறப்பொருள் இலக்கணம்", "q": "அறம், பொருள், வீடு, கல்வி, வீரம், கொடை, புகழ் முதலிய புறவொழுக்கங்கள் பற்றிக் கூறும் இலக்கணம் எது?", "opts": ["புறப்பொருள் இலக்கணம்", "அகப்பொருள் இலக்கணம்", "யாப்பிலக்கணம்", "அணியிலக்கணம்"], "ans": 0}, {"lesson": "L6", "poemId": "L6_ILK", "type": "புறப்பொருள் இலக்கணம்", "q": "புறத்திணைகள் மொத்தம் எத்தனை வகைப்படும்?", "opts": ["பன்னிரண்டு (12)", "ஏழு (7)", "ஐந்து (5)", "பத்து (10)"], "ans": 0}, {"lesson": "L6", "poemId": "L6_ILK", "type": "புறப்பொருள் இலக்கணம்", "q": "பகை நாட்டின் மீது போர் தொடுக்கும் முன் ஆநிரைகளைக் (பசுக்கூட்டங்களை) கவர்ந்து வரச் செல்லும் வீரர்கள் சூடும் பூ எது?", "opts": ["வெட்சிப்பூ", "கரந்தைப்பூ", "வஞ்சிப்பூ", "தும்பைப்பூ"], "ans": 0}, {"lesson": "L6", "poemId": "L6_ILK", "type": "புறப்பொருள் இலக்கணம்", "q": "வீட்டுத் தோட்டங்களிலும் பூங்காக்களிலும் வளர்க்கப்படுகிற சிவந்த நிறமுடைய வெட்சிப்பூ எவ்வாறு அழைக்கப்படுகிறது?", "opts": ["இட்டலிப்பூ", "கொட்டைக் கரந்தை", "முடக்கத்தான்", "சாமந்திப்பூ"], "ans": 0}, {"lesson": "L6", "poemId": "L6_ILK", "type": "புறப்பொருள் இலக்கணம்", "q": "வெட்சி வீரர்களால் கவர்ந்து செல்லப்பட்ட தம் நாட்டுப் பசுக்கூட்டங்களை மீட்கச் செல்வோர் சூடும் பூ எது?", "opts": ["கரந்தைப்பூ", "வெட்சிப்பூ", "காஞ்சிப்பூ", "நொச்சிப்பூ"], "ans": 0}, {"lesson": "L6", "poemId": "L6_ILK", "type": "புறப்பொருள் இலக்கணம்", "q": "சிறிய முட்டை வடிவில் கொத்தாகப் பூக்கக் கூடிய நறுமணம் மிக்க கரந்தைப்பூவின் மற்றொரு பெயர் யாது?", "opts": ["கொட்டைக் கரந்தை", "இட்டலிப்பூ", "முடக்கொற்றான்", "மணிநொச்சி"], "ans": 0}, {"lesson": "L6", "poemId": "L6_ILK", "type": "புறப்பொருள் இலக்கணம்", "q": "மண்ணாசை கருதி, பகைவர் நாட்டைக் கைப்பற்றுவதற்காகப் போர் தொடுக்கச் செல்லும் அரசர் சூடும் பூ எது?", "opts": ["வஞ்சிப்பூ", "காஞ்சிப்பூ", "உழிஞைப்பூ", "வாகைப்பூ"], "ans": 0}, {"lesson": "L6", "poemId": "L6_ILK", "type": "புறப்பொருள் இலக்கணம்", "q": "பளபளப்பான, மெல்லிய பூவின் இதழ்களில் வெள்ளிய பஞ்சு போன்ற நுண்மயிர் அடர்ந்துள்ள பூ எது?", "opts": ["வஞ்சிப்பூ", "தும்பைப்பூ", "வெட்சிப்பூ", "கரந்தைப்பூ"], "ans": 0}, {"lesson": "L6", "poemId": "L6_ILK", "type": "புறப்பொருள் இலக்கணம்", "q": "மண்ணாசை கருதித் தனது நாட்டைக் கைப்பற்ற வந்த மாற்றரசருடன் எதிர்சென்று போரிடும் திணை எது?", "opts": ["காஞ்சித்திணை", "வஞ்சித்திணை", "வெட்சித்திணை", "நொச்சித்திணை"], "ans": 0}, {"lesson": "L6", "poemId": "L6_ILK", "type": "புறப்பொருள் இலக்கணம்", "q": "கொத்துக் கொத்தாகப் பூக்கும் நீலநிற மலர்கள் கொண்ட அழகான மணமுள்ள குறுமரம் எது?", "opts": ["காஞ்சி", "வஞ்சி", "வாகை", "நொச்சி"], "ans": 0}, {"lesson": "L6", "poemId": "L6_ILK", "type": "புறப்பொருள் இலக்கணம்", "q": "பகையரசனால் முற்றுகையிடப்பட்ட மதிலுக்குரிய அரசர், தம் மதிலின் உள்ளிருந்தே மதிலைக் காப்பது எந்தத் திணை?", "opts": ["நொச்சித்திணை", "உழிஞைத்திணை", "காஞ்சித்திணை", "தும்பைத்திணை"], "ans": 0}, {"lesson": "L6", "poemId": "L6_ILK", "type": "புறப்பொருள் இலக்கணம்", "q": "மருத நிலத்துக்குரிய நொச்சியின் வகைகளில் பொருந்தாதது எது?", "opts": ["செந்நொச்சி", "மணிநொச்சி", "கருநொச்சி", "வெண்ணொச்சி"], "ans": 0}, {"lesson": "L6", "poemId": "L6_ILK", "type": "புறப்பொருள் இலக்கணம்", "q": "பகைநாட்டு அரசரின் கோட்டையைக் கைப்பற்றும் பொருட்டு மதிலின் நாற்புறமும் சுற்றி வளைத்து முற்றுகையிடுவது எந்தத் திணை?", "opts": ["உழிஞைத்திணை", "நொச்சித்திணை", "வஞ்சித்திணை", "கரந்தைத்திணை"], "ans": 0}, {"lesson": "L6", "poemId": "L6_ILK", "type": "புறப்பொருள் இலக்கணம்", "q": "வேலிகளில் ஏறிப் படரும் நீண்ட கொடியும் மஞ்சள் நிறச் சிறிய மலர்களும் கொண்ட 'உழிஞை' எவ்வாறு அழைக்கப்படுகிறது?", "opts": ["முடக்கத்தான் (முடக்கொற்றான்)", "இட்டலிப்பூ", "கொட்டைக் கரந்தை", "தும்பை"], "ans": 0}, {"lesson": "L6", "poemId": "L6_ILK", "type": "புறப்பொருள் இலக்கணம்", "q": "வெற்றி ஒன்றையே குறிக்கோளாகக் கொண்ட பகையரசர்கள் இருவர் தத்தம் வலிமையை நிலைநாட்டச் சூடிப் போரிடும் பூ எது? (CBSE PYQ)", "opts": ["தும்பைப்பூ", "வாகைப்பூ", "வஞ்சிப்பூ", "உழிஞைப்பூ"], "ans": 0}, {"lesson": "L6", "poemId": "L6_ILK", "type": "புறப்பொருள் இலக்கணம்", "q": "எல்லா இடங்களிலும் வளரக் கூடிய தூய வெண்ணிற மலர்களைக் கொண்ட சிறிய செடி எது?", "opts": ["தும்பை", "வாகை", "நொச்சி", "காஞ்சி"], "ans": 0}, {"lesson": "L6", "poemId": "L6_ILK", "type": "புறப்பொருள் இலக்கணம்", "q": "வலிமையை நிலைநாட்ட நடைபெற்ற போரில் வெற்றி பெற்ற அரசர் சூடி மகிழும் பூ எது?", "opts": ["வாகைப்பூ", "தும்பைப்பூ", "வெட்சிப்பூ", "வஞ்சிப்பூ"], "ans": 0}, {"lesson": "L6", "poemId": "L6_ILK", "type": "புறப்பொருள் இலக்கணம்", "q": "மங்கிய வெண்ணிறம் கொண்ட கொத்துக் கொத்தாக மலரும் பூ எது?", "opts": ["வாகைப்பூ", "தும்பைப்பூ", "உழிஞைப்பூ", "காஞ்சிப்பூ"], "ans": 0}, {"lesson": "L6", "poemId": "L6_ILK", "type": "புறப்பொருள் இலக்கணம்", "q": "அரசரின் கல்வி, வீரம், செல்வம், புகழ், கருணை முதலியவற்றைப் புகழ்ந்து பாடுவது எந்தத் திணை?", "opts": ["பாடாண் திணை", "பொதுவியல் திணை", "வாகைத்திணை", "பெருந்திணை"], "ans": 0}, {"lesson": "L6", "poemId": "L6_ILK", "type": "புறப்பொருள் இலக்கணம்", "q": "'பாடாண் திணை' என்பதைப் பிரித்தால் எவ்வாறு வரும்?", "opts": ["பாடு + ஆண் + திணை", "பாடல் + ஆண் + திணை", "பா + ஆண் + திணை", "பாடு + அண் + திணை"], "ans": 0}, {"lesson": "L6", "poemId": "L6_ILK", "type": "புறப்பொருள் இலக்கணம்", "q": "வெட்சி முதல் பாடாண் வரை உள்ள புறத்திணைகளில் பொதுவான செய்திகளையும் கூறப்படாத செய்திகளையும் கூறுவது எது?", "opts": ["பொதுவியல் திணை", "கைக்கிளைத் திணை", "பெருந்திணை", "வாகைத்திணை"], "ans": 0}, {"lesson": "L6", "poemId": "L6_ILK", "type": "புறப்பொருள் இலக்கணம்", "q": "'கைக்கிளை' மற்றும் 'பெருந்திணை' ஆகிய இரண்டும் முறையே எவற்றைக் குறிக்கின்றன?", "opts": ["ஒருதலைக் காமம், பொருந்தாக்காமம்", "பொருந்தாக்காமம், ஒருதலைக் காமம்", "மதிலைக் காத்தல், மதிலை வளைத்தல்", "ஆநிரை கவர்தல், ஆநிரை மீட்டல்"], "ans": 0}, {"lesson": "L6", "poemId": "L6_ILK", "type": "புறப்பொருள் இலக்கணம்", "q": "புறத்திணைகளில் எதிரெதிர்த் திணைகளாக அமைபவை எவை? (சரியான இணையைத் தேர்க)", "opts": ["வெட்சி - கரந்தை, வஞ்சி - காஞ்சி, நொச்சி - உழிஞை", "வெட்சி - வஞ்சி, கரந்தை - காஞ்சி, தும்பை - வாகை", "நொச்சி - தும்பை, உழிஞை - வாகை, பாடாண் - பொதுவியல்", "கைக்கிளை - வெட்சி, பெருந்திணை - கரந்தை"], "ans": 0}, {"lesson": "L6", "poemId": "L6_ILK", "type": "புறப்பொருள் இலக்கணம்", "q": "கைக்கிளை மற்றும் பெருந்திணை ஆகிய இரண்டும் எத்தனை வகைப்படும்?", "opts": ["இருவகை — ஆண்பாற் கூற்று, பெண்பாற் கூற்று", "மூன்று வகை", "ஐந்து வகை", "நான்கு வகை"], "ans": 0}, {"lesson": "L6", "poemId": "L6_ILK", "type": "புறப்பொருள் இலக்கணம்", "q": "பொருத்துக: ஆநிரை மீட்டல், மதில் காத்தல், மதில் வளைத்தல், வெற்றி பெறுதல்.", "opts": ["கரந்தை, நொச்சி, உழிஞை, வாகை", "வெட்சி, உழிஞை, நொச்சி, தும்பை", "வஞ்சி, காஞ்சி, தும்பை, பாடாண்", "கரந்தை, காஞ்சி, வஞ்சி, வாகை"], "ans": 0}, {"lesson": "L6", "poemId": "L6_ILK", "type": "புறப்பொருள் இலக்கணம்", "q": "மெய்க்கீர்த்தியும் அரசனது கொடையும் எந்தப் புறத்திணையில் அடங்கும்?", "opts": ["பாடாண் திணை", "வெட்சித்திணை", "தும்பைத்திணை", "நொச்சித்திணை"], "ans": 0}, {"lesson": "L6", "poemId": "L6_ILK", "type": "புறப்பொருள் இலக்கணம்", "q": "அகத்திணைக்குள்ளும் புறத்திணைக்குள்ளும் பொதுவாக இடம்பெறும் இரு திணைகள் எவை?", "opts": ["கைக்கிளை, பெருந்திணை", "வெட்சி, கரந்தை", "குறிஞ்சி, முல்லை", "வஞ்சி, காஞ்சி"], "ans": 0}, {"lesson": "L6", "poemId": "L6_ILK", "type": "புறப்பொருள் இலக்கணம்", "q": "பூவின் நிறத்தைப் பொருத்துக: வெட்சி (சிவப்பு), காஞ்சி (நீலம்), உழிஞை (மஞ்சள்), தும்பை (____).", "opts": ["தூய வெண்ணிறம்", "மங்கிய வெண்ணிறம்", "கருநீலம்", "இளஞ்சிவப்பு"], "ans": 0}, {"lesson": "L6", "poemId": "L6_ILK", "type": "புறப்பொருள் இலக்கணம்", "q": "பகைவர் நாட்டைக் கைப்பற்றச் செல்லும் திணை எது? எதிர்சென்று காக்கும் திணை எது?", "opts": ["வஞ்சித்திணை, காஞ்சித்திணை", "வெட்சித்திணை, கரந்தைத்திணை", "உழிஞைத்திணை, நொச்சித்திணை", "தும்பைத்திணை, வாகைத்திணை"], "ans": 0}, {"lesson": "L6", "poemId": "L6_ILK", "type": "புறப்பொருள் இலக்கணம்", "q": "ஆநிரை கவர்தல் என்பதில் 'ஆநிரை' என்பதன் பொருள் யாது?", "opts": ["பசுக்கூட்டம்", "குதிரைப்படை", "யானைப்படை", "பொன் செல்வம்"], "ans": 0}, {"lesson": "L7", "poemId": "L7_ILK", "type": "பா வகை, அலகிடுதல்", "q": "யாப்பின் ஆறு உறுப்புகள் யாவை?", "opts": ["எழுத்து, அசை, சீர், தளை, அடி, தொடை", "எழுத்து, சொல், பொருள், யாப்பு, அணி, தொடை", "குறில், நெடில், ஒற்று, நேர், நிரை, சீர்", "செப்பல், அகவல், துள்ளல், தூங்கல், அடி, சீர்"], "ans": 0}, {"lesson": "L7", "poemId": "L7_ILK", "type": "பா வகை, அலகிடுதல்", "q": "தமிழில் உள்ள நால்வகைப் பாக்கள் எவை?", "opts": ["வெண்பா, ஆசிரியப்பா, கலிப்பா, வஞ்சிப்பா", "குறள் வெண்பா, நேரிசை வெண்பா, இன்னிசை வெண்பா, சிந்தியல் வெண்பா", "நிலைமண்டிலம், அடிமறி மண்டிலம், நேரிசை, இணைக்குறள்", "விருத்தப்பா, தாழிசை, துறை, சிந்து"], "ans": 0}, {"lesson": "L7", "poemId": "L7_ILK", "type": "பா வகை, அலகிடுதல்", "q": "வெண்பா, ஆசிரியப்பா, கலிப்பா, வஞ்சிப்பா ஆகியவற்றிற்குரிய ஓசைகள் முறையே எவை?", "opts": ["செப்பல், அகவல், துள்ளல், தூங்கல்", "அகவல், செப்பல், தூங்கல், துள்ளல்", "துள்ளல், தூங்கல், செப்பல், அகவல்", "தூங்கல், துள்ளல், அகவல், செப்பல்"], "ans": 0}, {"lesson": "L7", "poemId": "L7_ILK", "type": "பா வகை, அலகிடுதல்", "q": "அறம் கூறும் திருக்குறளும் நாலடியாரும் எந்தப் பாவகையில் அமைந்துள்ளன?", "opts": ["வெண்பா (செப்பலோசை)", "ஆசிரியப்பா (அகவலோசை)", "கலிப்பா (துள்ளலோசை)", "வஞ்சிப்பா (தூங்கலோசை)"], "ans": 0}, {"lesson": "L7", "poemId": "L7_ILK", "type": "பா வகை, அலகிடுதல்", "q": "சங்க இலக்கியங்களும் சிலப்பதிகாரம், மணிமேகலை, பெருங்கதை ஆகிய காப்பியங்களும் எந்தப் பாவகையில் அமைந்தவை? (CBSE PYQ / திறன் அறிவோம்)", "opts": ["ஆசிரியப்பா (அகவற்பா)", "வெண்பா", "வஞ்சிப்பா", "கலிப்பா"], "ans": 0}, {"lesson": "L7", "poemId": "L7_ILK", "type": "பா வகை, அலகிடுதல்", "q": "இலக்கணக் கட்டுக்கோப்புக் குறைவாகவும் கவிதை வெளியீட்டுக்கு எளிதாகவும் இருப்பது எது?", "opts": ["ஆசிரியப்பா (அகவற்பா)", "வெண்பா", "கலிப்பா", "வஞ்சிப்பா"], "ans": 0}, {"lesson": "L7", "poemId": "L7_ILK", "type": "பா வகை, அலகிடுதல்", "q": "'யாப்பதிகாரம்' என்ற நூலில் நால்வகைப் பாவோசைகளை விளக்கியுள்ள புலவர் யார்?", "opts": ["புலவர் குழந்தை", "தொல்காப்பியர்", "பவணந்தி முனிவர்", "காரியாசான்"], "ans": 0}, {"lesson": "L7", "poemId": "L7_ILK", "type": "பா வகை, அலகிடுதல்", "q": "'இருவர் உரையாடுவது போன்ற ஓசை' மற்றும் 'ஒருவர் பேசுதல் / சொற்பொழிவாற்றுவது போன்ற ஓசை' ஆகியவை முறையே எவை?", "opts": ["செப்பலோசை, அகவலோசை", "துள்ளலோசை, தூங்கலோசை", "அகவலோசை, செப்பலோசை", "தூங்கலோசை, செப்பலோசை"], "ans": 0}, {"lesson": "L7", "poemId": "L7_ILK", "type": "பா வகை, அலகிடுதல்", "q": "'கன்று துள்ளினாற்போலத் தாழ்ந்து உயர்ந்து வருவது' எந்த ஓசை?", "opts": ["துள்ளலோசை (கலிப்பா)", "தூங்கலோசை (வஞ்சிப்பா)", "செப்பலோசை (வெண்பா)", "அகவலோசை (ஆசிரியப்பா)"], "ans": 0}, {"lesson": "L7", "poemId": "L7_ILK", "type": "பா வகை, அலகிடுதல்", "q": "வெண்பாவின் வகைகள் எத்தனை? அவை யாவை?", "opts": ["ஐந்து — குறள், சிந்தியல், நேரிசை, இன்னிசை, பஃறொடை", "நான்கு — நேரிசை, இணைக்குறள், நிலைமண்டிலம், அடிமறி மண்டிலம்", "மூன்று — குறள், சிந்தியல், கலிவெண்பா", "ஆறு — எழுத்து, அசை, சீர், தளை, அடி, தொடை"], "ans": 0}, {"lesson": "L7", "poemId": "L7_ILK", "type": "பா வகை, அலகிடுதல்", "q": "ஆசிரியப்பாவின் வகைகள் எத்தனை? அவை யாவை?", "opts": ["நான்கு — நேரிசை, இணைக்குறள், நிலைமண்டிலம், அடிமறி மண்டிலம்", "ஐந்து — குறள், சிந்தியல், நேரிசை, இன்னிசை, பஃறொடை", "இரண்டு — இயற்சீர், வெண்சீர்", "மூன்று — அளவடி, சிந்தடி, நெடிலடி"], "ans": 0}, {"lesson": "L7", "poemId": "L7_ILK", "type": "பா வகை, அலகிடுதல்", "q": "வெண்பாவின் ஈற்றடி எத்தனை சீர்களைக் கொண்டிருக்கும்? ஏனைய அடிகள் எத்தனை சீர்களைக் கொண்டிருக்கும்?", "opts": ["ஈற்றடி முச்சீர், ஏனைய அடிகள் நாற்சீர்", "ஈற்றடி நாற்சீர், ஏனைய அடிகள் முச்சீர்", "எல்லா அடிகளும் நாற்சீர்", "ஈற்றடி இருசீர், ஏனைய அடிகள் ஐஞ்சீர்"], "ans": 0}, {"lesson": "L7", "poemId": "L7_ILK", "type": "பா வகை, அலகிடுதல்", "q": "வெண்பாவில் பயின்று வரும் சீர்கள் மற்றும் தளைகள் யாவை?", "opts": ["இயற்சீர், வெண்சீர்; இயற்சீர் வெண்டளை, வெண்சீர் வெண்டளை", "ஈரசைச்சீர், வஞ்சிச்சீர்; ஆசிரியத்தளை, கலித்தளை", "கனிச்சீர், காய்ச்சீர்; ஒன்றிய வஞ்சித்தளை", "ஓரசைச்சீர் மட்டும்; நேரொன்றாசிரியத்தளை"], "ans": 0}, {"lesson": "L7", "poemId": "L7_ILK", "type": "பா வகை, அலகிடுதல்", "q": "வெண்பாவின் அடி வரையறை யாது? (கலிவெண்பா தவிர)", "opts": ["இரண்டடி முதல் பன்னிரண்டு அடி வரை", "மூன்று அடி முதல் எழுதுபவர் மனநிலைக்கேற்ப", "நான்கடி முதல் எட்டடி வரை", "இரண்டடி முதல் ஐந்தடி வரை"], "ans": 0}, {"lesson": "L7", "poemId": "L7_ILK", "type": "பா வகை, அலகிடுதல்", "q": "வெண்பாவின் ஈற்றுச் சீர் எந்த வாய்பாடுகளில் முடியும்?", "opts": ["நாள், மலர், காசு, பிறப்பு", "தேமா, புளிமா, கருவிளம், கூவிளம்", "தேமாங்காய், புளிமாங்காய், கருவிளங்காய்", "ஏகாரம், ஓகாரம், உகரம்"], "ans": 0}, {"lesson": "L7", "poemId": "L7_ILK", "type": "பா வகை, அலகிடுதல்", "q": "ஆசிரியப்பாவை எதில் முடித்தல் சிறப்பு?", "opts": ["ஏகாரத்தில் முடித்தல்", "நாளில் முடித்தல்", "பிறப்பு வாய்பாட்டில் முடித்தல்", "மலர் வாய்பாட்டில் முடித்தல்"], "ans": 0}, {"lesson": "L7", "poemId": "L7_ILK", "type": "பா வகை, அலகிடுதல்", "q": "குறள் வெண்பாவின் முதலடி மற்றும் இரண்டாம் அடி ஆகியவற்றின் சீர் எண்ணிக்கை முறையே யாது?", "opts": ["முதலடி நான்கு சீர் (அளவடி), இரண்டாம் அடி மூன்று சீர் (சிந்தடி)", "முதலடி மூன்று சீர், இரண்டாம் அடி நான்கு சீர்", "இரண்டு அடிகளும் நான்கு சீர்", "முதலடி ஐந்து சீர், இரண்டாம் அடி மூன்று சீர்"], "ans": 0}, {"lesson": "L7", "poemId": "L7_ILK", "type": "பா வகை, அலகிடுதல்", "q": "'அலகிடுதல்' என்றால் என்ன?", "opts": ["சீரைப் பிரித்து அசை பார்த்து, அசைக்கேற்ற வாய்பாடு காணுதல்", "பாடலின் பொருளை உரைநடையில் எழுதுதல்", "பாடலில் உள்ள அணிகளைக் கண்டறிதல்", "சொற்களைப் பகுதி விகுதியாகப் பிரித்தல்"], "ans": 0}, {"lesson": "L7", "poemId": "L7_ILK", "type": "பா வகை, அலகிடுதல்", "q": "ஓரசைச் சீர்களின் நான்கு வாய்பாடுகள் யாவை? (நேர், நிரை, நேர்பு, நிரைபு)", "opts": ["நாள், மலர், காசு, பிறப்பு", "மலர், நாள், பிறப்பு, காசு", "தேமா, புளிமா, கருவிளம், கூவிளம்", "காசு, பிறப்பு, நாள், மலர்"], "ans": 0}, {"lesson": "L7", "poemId": "L7_ILK", "type": "பா வகை, அலகிடுதல்", "q": "'நேர் நேர்', 'நிரை நேர்', 'நிரை நிரை', 'நேர் நிரை' ஆகிய ஈரசைச் சீர்களின் வாய்பாடுகள் முறையே யாவை?", "opts": ["தேமா, புளிமா, கருவிளம், கூவிளம்", "புளிமா, தேமா, கூவிளம், கருவிளம்", "தேமா, கூவிளம், புளிமா, கருவிளம்", "கருவிளம், கூவிளம், தேமா, புளிமா"], "ans": 0}, {"lesson": "L7", "poemId": "L7_ILK", "type": "பா வகை, அலகிடுதல்", "q": "மூவசைச் சீரில் இறுதியில் 'நேர்' வந்தால் எவ்வகைச் சீர்? 'நிரை' வந்தால் எவ்வகைச் சீர்?", "opts": ["காய்ச்சீர், கனிச்சீர்", "கனிச்சீர், காய்ச்சீர்", "தேமாச்சீர், புளிமாச்சீர்", "ஓரசைச்சீர், ஈரசைச்சீர்"], "ans": 0}, {"lesson": "L7", "poemId": "L7_ILK", "type": "பா வகை, அலகிடுதல்", "q": "'உல/கத்/தோ' (நிரை நேர் நேர்) என்ற சீரின் வாய்பாடு யாது?", "opts": ["புளிமாங்காய்", "தேமாங்காய்", "கருவிளங்காய்", "கூவிளங்காய்"], "ans": 0}, {"lesson": "L7", "poemId": "L7_ILK", "type": "பா வகை, அலகிடுதல்", "q": "'டொட்/ட' (நேர் நேர்) என்ற சீரின் வாய்பாடு யாது?", "opts": ["தேமா", "புளிமா", "கருவிளம்", "கூவிளம்"], "ans": 0}, {"lesson": "L7", "poemId": "L7_ILK", "type": "பா வகை, அலகிடுதல்", "q": "'வொழு/கல்' (நிரை நேர்) என்ற சீரின் வாய்பாடு யாது?", "opts": ["புளிமா", "தேமா", "கூவிளம்", "கருவிளம்"], "ans": 0}, {"lesson": "L7", "poemId": "L7_ILK", "type": "பா வகை, அலகிடுதல்", "q": "'அறி/விலா' (நிரை நிரை) என்ற சீரின் வாய்பாடு யாது?", "opts": ["கருவிளம்", "கூவிளம்", "புளிமா", "தேமா"], "ans": 0}, {"lesson": "L7", "poemId": "L7_ILK", "type": "பா வகை, அலகிடுதல்", "q": "'தார்' (நேர்) என்ற ஈற்றுச் சீரின் வாய்பாடு யாது?", "opts": ["நாள்", "மலர்", "காசு", "பிறப்பு"], "ans": 0}, {"lesson": "L7", "poemId": "L7_ILK", "type": "பா வகை, அலகிடுதல்", "q": "'தஞ்/சம்' (நேர் நேர்) என்ற சீரின் வாய்பாடு யாது?", "opts": ["தேமா", "புளிமா", "கருவிளம்", "கூவிளம்"], "ans": 0}, {"lesson": "L7", "poemId": "L7_ILK", "type": "பா வகை, அலகிடுதல்", "q": "'எளி/யர்' (நிரை நேர்) என்ற சீரின் வாய்பாடு யாது?", "opts": ["புளிமா", "தேமா", "கருவிளம்", "கூவிளம்"], "ans": 0}, {"lesson": "L7", "poemId": "L7_ILK", "type": "பா வகை, அலகிடுதல்", "q": "'பகைக்/கு' (நிரைபு) என்ற ஈற்றுச் சீரின் வாய்பாடு யாது?", "opts": ["பிறப்பு", "காசு", "மலர்", "நாள்"], "ans": 0}, {"lesson": "L7", "poemId": "L7_ILK", "type": "பா வகை, அலகிடுதல்", "q": "'நன்/று' (நேர்பு) என்பதன் ஓரசைச் சீர் வாய்பாடு யாது?", "opts": ["காசு", "நாள்", "மலர்", "பிறப்பு"], "ans": 0}, {"lesson": "L7", "poemId": "L7_ILK", "type": "பா வகை, அலகிடுதல்", "q": "'மலர்' என்ற ஓரசைச் சீர் வாய்பாடு எந்த அசைக்கு உரியது?", "opts": ["நிரை", "நேர்", "நேர்பு", "நிரைபு"], "ans": 0}, {"lesson": "L7", "poemId": "L7_ILK", "type": "பா வகை, அலகிடுதல்", "q": "'கூவிளங்காய்' என்பதன் அசை அமைப்பு யாது?", "opts": ["நேர் நிரை நேர்", "நிரை நேர் நேர்", "நேர் நேர் நேர்", "நிரை நிரை நேர்"], "ans": 0}, {"lesson": "L7", "poemId": "L7_ILK", "type": "பா வகை, அலகிடுதல்", "q": "'கருவிளங்கனி' என்பதன் அசை அமைப்பு யாது?", "opts": ["நிரை நிரை நிரை", "நேர் நிரை நிரை", "நிரை நேர் நிரை", "நிரை நிரை நேர்"], "ans": 0}, {"lesson": "L7", "poemId": "L7_ILK", "type": "பா வகை, அலகிடுதல்", "q": "தொழில், கல்வி, உழைப்பு போன்றவற்றை விளக்கும் குறள் வெண்பாவில் 13 அடிக்கு மேற்பட்டு வரும் வெண்பா எது?", "opts": ["கலிவெண்பா", "குறள் வெண்பா", "சிந்தியல் வெண்பா", "நேரிசை வெண்பா"], "ans": 0}, {"lesson": "L7", "poemId": "L7_ILK", "type": "பா வகை, அலகிடுதல்", "q": "ஆசிரியப்பாவில் மிகுதியாகப் பயின்று வரும் சீர் மற்றும் தளை எவை?", "opts": ["ஈரசைச் சீர், ஆசிரியத் தளை", "காய்ச்சீர், வெண்டளை", "கனிச்சீர், வஞ்சித்தளை", "ஓரசைச் சீர், கலித்தளை"], "ans": 0}, {"lesson": "L7", "poemId": "L7_ILK", "type": "பா வகை, அலகிடுதல்", "q": "'தூங்கலோசை' என்பது எவ்வாறு வரும் எனப் புலவர் குழந்தை கூறுகிறார்?", "opts": ["சீர்தோறும் துள்ளாது தூங்கிவரும் ஓசை (தாழ்ந்தே வருவது)", "சீர்தோறும் தாழ்ந்து உயர்ந்து வருவது", "இருவர் உரையாடுவது போன்ற ஓசை", "ஒருவர் சொற்பொழிவாற்றுவது போன்ற ஓசை"], "ans": 0}, {"lesson": "L7", "poemId": "L7_ILK", "type": "பா வகை, அலகிடுதல்", "q": "'தேமாங்காய்' என்பதன் அசை அமைப்பு யாது?", "opts": ["நேர் நேர் நேர்", "நிரை நேர் நேர்", "நேர் நிரை நேர்", "நிரை நிரை நேர்"], "ans": 0}, {"lesson": "L7", "poemId": "L7_ILK", "type": "பா வகை, அலகிடுதல்", "q": "'புளிமாங்கனி' என்பதன் அசை அமைப்பு யாது?", "opts": ["நிரை நேர் நிரை", "நேர் நேர் நிரை", "நிரை நிரை நிரை", "நேர் நிரை நிரை"], "ans": 0}, {"lesson": "L7", "poemId": "L7_ILK", "type": "பா வகை, அலகிடுதல்", "q": "'பல/கற்/றும்' (நிரை நேர் நேர்) என்ற சீரின் வாய்பாடு யாது?", "opts": ["புளிமாங்காய்", "தேமாங்காய்", "கருவிளங்காய்", "கூவிளங்காய்"], "ans": 0}, {"lesson": "L7", "poemId": "L7_ILK", "type": "பா வகை, அலகிடுதல்", "q": "'கல்/லார்' (நேர் நேர்) என்ற சீரின் வாய்பாடு யாது?", "opts": ["தேமா", "புளிமா", "கருவிளம்", "கூவிளம்"], "ans": 0}, {"lesson": "L5", "poemId": "L5_P1", "type": "பாடல் வரி", "q": "சரயு ஆறு பாயும் இடங்களில் கம்பர் குறிப்பிடும் 'மாதவி வேலிப் பூக வனம்' என்பது எதைக் குறிக்கிறது?", "opts": ["குருக்கத்திக் கொடி வேலியுடைய பாக்குத் தோட்டம்", "முல்லைப் பூ தோட்டம்", "வாழைத் தோட்டம்", "மருத மரக் காடு"], "ans": 0}, {"lesson": "L5", "poemId": "L5_P1", "type": "பாடல் வரி", "q": "'புதுமணல் தடங்கள் தோறும்' — இதில் 'தடம்' என்பதன் பொருள் யாது?", "opts": ["தடாகம் (நீர்நிலை)", "பாதை", "மலை", "வயல்"], "ans": 0}, {"lesson": "L5", "poemId": "L5_P2", "type": "பாடல் பொருள்", "q": "மருத நிலக் காட்சியில் மேகங்கள் எவ்வாறு ஒலிப்பதாகக் கம்பர் பாடுகிறார்?", "opts": ["முழவின் (மத்தள) ஓசையாய்", "வீணையின் ஓசையாய்", "புல்லாங்குழல் ஓசையாய்", "சங்கின் ஓசையாய்"], "ans": 0}, {"lesson": "L5", "poemId": "L5_P2", "type": "பாடல் பொருள்", "q": "மருத நிலத்தில் திரைச்சீலைகளாய் விரிவதாகக் கம்பர் குறிப்பிடுவது எது?", "opts": ["நீர்நிலைகள் எழுப்பும் தெளிந்த அலைகள் (தெண்டிரை)", "மரக்கிளைகள்", "கார்மேகங்கள்", "தாமரை இலைகள்"], "ans": 0}, {"lesson": "L5", "poemId": "L5_P3", "type": "பாடல் பொருள்", "q": "பகலவனின் ஒளி எதன் முன் இல்லை என்னும்படி மறைந்தது எனக் கம்பர் பாடுகிறார்?", "opts": ["இராமனின் நீலமேனி ஒளியின் முன்", "சீதையின் அழகின் முன்", "கங்கை ஆற்றின் முன்", "காட்டின் நிழலின் முன்"], "ans": 0}, {"lesson": "L5", "poemId": "L5_P3", "type": "பாடல் பொருள்", "q": "'மையோ மரகதமோ மறிகடலோ மழை முகிலோ' — இதில் இராமனின் நிறத்திற்கு உவமையாகக் கூறப்படாதது எது?", "opts": ["தங்கம்", "மை", "மரகதம்", "மழை முகில்"], "ans": 0}, {"lesson": "L5", "poemId": "L5_P4", "type": "பாடல் பொருள்", "q": "'ஆழ நெடுந்திரை ஆறு கடந்திவர் போவாரோ' — இதில் குறிப்பிடப்படும் ஆறு எது?", "opts": ["கங்கை ஆறு", "சரயு ஆறு", "யமுனை ஆறு", "காவிரி ஆறு"], "ans": 0}, {"lesson": "L5", "poemId": "L5_P4", "type": "சொல்லும் பொருளும்", "q": "'வேழ நெடும்படை கண்டு விலங்கிடும் வில்லாளோ' — இதில் 'விலங்கிடும்' என்பதன் பொருள் யாது?", "opts": ["புறமுதுகு காட்டி விலகிச் செல்லுதல்", "வரவேற்று மகிழ்தல்", "போருக்கு அழைத்தல்", "படகு ஓட்டுதல்"], "ans": 0}, {"lesson": "L5", "poemId": "L5_P5", "type": "பாடல் பொருள்", "q": "கும்பகருணனை எழுப்பும் காட்சியில் 'இறங்குகின்றது இன்று' எனக் குறிப்பிடப்படுவது எது?", "opts": ["கும்பகருணனின் மாய வாழ்வு", "இராமனின் படை", "இலங்கையின் மதில்", "சூரியனின் ஒளி"], "ans": 0}, {"lesson": "L5", "poemId": "L5_NOOL", "type": "நூல் வெளி", "q": "'கல்வியில் பெரியவர் கம்பர்' என்ற முதுமொழி உணர்த்தும் சிறப்பு யாருக்குரியது?", "opts": ["கம்பர்", "இளங்கோவடிகள்", "வீரமாமுனிவர்", "வள்ளுவர்"], "ans": 0}, {"lesson": "L5", "poemId": "L5_NOOL", "type": "நூல் வெளி", "q": "கம்பர் இயற்றிய நூல்களில் எது உழவர்களின் சிறப்பைக் கூறுவது?", "opts": ["ஏரெழுபது", "சடகோபர் அந்தாதி", "சரசுவதி அந்தாதி", "திருக்கை வழக்கம்"], "ans": 0}, {"lesson": "L5", "poemId": "L5_NOOL", "type": "நூல் வெளி", "q": "கம்பராமாயணம் பாடப்பகுதியிலுள்ள 'கும்பகருணன் வதைப் படலம்' எந்தக் காண்டத்தில் இடம்பெற்றுள்ளது?", "opts": ["யுத்த காண்டம்", "பால காண்டம்", "அயோத்தியா காண்டம்", "ஆரணிய காண்டம்"], "ans": 0}, {"lesson": "L5", "poemId": "L5_KURAL_1", "type": "திருக்குறள்", "q": "'கருவியும் காலமும் செய்கையும் செய்யும் அருவினையும் மாண்ட தமைச்சு' — இதில் அமைச்சருக்குரிய நான்கு கூறுகள் யாவை?", "opts": ["கருவி, காலம், செயலின் தன்மை, செய்யும் முறை", "படை, குடி, கூழ், நட்பு", "அறம், பொருள், இன்பம், வீடு", "அன்பு, நாண், ஒப்புரவு, கண்ணோட்டம்"], "ans": 0}, {"lesson": "L5", "poemId": "L5_KURAL_1", "type": "திருக்குறள்", "q": "'மதிநுட்பம் நூலோ டுடையார்க் கதிநுட்பம் யாவுள முன்நிற் பவை' — அமைச்சர்களுக்கு முன் எவை நிற்க இயலாது?", "opts": ["நுட்பமான சூழ்ச்சிகள் (அதிநுட்பம்)", "பெரும் செல்வம்", "படை வலிமை", "கடல் அலைகள்"], "ans": 0}, {"lesson": "L5", "poemId": "L5_KURAL_2", "type": "திருக்குறள்", "q": "'அறனீனும் இன்பமும் ஈனும் திறனறிந்து தீதின்றி வந்த பொருள்' — அறத்தையும் இன்பத்தையும் தருவது எது?", "opts": ["தீமையற்ற வழியில் சேர்த்த பொருள்", "போரில் வென்ற பொருள்", "அதிகாரத்தால் பெற்ற பொருள்", "பிறரை வருத்திச் சேர்த்த பொருள்"], "ans": 0}, {"lesson": "L5", "poemId": "L5_KURAL_2", "type": "திருக்குறள்", "q": "'அருளொடும் அன்பொடும் வாராப் பொருளாக்கம் புல்லார் புரள விடல்' — இக்குறளில் 'புரள விடல்' என்பதன் பொருள் யாது?", "opts": ["ஏற்றுக்கொள்ளாமல் புறந்தள்ள வேண்டும்", "பாதுகாத்து வைக்க வேண்டும்", "பகிர்ந்து கொடுக்க வேண்டும்", "போற்றிப் புகழ வேண்டும்"], "ans": 0}, {"lesson": "L5", "poemId": "L5_KURAL_2", "type": "திருக்குறள்", "q": "'குன்றேறி யானைப்போர் கண்டற்றால் தன்கைத்தொன் றுண்டாகச் செய்வான் வினை' — இதில் 'கைத்து' என்பதன் பொருள் யாது?", "opts": ["கைப்பொருள் (தன் பொருள்)", "கூர்மையான ஆயுதம்", "நண்பன்", "யானை"], "ans": 0}, {"lesson": "L5", "poemId": "L5_KURAL_2", "type": "திருக்குறள்", "q": "'அன்பிலன் ஆன்ற துணையிலன் தான்துவ்வான் என்பரியும் ஏதிலான் துப்பு' — இதில் 'துப்பு' என்பதன் பொருள் யாது?", "opts": ["வலிமை", "செல்வம்", "அன்பு", "துணை"], "ans": 0}, {"lesson": "L5", "poemId": "L5_KURAL_3", "type": "திருக்குறள்", "q": "'குற்றம் இலனாய்க் குடிசெய்து வாழ்வானைச் சுற்றமாச் சுற்றும் உலகு' — உலகத்தார் யாரை உறவாகக் கொண்டு போற்றுவர்?", "opts": ["குற்றம் செய்யாமல் தன் குடிப்பெருமையை உயரச்செய்து வாழ்பவரை", "அதிகப் பொருள் சேர்த்தவரை", "அரச பதவியில் உள்ளவரை", "வலிமை மிக்கவரை"], "ans": 0}, {"lesson": "L5", "poemId": "L5_KURAL_3", "type": "திருக்குறள்", "q": "'கரப்பிடும்பை இல்லாரைக் காணின் நிரப்பிடும்பை எல்லாம் ஒருங்கு கெடும்' — இதில் 'கரப்பிடும்பை இல்லார்' என்பதன் பொருள் யாது? (திறன் அறிவோம்)", "opts": ["தம்மிடமுள்ள பொருளை மறைத்து வைத்தல் என்னும் துன்பம் தராத நல்லார்", "பொருளை மறைத்து வைப்பவர்", "வறுமையால் வாடுபவர்", "அஞ்சி வாழ்பவர்"], "ans": 0}, {"lesson": "L5", "poemId": "L5_KURAL_3", "type": "திருக்குறள்", "q": "'இகழ்ந்தெள்ளா தீவாரைக் காணின் மகிழ்ந்துள்ளம் உள்ளுள் உவப்ப துடைத்து' — இதில் 'உவப்பது' என்பதன் பொருள் யாது?", "opts": ["மகிழ்வது", "வருந்துவது", "சினம் கொள்வது", "அஞ்சுவது"], "ans": 0}, {"lesson": "L5", "poemId": "L5_KURAL_3", "type": "திருக்குறள்", "q": "'மக்களே போல்வர் கயவர்; அவரன்ன ஒப்பாரி யாம்கண்ட தில்' — கயவர்களுக்கும் மக்களுக்கும் உள்ள ஒற்றுமை எது?", "opts": ["தோற்ற ஒப்புமை (உருவத்தில் மட்டும் மக்கள் போல் இருப்பர்)", "அறிவு ஒப்புமை", "பண்பு ஒப்புமை", "நட்பு ஒப்புமை"], "ans": 0}, {"lesson": "L5", "poemId": "L5_KURAL_3", "type": "திருக்குறள்", "q": "பொருட்பால் எத்தனை அதிகாரங்களையும் எத்தனை இயல்களையும் கொண்டது?", "opts": ["70 அதிகாரங்கள், 3 இயல்கள் (அரசியல், அமைச்சியல், ஒழிபியல்)", "38 அதிகாரங்கள், 4 இயல்கள்", "25 அதிகாரங்கள், 2 இயல்கள்", "133 அதிகாரங்கள், 9 இயல்கள்"], "ans": 0}, {"lesson": "L5", "poemId": "L5_KURAL_3", "type": "திருக்குறள்", "q": "திருக்குறளின் மூன்று பால்கள் மற்றும் மொத்த குறட்பாக்கள் எத்தனை?", "opts": ["அறம், பொருள், இன்பம் — 1330 குறட்பாக்கள்", "அறம், பொருள், வீடு — 1000 குறட்பாக்கள்", "அகம், புறம், இன்பம் — 133 குறட்பாக்கள்", "காப்பியம், சிற்றிலக்கியம், அறம் — 900 குறட்பாக்கள்"], "ans": 0}, {"lesson": "L5", "poemId": "L5_KURAL_3", "type": "திருக்குறள்", "q": "திருவள்ளுவருக்கு வழங்கும் சிறப்புப் பெயர்களில் சரியானது எது?", "opts": ["பெருநாவலர், முதற்பாவலர், பொய்யில்புலவர்", "சிலம்புச்செல்வர், பாவலரேறு", "மொழிஞாயிறு, கவியரசு", "தத்துவக் கவிஞர், வண்ணதாசன்"], "ans": 0}, {"lesson": "L6", "poemId": "L6_P1A", "type": "பாடல் பொருள்", "q": "மருவூர்ப்பாக்கத்தின் நகர வீதியில் விற்பவர்கள் (பகர்வனர்) விற்ற பொருள்களில் எது பாடலில் குறிப்பிடப்பட்டுள்ளது?", "opts": ["வண்ணம், சுண்ணம், தண்நறுஞ்சாந்தம், பூ, புகை, விரை", "தங்கம், வெள்ளி, செம்பு, இரும்பு", "நெல், வரகு, தினை, சாமை", "மீன், உப்பு, எண்ணெய், இறைச்சி"], "ans": 0}, {"lesson": "L6", "poemId": "L6_P1A", "type": "பாடல் பொருள்", "q": "நெசவாளர்கள் (காருகர்) எவற்றால் அழகாகப் பின்னிக் கட்டும் நுண்வினைத் தொழில் செய்தனர்?", "opts": ["பட்டு, மயிர் (முடி), பருத்தி நூல்", "நார், கயிறு, ஓலை", "தோல், செம்பு, மரம்", "பொன், வெள்ளி, முத்து"], "ans": 0}, {"lesson": "L6", "poemId": "L6_P1A", "type": "சொல்லும் பொருளும்", "q": "'தூசும் துகிரும் ஆரமும் அகிலும்' — இதில் 'ஆரம்' என்பது எதைக் குறிக்கிறது?", "opts": ["சந்தனம்", "பவளம்", "மாலை", "முத்து"], "ans": 0}, {"lesson": "L6", "poemId": "L6_P1A", "type": "பாடல் பொருள்", "q": "'மாசுஅறு முத்தும் மணியும் பொன்னும் அருங்கல வெறுக்கையோடு' — இதில் 'மாசுஅறு' என்பதன் பொருள் யாது?", "opts": ["குற்றமற்ற", "விலைமிகுந்த", "பழமையான", "சிறிய"], "ans": 0}, {"lesson": "L6", "poemId": "L6_P1B", "type": "பாடல் பொருள்", "q": "'கள்நொடை ஆட்டியர், மீன்விலைப் பரதவர், வெள்உப்புப் பகருநர்' — இதில் 'வெள்உப்புப் பகருநர்' எனப்படும் உப்பு விற்போர் யார்?", "opts": ["உமணர்", "பரதவர்", "காழியர்", "பாசவர்"], "ans": 0}, {"lesson": "L6", "poemId": "L6_P1B", "type": "பாடல் பொருள்", "q": "'மரம்கொல் தச்சரும் கருங்கைக் கொல்லரும்' — இதில் 'கருங்கைக் கொல்லர்' என்பவர் எத்தொழில் செய்பவர்?", "opts": ["இரும்புக் கொல்லர்", "பொற்கொல்லர்", "மரத்தச்சர்", "மண் சிற்பி"], "ans": 0}, {"lesson": "L6", "poemId": "L6_P1B", "type": "பாடல் பொருள்", "q": "'பொன்செய் கொல்லரும் நன்கலம் தருநரும்' — இதில் 'நன்கலம் தருநர்' என்பவர் யார்?", "opts": ["இரத்தின வேலை செய்பவர்", "நெசவாளர்", "தையற்காரர்", "ஓவியர்"], "ans": 0}, {"lesson": "L6", "poemId": "L6_P1B", "type": "பாடல் பொருள்", "q": "'கிழியினும் கிடையினும் தொழில்பல பெருக்கி' — இதில் 'கிடை' என்பது எதைக் குறிக்கிறது?", "opts": ["நெட்டி / கட்டை (பொம்மைகள் செய்யப் பயன்படுவது)", "பட்டுத் துணி", "தோல்", "செம்பு"], "ans": 0}, {"lesson": "L6", "poemId": "L6_P1B", "type": "பாடல் பொருள்", "q": "ஏழு இசைகளான குரல், துத்தம், கைக்கிளை, உழை, இளி, விளரி, தாரம் ஆகியவற்றை இசைத்த கருவிகள் எவை?", "opts": ["குழலும் யாழும்", "முழவும் பறையும்", "சங்கும் மத்தளமும்", "வீணையும் தம்பூராவும்"], "ans": 0}, {"lesson": "L6", "poemId": "L6_P1B", "type": "பாடல் பொருள்", "q": "'சிறுகுறுங் கைவினைப் பிறர்வினை யாளரொடு மறுஇன்றி விளங்கும் மருவூர்ப் பாக்கமும்' — இதில் 'மறுஇன்றி' என்பதன் பொருள் யாது?", "opts": ["குற்றமின்றி", "பொருளின்றி", "வளமின்றி", "மக்களின்றி"], "ans": 0}, {"lesson": "L6", "poemId": "L6_NOOL", "type": "முன்தோன்றிய மூத்தகுடி", "q": "'ஆலங்கானத்து அஞ்சுவர இறுத்து அரசு பட அமர் உழக்கி' — மதுரைக்காஞ்சி குறிப்பிடும் 'ஆலங்கானம்' எந்த மாவட்டத்தில் உள்ளது?", "opts": ["திருவாரூர் மாவட்டம்", "மதுரை மாவட்டம்", "தஞ்சாவூர் மாவட்டம்", "இராமநாதபுரம் மாவட்டம்"], "ans": 0}, {"lesson": "L6", "poemId": "L6_NOOL", "type": "தெரிந்து தெளிவோம்", "q": "காவிரிப்பூம்பட்டினத்திலிருந்து கண்ணகியும் கோவலனும் எந்த ஊர்களின் வழியாகக் கொடும்பாளூரை அடைந்தனர்?", "opts": ["திருவரங்கம் மற்றும் உறையூர்", "தஞ்சாவூர் மற்றும் திருவாரூர்", "கரூர் மற்றும் நாமக்கல்", "நெல்லை மற்றும் கொற்கை"], "ans": 0}, {"lesson": "L6", "poemId": "L6_NOOL", "type": "தெரிந்து தெளிவோம்", "q": "சிலப்பதிகாரத்தின்படி 'மருவூர்ப்பாக்கம்' என்பது எங்கு அமைந்த பகுதி?", "opts": ["நகரின் உட்பகுதி (தொழில்கள் மிக்க பகுதி)", "கடற்கரைக்கு அருகிலுள்ள பகுதி", "மலைப் பகுதி", "காட்டுப் பகுதி"], "ans": 0}, {"lesson": "L6", "poemId": "L6_M1", "type": "பகுபத உறுப்பிலக்கணம்", "q": "'கொண்ட' என்பதன் பகுபத உறுப்பிலக்கணத்தில் 'கொள்' என்பது எவ்வாறு திரிந்துள்ளது?", "opts": ["'ள்' என்பது 'ண்' ஆனது விகாரம்", "'ள்' என்பது 'ன்' ஆனது விகாரம்", "'ள்' கெட்டது", "மாற்றம் இல்லை"], "ans": 0}, {"lesson": "L6", "poemId": "L6_M1", "type": "பாடல் பொருள்", "q": "'அள்ளல் பழனத்து அரக்காம்பல் வாயவிழ' — இதில் செவ்வாம்பல்கள் எங்கு மலர்ந்ததாகக் கூறப்படுகிறது?", "opts": ["சேறு உள்ள நீர் மிக்க வயல்களில்", "மலை உச்சியில்", "கடற்கரை மணலில்", "காட்டுக் குளத்தில்"], "ans": 0}, {"lesson": "L6", "poemId": "L6_M2", "type": "பாடல் பொருள்", "q": "சோழநாட்டு உழவர்களின் 'நாவலோ' என்ற ஒலி எதற்கு உவமையாகக் கூறப்படுகிறது?", "opts": ["போர்க்களத்தில் வீரர்கள் கொல்யானை மேலிருந்து 'நாவலோ' எனக் கூவுவதற்கு", "கடல் அலைகளின் முழக்கத்திற்கு", "மழை மேகங்களின் இடி முழக்கத்திற்கு", "பறவைகளின் ஆரவாரத்திற்கு"], "ans": 0}, {"lesson": "L6", "poemId": "L6_M3", "type": "பாடல் பொருள்", "q": "பாண்டியநாட்டுப் பாடலில் முத்து போலத் தோன்றுவனவாகக் கூறப்படும் மூன்று பொருள்கள் யாவை?", "opts": ["சங்கின் முட்டை, புன்னை மொட்டு, பாக்குப் பாளை மணி", "பவளம், சந்தனம், அகில்", "தாமரை, குவளை, ஆம்பல்", "நெற்போர், கரும்பு, வாழை"], "ans": 0}, {"lesson": "L6", "poemId": "L6_M3", "type": "இலக்கணக் குறிப்பு", "q": "'இளங்கமுகு' என்பதன் இலக்கணக் குறிப்பு யாது?", "opts": ["பண்புத்தொகை", "வினைத்தொகை", "உவமைத்தொகை", "உம்மைத்தொகை"], "ans": 0}, {"lesson": "L6", "poemId": "L6_M3", "type": "நூல் வெளி", "q": "முத்தொள்ளாயிரம் என்ற பெயர் எவ்வாறு அமைந்தது? இதன் ஆசிரியர் காலம் என்ன?", "opts": ["மூன்று மன்னர்களைப் பற்றி 900 பாடல்கள் கொண்டதால்; ஐந்தாம் நூற்றாண்டு (ஆசிரியர் பெயர் அறியப்படவில்லை)", "முத்துகளைப் பற்றி 90 பாடல்கள் கொண்டதால்; பத்தாம் நூற்றாண்டு", "மூன்று காண்டங்கள் கொண்டதால்; இரண்டாம் நூற்றாண்டு", "ஒன்பது புலவர்கள் பாடியதால்; பதினேழாம் நூற்றாண்டு"], "ans": 0}, {"lesson": "L7", "poemId": "L7_T1", "type": "பாடல் பொருள்", "q": "'திருந்திய அறத்தை யாவும் யாக்கையைப் பிணித்தென்று ஆக இனிதிலுள் அடக்கி' — இது யாரைக் குறிக்கிறது?", "opts": ["அறங்களைத் தன்னுள் பொதிந்து பயனுள்ள வாழ்க்கை நடத்திய எலிசபெத் அம்மையார்", "சந்தாசாகிப் மன்னர்", "சூசையப்பர்", "வீரமாமுனிவர்"], "ans": 0}, {"lesson": "L7", "poemId": "L7_T2", "type": "பாடல் பொருள்", "q": "கருணையன் தாயின் மார்பில் எவ்வாறு வாழ்ந்ததாகப் பாடுகிறார்?", "opts": ["தாய்மணியாக மார்பில் தயங்கி உள்குளிர வாழ்ந்தேன்", "பூமணியாக மார்பில் வாழ்ந்தேன்", "தங்கமணியாக மார்பில் வாழ்ந்தேன்", "முத்துமணியாக மார்பில் வாழ்ந்தேன்"], "ans": 0}, {"lesson": "L7", "poemId": "L7_T3", "type": "பாடல் பொருள்", "q": "'நுதிநச்சு அம்புண்டு இரும்புழைப் புண்போல் நோகப்' — இதில் 'நுதி' என்பது எதைக் குறிக்கிறது?", "opts": ["அம்பின் முனை", "நஞ்சு", "மரக்கிளை", "காடு"], "ans": 0}, {"lesson": "L7", "poemId": "L7_T4", "type": "பாடல் பொருள்", "q": "கருணையன் தாம் அறியாதனவாகக் கூறும் நான்கு முறைகள் யாவை?", "opts": ["உய்முறை, மெய்முறை, செய்முறை, செல்வழி", "கைமுறை, வாய்முறை, கண்முறை, செவிமுறை", "அறமுறை, பொருள்முறை, இன்பமுறை, வீடுமுறை", "பண்ணுமுறை, பாடுமுறை, ஆடுமுறை, ஓடுமுறை"], "ans": 0}, {"lesson": "L7", "poemId": "L7_T4", "type": "பகுபத உறுப்பிலக்கணம்", "q": "'அறியேன்' (அறி + ய் + (ஆ) + ஏன்) என்பதில் புணர்ந்து கெட்ட இடைநிலை எது?", "opts": ["'ஆ' (எதிர்மறை இடைநிலை)", "'த்' (இறந்தகால இடைநிலை)", "'கிறு' (நிகழ்கால இடைநிலை)", "'வ்' (எதிர்கால இடைநிலை)"], "ans": 0}, {"lesson": "L7", "poemId": "L7_T5", "type": "பாடல் பொருள்", "q": "'நவமணி வடக்க யில்போல் நல்லறப் படலைப் பூட்டும் தவமணி மார்பன்' — இதில் 'தவமணி மார்பன்' யார்?", "opts": ["கருணையன்", "சூசையப்பர்", "வீரமாமுனிவர்", "சந்தாசாகிப்"], "ans": 0}, {"lesson": "L7", "poemId": "L7_T5", "type": "பகுபத உறுப்பிலக்கணம்", "q": "'ஒலித்து' (ஒலி + த் + த் + உ) என்பதில் 'உ' என்பது என்ன?", "opts": ["வினையெச்ச விகுதி", "பெயரெச்ச விகுதி", "சாரியை", "தன்மை ஒருமை விகுதி"], "ans": 0}, {"lesson": "L7", "poemId": "L7_T5", "type": "நூல் வெளி", "q": "'தேம்பாவணி' என்ற சொல்லின் இருவேறு பொருள் பிரிப்புகள் யாவை?", "opts": ["தேம்பா + அணி (வாடாத மாலை), தேன் + பா + அணி (தேன்போன்ற இனிய பாடல்களின் தொகுப்பு)", "தேம் + பா + அணி, தேன் + பாவணி", "தென் + பா + அணி, தேம் + பாவணி", "தெய்வ + பா + அணி, தேன் + மணி"], "ans": 0}, {"lesson": "L7", "poemId": "L7_T5", "type": "நூல் வெளி", "q": "வீரமாமுனிவர் இயற்றிய இலக்கண நூல் மற்றும் நகைச்சுவைக் கதை நூல் முறையே எவை?", "opts": ["தொன்னூல் விளக்கம், பரமார்த்தகுரு கதைகள்", "சதுரகராதி, நன்னூல்", "தொல்காப்பியம், திருக்குறள் உரை", "வீரசோழியம், கதைக்கொத்து"], "ans": 0}, {"lesson": "L7", "poemId": "L7_AK", "type": "நூல் வெளி", "q": "கல்யாண்ஜி எழுதிய கவிதை நூல்கள் மற்றும் கட்டுரைத் தொகுப்பு எவை?", "opts": ["புலரி, முன்பின், ஆதி (கவிதை); அகமும் புறமும் (கட்டுரை)", "கனிச்சாறு, பாவியக்கொத்து (கவிதை); சொல்லாய்வு (கட்டுரை)", "நதியின் கால்கள், ஏழாவது சுவை (கவிதை)", "பூமணி, வானம் வசப்படும் (கட்டுரை)"], "ans": 0}, {"lesson": "L7", "poemId": "L7_AK", "type": "முன்தோன்றிய மூத்தகுடி", "q": "'கூர்வேல் குவைஇய மொய்ம்பின் தேர்வண் பாரிதண் பறம்பு நாடே' — புறநானூறு குறிப்பிடும் 'பறம்பு மலை' தற்போது எந்த மாவட்டத்தில் எவ்வாறு அழைக்கப்படுகிறது?", "opts": ["சிவகங்கை மாவட்டம் — பிரான் மலை", "திண்டுக்கல் மாவட்டம் — சிறுமலை", "நாமக்கல் மாவட்டம் — கொல்லிமலை", "திருச்சி மாவட்டம் — உறையூர்"], "ans": 0}];
+  const APPS_SCRIPT_CODE = "function doPost(e) {\n  var sheet = SpreadsheetApp.getActiveSpreadsheet().getActiveSheet();\n  var d = JSON.parse(e.postData.contents);\n  sheet.appendRow([new Date(), d.name, d.roll, d.scope, d.score, d.total, d.pct + \"%\", d.status, d.violation, d.timestamp]);\n  return ContentService.createTextOutput(\"OK\");\n}";
+
+  const LS_SCORES_KEY = "tamil_c10_master_scores_v3";
+  const LS_LOCK_KEY = "tamil_c10_master_lock_v3";
+  const LS_WEBHOOK_KEY = "tamil_c10_sheet_webhook_v3";
+  const TEACHER_PIN = "1010";
+
+  function safeGet(key, fallback) {
+    try {
+      const raw = localStorage.getItem(key) || sessionStorage.getItem(key);
+      return raw ? JSON.parse(raw) : fallback;
+    } catch (_) {
+      return fallback;
+    }
+  }
+  function safeSet(key, val) {
+    const s = JSON.stringify(val);
+    try { localStorage.setItem(key, s); } catch (_) {}
+    try { sessionStorage.setItem(key, s); } catch (_) {}
+  }
+
+  const viewEntry = document.getElementById("view-entry");
+  const viewQuiz = document.getElementById("view-quiz");
+  const viewResult = document.getElementById("view-result");
+  const viewTeacher = document.getElementById("view-teacher");
+
+  const startForm = document.getElementById("start-form");
+  const entryError = document.getElementById("entry-error");
+  const quizBadge = document.getElementById("quiz-badge");
+  const quizProgressText = document.getElementById("quiz-progress-text");
+  const quizProgressBar = document.getElementById("quiz-progress-bar");
+  const quizStudentTag = document.getElementById("quiz-student-tag");
+  const timerPill = document.getElementById("timer-pill");
+  const timerSeconds = document.getElementById("timer-seconds");
+  const poemTitle = document.getElementById("poem-title");
+  const poemCanvas = document.getElementById("poem-canvas");
+  const qTypeTag = document.getElementById("q-type-tag");
+  const qText = document.getElementById("q-text");
+  const optionsContainer = document.getElementById("options-container");
+  const nextBtn = document.getElementById("next-btn");
+
+  const blackoutOverlay = document.getElementById("blackout-overlay");
+  const blackoutReason = document.getElementById("blackout-reason");
+  const blackoutScoreBox = document.getElementById("blackout-score-box");
+  const blackoutExitBtn = document.getElementById("blackout-exit-btn");
+
+  const pinModal = document.getElementById("pin-modal");
+  const pinInput = document.getElementById("pin-input");
+  const pinError = document.getElementById("pin-error");
+
+  let state = {
+    studentName: "",
+    studentRoll: "",
+    scope: "TOTAL_L5_L6_L7_ILAKKANAM",
+    timePerQ: 20,
+    questions: [],
+    currentIndex: 0,
+    selectedOpt: null,
+    score: 0,
+    timerId: null,
+    timeLeft: 20,
+    examActive: false,
+    lockedOut: false,
+    violationReason: "",
+    lastViewportW: window.innerWidth,
+    lastViewportH: window.innerHeight,
+    longPressTimer: null
+  };
+
+  let clearConfirmArmed = false;
+
+  function shuffleArray(arr) {
+    const copy = arr.slice();
+    for (let i = copy.length - 1; i > 0; i--) {
+      const j = Math.floor(Math.random() * (i + 1));
+      [copy[i], copy[j]] = [copy[j], copy[i]];
+    }
+    return copy;
+  }
+
+  function buildRandomizedTotalQuiz() {
+    const shuffledQs = shuffleArray(QUESTIONS);
+    return shuffledQs.map((qItem) => {
+      const indexedOpts = qItem.opts.map((text, idx) => ({ text, isCorrect: idx === qItem.ans }));
+      const shuffledOpts = shuffleArray(indexedOpts);
+      return {
+        lesson: qItem.lesson,
+        poemId: qItem.poemId,
+        type: qItem.type,
+        q: qItem.q,
+        opts: shuffledOpts.map(o => o.text),
+        ans: shuffledOpts.findIndex(o => o.isCorrect)
+      };
+    });
+  }
+
+  function drawPoemCanvas(text) {
+    const ctx = poemCanvas.getContext("2d");
+    const dpr = window.devicePixelRatio || 1;
+    const containerW = poemCanvas.parentElement.clientWidth - 32;
+    const width = Math.max(260, Math.min(520, containerW));
+    const fontSize = width < 360 ? 13 : 14.5;
+    const lineH = Math.round(fontSize * 1.75);
+    const padX = 14;
+    const padY = 16;
+
+    ctx.font = `600 ${fontSize}px "Noto Sans Tamil", "Inter", sans-serif`;
+    const rawLines = text.split("\n");
+    const wrappedLines = [];
+
+    for (const raw of rawLines) {
+      const words = raw.split(" ");
+      let line = "";
+      for (const word of words) {
+        const test = line ? line + " " + word : word;
+        if (ctx.measureText(test).width > width - padX * 2) {
+          if (line) wrappedLines.push(line);
+          line = word;
+        } else {
+          line = test;
+        }
+      }
+      if (line) wrappedLines.push(line);
+    }
+
+    const height = padY * 2 + wrappedLines.length * lineH;
+    poemCanvas.width = width * dpr;
+    poemCanvas.height = height * dpr;
+    poemCanvas.style.width = width + "px";
+    poemCanvas.style.height = height + "px";
+    ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+
+    ctx.fillStyle = "#fffbeb";
+    ctx.fillRect(0, 0, width, height);
+
+    ctx.strokeStyle = "rgba(180, 83, 9, 0.08)";
+    ctx.lineWidth = 1;
+    for (let x = -height; x < width + height; x += 22) {
+      ctx.beginPath();
+      ctx.moveTo(x, 0);
+      ctx.lineTo(x + height, height);
+      ctx.stroke();
+    }
+
+    ctx.font = `600 ${fontSize}px "Noto Sans Tamil", "Inter", sans-serif`;
+    ctx.fillStyle = "#1e293b";
+    ctx.textBaseline = "top";
+    wrappedLines.forEach((ln, i) => {
+      ctx.fillText(ln, padX, padY + i * lineH);
+    });
+
+    ctx.fillStyle = "rgba(180, 83, 9, 0.14)";
+    for (let i = 0; i < 36; i++) {
+      const rx = (i * 53) % width;
+      const ry = (i * 29) % height;
+      ctx.fillRect(rx, ry, 1.5, 1.5);
+    }
+  }
+
+  function showView(name) {
+    [viewEntry, viewQuiz, viewResult, viewTeacher].forEach(el => el.classList.add("hidden"));
+    if (name === "entry") viewEntry.classList.remove("hidden");
+    if (name === "quiz") viewQuiz.classList.remove("hidden");
+    if (name === "result") viewResult.classList.remove("hidden");
+    if (name === "teacher") viewTeacher.classList.remove("hidden");
+  }
+
+  function isLocked(roll) {
+    const lockData = safeGet(LS_LOCK_KEY, { deviceLocked: false, lockedRolls: [] });
+    if (lockData.deviceLocked) return "This device has already completed or been locked out of an exam attempt.";
+    if (roll && lockData.lockedRolls.includes(roll.trim().toUpperCase())) {
+      return `Roll Number ${roll.trim().toUpperCase()} has already attempted this exam. Re-entry is not allowed.`;
+    }
+    return null;
+  }
+
+  function setLock(roll, record) {
+    const lockData = safeGet(LS_LOCK_KEY, { deviceLocked: false, lockedRolls: [], lastRecord: null });
+    lockData.deviceLocked = true;
+    const cleanRoll = (roll || "").trim().toUpperCase();
+    if (cleanRoll && !lockData.lockedRolls.includes(cleanRoll)) {
+      lockData.lockedRolls.push(cleanRoll);
+    }
+    if (record) lockData.lastRecord = record;
+    safeSet(LS_LOCK_KEY, lockData);
+  }
+
+  function checkInitialLock() {
+    const lockData = safeGet(LS_LOCK_KEY, { deviceLocked: false, lockedRolls: [], lastRecord: null });
+    if (lockData.deviceLocked && lockData.lastRecord) {
+      renderResultScreen(lockData.lastRecord);
+      showView("result");
+    }
+  }
+
+  function saveScoreRecord(status, violationReason) {
+    const total = state.questions.length;
+    const pct = total > 0 ? Math.round((state.score / total) * 100) : 0;
+    const record = {
+      id: Date.now() + "_" + Math.random().toString(36).slice(2, 7),
+      name: state.studentName,
+      roll: state.studentRoll.toUpperCase(),
+      scope: state.scope,
+      score: state.score,
+      total: total,
+      pct: pct,
+      status: status,
+      violation: violationReason || "None",
+      timestamp: new Date().toLocaleString("en-IN", { timeZone: "Asia/Kolkata" })
+    };
+
+    const scores = safeGet(LS_SCORES_KEY, []);
+    scores.push(record);
+    safeSet(LS_SCORES_KEY, scores);
+    setLock(state.studentRoll, record);
+
+    const webhookUrl = safeGet(LS_WEBHOOK_KEY, "");
+    if (webhookUrl && typeof webhookUrl === "string" && webhookUrl.startsWith("https://")) {
+      try {
+        fetch(webhookUrl, {
+          method: "POST",
+          mode: "no-cors",
+          headers: { "Content-Type": "application/json" },
+          body: JSON.stringify(record)
+        }).catch(() => {});
+      } catch (_) {}
+    }
+    return record;
+  }
+
+  function downloadCSV(rows) {
+    const headers = ["#", "Student Name", "Roll No", "Scope", "Score", "Total", "Percentage", "Status", "Violation / Notes", "Timestamp"];
+    const escapeCell = (v) => `"${String(v ?? "").replace(/"/g, '""')}"`;
+    const lines = [headers.map(escapeCell).join(",")];
+    rows.forEach((r, idx) => {
+      lines.push([
+        idx + 1, r.name, r.roll, r.scope, r.score, r.total, `${r.pct}%`, r.status, r.violation, r.timestamp
+      ].map(escapeCell).join(","));
+    });
+    const blob = new Blob(["\uFEFF" + lines.join("\r\n")], { type: "text/csv;charset=utf-8;" });
+    const url = URL.createObjectURL(blob);
+    const a = document.createElement("a");
+    a.href = url;
+    a.download = `Tamil_Master_L5_L7_Ilakkanam_Scores_${new Date().toISOString().slice(0, 10)}.csv`;
+    document.body.appendChild(a);
+    a.click();
+    document.body.removeChild(a);
+    URL.revokeObjectURL(url);
+  }
+
+  function triggerSecurityLockout(reason) {
+    if (!state.examActive || state.lockedOut) return;
+    state.examActive = false;
+    state.lockedOut = true;
+    state.violationReason = reason;
+    clearInterval(state.timerId);
+    clearTimeout(state.longPressTimer);
+
+    const record = saveScoreRecord("LOCKED OUT", reason);
+    blackoutReason.textContent = `Security Violation Detected: ${reason}. The screen has been blacked out and your attempt is permanently locked.`;
+    blackoutScoreBox.textContent = `Student: ${record.name} (${record.roll}) • Recorded Score: ${record.score} / ${record.total} (${record.pct}%)`;
+    blackoutOverlay.classList.add("active");
+  }
+
+  blackoutExitBtn.addEventListener("click", () => {
+    blackoutOverlay.classList.remove("active");
+    const lockData = safeGet(LS_LOCK_KEY, {});
+    if (lockData.lastRecord) {
+      renderResultScreen(lockData.lastRecord);
+      showView("result");
+    }
+  });
+
+  document.addEventListener("visibilitychange", () => {
+    if (state.examActive && document.hidden) {
+      triggerSecurityLockout("Tab switch or screen minimized");
+    }
+  });
+
+  window.addEventListener("blur", () => {
+    if (state.examActive) {
+      triggerSecurityLockout("Window focus lost (Overlay / Circle to Search / Google Lens / App Switch)");
+    }
+  });
+
+  window.addEventListener("pagehide", () => {
+    if (state.examActive) {
+      triggerSecurityLockout("Page left or closed during active exam");
+    }
+  });
+
+  window.addEventListener("resize", () => {
+    if (!state.examActive) return;
+    const dw = Math.abs(window.innerWidth - state.lastViewportW);
+    const dh = Math.abs(window.innerHeight - state.lastViewportH);
+    if (dw > 120 || dh > 160) {
+      triggerSecurityLockout("Screen resized / split-screen detected");
+    }
+  });
+
+  ["contextmenu", "copy", "cut", "selectstart", "dragstart"].forEach((evt) => {
+    document.addEventListener(evt, (e) => {
+      if (state.examActive) {
+        e.preventDefault();
+        triggerSecurityLockout(`Restricted action (${evt})`);
+      }
+    });
+  });
+
+  document.addEventListener("touchstart", () => {
+    if (!state.examActive) return;
+    clearTimeout(state.longPressTimer);
+    state.longPressTimer = setTimeout(() => {
+      if (state.examActive) {
+        triggerSecurityLockout("Long-press gesture detected (Anti-Lens / Circle to Search)");
+      }
+    }, 380);
+  }, { passive: true });
+
+  document.addEventListener("touchend", () => clearTimeout(state.longPressTimer), { passive: true });
+  document.addEventListener("touchmove", () => clearTimeout(state.longPressTimer), { passive: true });
+
+  document.addEventListener("keydown", (e) => {
+    if (!state.examActive) return;
+    const k = e.key ? e.key.toLowerCase() : "";
+    const isBlocked =
+      e.key === "PrintScreen" ||
+      e.key === "F12" ||
+      ((e.ctrlKey || e.metaKey) && ["p", "s", "c", "u", "a"].includes(k)) ||
+      ((e.ctrlKey || e.metaKey) && e.shiftKey && ["i", "j", "c", "s"].includes(k));
+    if (isBlocked) {
+      e.preventDefault();
+      triggerSecurityLockout(`Blocked shortcut key (${e.key})`);
+    }
+  });
+
+  function renderQuestion() {
+    clearInterval(state.timerId);
+    state.selectedOpt = null;
+    nextBtn.disabled = true;
+
+    const item = state.questions[state.currentIndex];
+    const poem = POEMS[item.poemId];
+    const total = state.questions.length;
+
+    const lessonLabels = { L5: "இயல் 5", L6: "இயல் 6", L7: "இயல் 7" };
+    quizBadge.textContent = lessonLabels[item.lesson] || item.lesson;
+    quizProgressText.textContent = `Question ${state.currentIndex + 1} / ${total}`;
+    quizProgressBar.style.width = `${Math.round((state.currentIndex / total) * 100)}%`;
+    quizStudentTag.textContent = `${state.studentName} (${state.studentRoll.toUpperCase()})`;
+
+    poemTitle.textContent = poem.title;
+    drawPoemCanvas(poem.text);
+    qTypeTag.textContent = item.type;
+    qText.textContent = item.q;
+
+    optionsContainer.innerHTML = "";
+    const letters = ["அ", "ஆ", "இ", "ஈ"];
+    item.opts.forEach((optText, idx) => {
+      const btn = document.createElement("button");
+      btn.type = "button";
+      btn.className = "w-full text-left px-4 py-3 rounded-xl border border-slate-200 hover:border-indigo-400 hover:bg-indigo-50/40 transition flex items-start gap-3 cursor-pointer";
+      btn.innerHTML = `
+        <span class="w-6 h-6 rounded-full bg-slate-100 text-slate-700 font-bold text-xs flex items-center justify-center shrink-0 mt-0.5">${letters[idx]}</span>
+        <span class="tamil-text text-sm sm:text-[15px] font-medium text-slate-800">${optText}</span>
+      `;
+      btn.addEventListener("click", () => {
+        state.selectedOpt = idx;
+        Array.from(optionsContainer.children).forEach((child, cIdx) => {
+          if (cIdx === idx) {
+            child.className = "w-full text-left px-4 py-3 rounded-xl border-2 border-indigo-600 bg-indigo-50 transition flex items-start gap-3 cursor-pointer";
+          } else {
+            child.className = "w-full text-left px-4 py-3 rounded-xl border border-slate-200 hover:border-indigo-400 transition flex items-start gap-3 cursor-pointer";
+          }
+        });
+        nextBtn.disabled = false;
+      });
+      optionsContainer.appendChild(btn);
+    });
+
+    nextBtn.textContent = state.currentIndex === total - 1 ? "Finish Exam ✓" : "Next Question →";
+
+    state.timeLeft = state.timePerQ;
+    updateTimerUI();
+    state.timerId = setInterval(() => {
+      state.timeLeft -= 1;
+      updateTimerUI();
+      if (state.timeLeft <= 0) {
+        clearInterval(state.timerId);
+        advanceQuestion();
+      }
+    }, 1000);
+  }
+
+  function updateTimerUI() {
+    timerSeconds.textContent = `${Math.max(0, state.timeLeft)}s`;
+    if (state.timeLeft <= 5) {
+      timerPill.className = "flex items-center gap-1.5 px-3 py-1 rounded-full bg-red-600 text-white text-sm font-bold tabular-nums animate-pulse";
+    } else {
+      timerPill.className = "flex items-center gap-1.5 px-3 py-1 rounded-full bg-slate-900 text-white text-sm font-bold tabular-nums";
+    }
+  }
+
+  function advanceQuestion() {
+    clearInterval(state.timerId);
+    const currentQ = state.questions[state.currentIndex];
+    if (state.selectedOpt !== null && state.selectedOpt === currentQ.ans) {
+      state.score += 1;
+    }
+
+    if (state.currentIndex + 1 < state.questions.length) {
+      state.currentIndex += 1;
+      renderQuestion();
+    } else {
+      finishExam();
+    }
+  }
+
+  nextBtn.addEventListener("click", advanceQuestion);
+
+  function finishExam() {
+    state.examActive = false;
+    clearInterval(state.timerId);
+    clearTimeout(state.longPressTimer);
+    const record = saveScoreRecord("COMPLETED", "None");
+    renderResultScreen(record);
+    showView("result");
+  }
+
+  function renderResultScreen(record) {
+    const isLockedStatus = record.status === "LOCKED OUT";
+    const resIcon = document.getElementById("result-icon");
+    const resTitle = document.getElementById("result-title");
+    const resSubtitle = document.getElementById("result-subtitle");
+    const resScore = document.getElementById("res-score");
+    const resPct = document.getElementById("res-pct");
+    const resStatus = document.getElementById("res-status");
+
+    if (isLockedStatus) {
+      resIcon.className = "w-14 h-14 mx-auto rounded-full bg-red-100 text-red-600 flex items-center justify-center";
+      resIcon.innerHTML = `<svg class="w-7 h-7" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M16.5 10.5V6.75a4.5 4.5 0 10-9 0v3.75m-.75 11.25h10.5a2.25 2.25 0 002.25-2.25v-6.75a2.25 2.25 0 00-2.25-2.25H6.75a2.25 2.25 0 00-2.25 2.25v6.75a2.25 2.25 0 002.25 2.25z"/></svg>`;
+      resTitle.textContent = "Attempt Locked (Violation)";
+      resSubtitle.textContent = `${record.name} (${record.roll}) — ${record.violation}`;
+      resStatus.textContent = "LOCKED OUT";
+      resStatus.className = "text-sm font-bold mt-1.5 text-red-600";
+    } else {
+      resIcon.className = "w-14 h-14 mx-auto rounded-full bg-emerald-100 text-emerald-600 flex items-center justify-center";
+      resIcon.innerHTML = `<svg class="w-7 h-7" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M9 12.75L11.25 15 15 9.75M21 12a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>`;
+      resTitle.textContent = "Exam Completed";
+      resSubtitle.textContent = `${record.name} (${record.roll}) • Master Quiz (L5, L6, L7 + இலக்கணம்)`;
+      resStatus.textContent = "COMPLETED";
+      resStatus.className = "text-sm font-bold mt-1.5 text-emerald-600";
+    }
+
+    resScore.textContent = `${record.score} / ${record.total}`;
+    resPct.textContent = `${record.pct}%`;
+  }
+
+  document.getElementById("res-download-csv").addEventListener("click", () => {
+    const lockData = safeGet(LS_LOCK_KEY, {});
+    if (lockData.lastRecord) {
+      downloadCSV([lockData.lastRecord]);
+    }
+  });
+
+  startForm.addEventListener("submit", (e) => {
+    e.preventDefault();
+    entryError.classList.add("hidden");
+
+    const name = document.getElementById("student-name").value.trim();
+    const roll = document.getElementById("student-roll").value.trim();
+    const timePerQ = parseInt(document.getElementById("timer-select").value, 10) || 20;
+
+    if (!name || !roll) {
+      entryError.textContent = "Please enter both your Student Name and Roll Number.";
+      entryError.classList.remove("hidden");
+      return;
+    }
+
+    const lockMsg = isLocked(roll);
+    if (lockMsg) {
+      entryError.textContent = lockMsg;
+      entryError.classList.remove("hidden");
+      return;
+    }
+
+    state.studentName = name;
+    state.studentRoll = roll;
+    state.scope = "TOTAL_L5_L6_L7_ILAKKANAM";
+    state.timePerQ = timePerQ;
+    state.questions = buildRandomizedTotalQuiz();
+    state.currentIndex = 0;
+    state.score = 0;
+    state.lockedOut = false;
+    state.examActive = true;
+    state.lastViewportW = window.innerWidth;
+    state.lastViewportH = window.innerHeight;
+
+    setLock(roll, {
+      name,
+      roll: roll.toUpperCase(),
+      scope: state.scope,
+      score: 0,
+      total: state.questions.length,
+      pct: 0,
+      status: "LOCKED OUT",
+      violation: "Page refreshed or exited mid-exam",
+      timestamp: new Date().toLocaleString("en-IN", { timeZone: "Asia/Kolkata" })
+    });
+
+    showView("quiz");
+    renderQuestion();
+  });
+
+  document.getElementById("open-teacher-btn").addEventListener("click", () => {
+    if (state.examActive) return;
+    pinInput.value = "";
+    pinError.classList.add("hidden");
+    pinModal.classList.remove("hidden");
+    pinModal.classList.add("flex");
+    pinInput.focus();
+  });
+
+  document.getElementById("pin-cancel-btn").addEventListener("click", () => {
+    pinModal.classList.add("hidden");
+    pinModal.classList.remove("flex");
+  });
+
+  function unlockTeacherPanel() {
+    if (pinInput.value.trim() === TEACHER_PIN) {
+      pinModal.classList.add("hidden");
+      pinModal.classList.remove("flex");
+      renderTeacherScoreboard();
+      showView("teacher");
+    } else {
+      pinError.classList.remove("hidden");
+    }
+  }
+
+  document.getElementById("pin-submit-btn").addEventListener("click", unlockTeacherPanel);
+  pinInput.addEventListener("keydown", (e) => {
+    if (e.key === "Enter") unlockTeacherPanel();
+  });
+
+  function escapeHtml(str) {
+    return String(str ?? "")
+      .replace(/&/g, "&amp;")
+      .replace(/</g, "&lt;")
+      .replace(/>/g, "&gt;")
+      .replace(/"/g, "&quot;");
+  }
+
+  function renderTeacherScoreboard() {
+    const allScores = safeGet(LS_SCORES_KEY, []);
+    const lockData = safeGet(LS_LOCK_KEY, { deviceLocked: false, lockedRolls: [] });
+    const tbody = document.getElementById("scoreboard-tbody");
+    tbody.innerHTML = "";
+
+    document.getElementById("sheet-webhook-input").value = safeGet(LS_WEBHOOK_KEY, "");
+    document.getElementById("apps-script-pre").textContent = APPS_SCRIPT_CODE;
+
+    // KPIs
+    const totalAttempts = allScores.length;
+    const completedList = allScores.filter(r => r.status === "COMPLETED");
+    const lockedList = allScores.filter(r => r.status === "LOCKED OUT");
+    const avgPct = totalAttempts > 0 ? Math.round(allScores.reduce((a, b) => a + (b.pct || 0), 0) / totalAttempts) : 0;
+    const avgRaw = totalAttempts > 0 ? (allScores.reduce((a, b) => a + (b.score || 0), 0) / totalAttempts).toFixed(1) : "0";
+    const highest = allScores.reduce((best, r) => (!best || r.score > best.score ? r : best), null);
+
+    document.getElementById("kpi-total").textContent = String(totalAttempts);
+    document.getElementById("kpi-avg").textContent = `${avgPct}%`;
+    document.getElementById("kpi-avg-raw").textContent = `${avgRaw} / ${QUESTIONS.length} avg marks`;
+    document.getElementById("kpi-high").textContent = highest ? `${highest.pct}%` : "0%";
+    document.getElementById("kpi-high-student").textContent = highest ? `${highest.name} (${highest.roll}) — ${highest.score}/${highest.total}` : "No attempts yet";
+    document.getElementById("kpi-status-mix").textContent = `${completedList.length} / ${lockedList.length}`;
+
+    const cleanPct = totalAttempts > 0 ? Math.round((completedList.length / totalAttempts) * 100) : 0;
+    const lockedPct = totalAttempts > 0 ? 100 - cleanPct : 0;
+    document.getElementById("integrity-label").textContent = `${cleanPct}% Clean • ${lockedPct}% Violation`;
+    document.getElementById("bar-clean").style.width = `${cleanPct}%`;
+    document.getElementById("bar-locked").style.width = `${lockedPct}%`;
+
+    // Filter & Sort
+    const searchVal = (document.getElementById("teacher-search").value || "").trim().toLowerCase();
+    const filterStatus = document.getElementById("teacher-filter-status").value;
+    const sortBy = document.getElementById("teacher-sort").value;
+
+    let filtered = allScores.map((r, origIdx) => ({ ...r, _origIdx: origIdx }));
+    if (searchVal) {
+      filtered = filtered.filter(r =>
+        (r.name || "").toLowerCase().includes(searchVal) ||
+        (r.roll || "").toLowerCase().includes(searchVal)
+      );
+    }
+    if (filterStatus !== "ALL") {
+      filtered = filtered.filter(r => r.status === filterStatus);
+    }
+    if (sortBy === "NEWEST") filtered.sort((a, b) => b._origIdx - a._origIdx);
+    if (sortBy === "HIGHEST") filtered.sort((a, b) => b.score - a.score);
+    if (sortBy === "LOWEST") filtered.sort((a, b) => a.score - b.score);
+    if (sortBy === "ROLL") filtered.sort((a, b) => String(a.roll).localeCompare(String(b.roll)));
+
+    if (filtered.length === 0) {
+      tbody.innerHTML = `<tr><td colspan="9" class="py-8 text-center text-slate-400">No matching student attempts found.</td></tr>`;
+      return;
+    }
+
+    filtered.forEach((r, idx) => {
+      const tr = document.createElement("tr");
+      tr.className = "hover:bg-slate-50/70 transition";
+      const badgeCls = r.status === "LOCKED OUT"
+        ? "bg-red-100 text-red-700"
+        : "bg-emerald-100 text-emerald-700";
+      const isRollLocked = (lockData.lockedRolls || []).includes(String(r.roll || "").toUpperCase());
+      tr.innerHTML = `
+        <td class="py-2.5 px-3 text-slate-400 tabular-nums">${idx + 1}</td>
+        <td class="py-2.5 px-3 font-semibold text-slate-900">${escapeHtml(r.name)}</td>
+        <td class="py-2.5 px-3 font-mono text-slate-700">${escapeHtml(r.roll)}</td>
+        <td class="py-2.5 px-3 font-bold text-slate-900 tabular-nums">${r.score}/${r.total}</td>
+        <td class="py-2.5 px-3 font-bold text-indigo-600 tabular-nums">${r.pct}%</td>
+        <td class="py-2.5 px-3"><span class="px-2 py-0.5 rounded-full text-[10px] font-bold ${badgeCls}">${escapeHtml(r.status)}</span></td>
+        <td class="py-2.5 px-3 text-slate-600 max-w-xs truncate" title="${escapeHtml(r.violation)}">${escapeHtml(r.violation)}</td>
+        <td class="py-2.5 px-3 text-slate-500 whitespace-nowrap text-[11px]">${escapeHtml(r.timestamp)}</td>
+        <td class="py-2.5 px-3 text-right whitespace-nowrap space-x-1">
+          ${isRollLocked ? `<button data-unlock-roll="${escapeHtml(r.roll)}" type="button" class="px-2 py-1 rounded-md bg-amber-50 hover:bg-amber-100 text-amber-800 border border-amber-200 text-[10px] font-semibold cursor-pointer">Unlock Roll</button>` : ""}
+          <button data-del-idx="${r._origIdx}" type="button" class="px-2 py-1 rounded-md bg-red-50 hover:bg-red-100 text-red-700 border border-red-200 text-[10px] font-semibold cursor-pointer">Delete</button>
+        </td>
+      `;
+      tbody.appendChild(tr);
+    });
+
+    tbody.querySelectorAll("[data-unlock-roll]").forEach(btn => {
+      btn.addEventListener("click", () => {
+        const roll = btn.getAttribute("data-unlock-roll").toUpperCase();
+        const ld = safeGet(LS_LOCK_KEY, { deviceLocked: false, lockedRolls: [], lastRecord: null });
+        ld.lockedRolls = (ld.lockedRolls || []).filter(x => x !== roll);
+        ld.deviceLocked = false;
+        safeSet(LS_LOCK_KEY, ld);
+        renderTeacherScoreboard();
+        showTeacherToast(`Unlocked Roll Number ${roll} and device lock.`);
+      });
+    });
+
+    tbody.querySelectorAll("[data-del-idx]").forEach(btn => {
+      btn.addEventListener("click", () => {
+        const origIdx = parseInt(btn.getAttribute("data-del-idx"), 10);
+        const scores = safeGet(LS_SCORES_KEY, []);
+        if (!Number.isNaN(origIdx) && origIdx >= 0 && origIdx < scores.length) {
+          scores.splice(origIdx, 1);
+          safeSet(LS_SCORES_KEY, scores);
+          renderTeacherScoreboard();
+          showTeacherToast("Deleted score record.");
+        }
+      });
+    });
+  }
+
+  ["teacher-search", "teacher-filter-status", "teacher-sort"].forEach(id => {
+    document.getElementById(id).addEventListener("input", renderTeacherScoreboard);
+    document.getElementById(id).addEventListener("change", renderTeacherScoreboard);
+  });
+
+  function showTeacherToast(msg) {
+    const t = document.getElementById("teacher-toast");
+    t.textContent = msg;
+    t.classList.remove("hidden");
+    setTimeout(() => t.classList.add("hidden"), 3500);
+  }
+
+  document.getElementById("export-csv-btn").addEventListener("click", () => {
+    const scores = safeGet(LS_SCORES_KEY, []);
+    if (scores.length === 0) {
+      showTeacherToast("No scores available to export yet.");
+      return;
+    }
+    downloadCSV(scores);
+    showTeacherToast("Downloaded Excel/Google Sheets compatible CSV.");
+  });
+
+  document.getElementById("copy-tsv-btn").addEventListener("click", () => {
+    const scores = safeGet(LS_SCORES_KEY, []);
+    if (scores.length === 0) {
+      showTeacherToast("No scores available to copy yet.");
+      return;
+    }
+    const headers = ["#", "Student Name", "Roll No", "Scope", "Score", "Total", "Percentage", "Status", "Violation", "Timestamp"];
+    const rows = scores.map((r, i) => [
+      i + 1, r.name, r.roll, r.scope, r.score, r.total, `${r.pct}%`, r.status, r.violation, r.timestamp
+    ].join("\t"));
+    const tsv = [headers.join("\t"), ...rows].join("\n");
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+      navigator.clipboard.writeText(tsv).then(() => {
+        showTeacherToast("Copied! Paste directly into Google Sheets (Ctrl+V).");
+      }).catch(() => showTeacherToast("Clipboard copy blocked by browser."));
+    }
+  });
+
+  document.getElementById("toggle-script-btn").addEventListener("click", () => {
+    const box = document.getElementById("apps-script-box");
+    const btn = document.getElementById("toggle-script-btn");
+    box.classList.toggle("hidden");
+    btn.textContent = box.classList.contains("hidden") ? "Show Setup Code" : "Hide Setup Code";
+  });
+
+  document.getElementById("copy-script-btn").addEventListener("click", () => {
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+      navigator.clipboard.writeText(APPS_SCRIPT_CODE).then(() => {
+        showTeacherToast("Apps Script code copied to clipboard.");
+      }).catch(() => showTeacherToast("Clipboard copy blocked."));
+    }
+  });
+
+  document.getElementById("save-webhook-btn").addEventListener("click", () => {
+    const url = document.getElementById("sheet-webhook-input").value.trim();
+    safeSet(LS_WEBHOOK_KEY, url);
+    showTeacherToast(url ? "Google Apps Script URL saved." : "Webhook URL cleared.");
+  });
+
+  document.getElementById("reset-locks-btn").addEventListener("click", () => {
+    safeSet(LS_LOCK_KEY, { deviceLocked: false, lockedRolls: [], lastRecord: null });
+    renderTeacherScoreboard();
+    showTeacherToast("Device & Roll locks cleared. Ready for next student.");
+  });
+
+  const clearAllBtn = document.getElementById("clear-all-scores-btn");
+  clearAllBtn.addEventListener("click", () => {
+    if (!clearConfirmArmed) {
+      clearConfirmArmed = true;
+      clearAllBtn.textContent = "Confirm Clear All?";
+      clearAllBtn.className = "px-3 py-2 rounded-xl bg-red-600 text-white text-xs font-bold transition cursor-pointer";
+      setTimeout(() => {
+        clearConfirmArmed = false;
+        clearAllBtn.textContent = "Clear All Scores";
+        clearAllBtn.className = "px-3 py-2 rounded-xl bg-red-50 hover:bg-red-100 text-red-700 border border-red-200 text-xs font-semibold transition cursor-pointer";
+      }, 4000);
+    } else {
+      clearConfirmArmed = false;
+      clearAllBtn.textContent = "Clear All Scores";
+      clearAllBtn.className = "px-3 py-2 rounded-xl bg-red-50 hover:bg-red-100 text-red-700 border border-red-200 text-xs font-semibold transition cursor-pointer";
+      safeSet(LS_SCORES_KEY, []);
+      renderTeacherScoreboard();
+      showTeacherToast("All score records cleared.");
+    }
+  });
+
+  document.getElementById("back-to-entry-btn").addEventListener("click", () => {
+    const lockData = safeGet(LS_LOCK_KEY, {});
+    if (lockData.deviceLocked && lockData.lastRecord) {
+      renderResultScreen(lockData.lastRecord);
+      showView("result");
+    } else {
+      showView("entry");
+    }
+  });
+
+  checkInitialLock();
+})();
+</script>
+</body>
+</html>
